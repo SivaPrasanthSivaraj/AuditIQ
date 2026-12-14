@@ -66,11 +66,13 @@ class GeminiClient:
     def complete_json(self, prompt: str, schema: object | None = None, *, system: str | None = None) -> dict:
         from google.genai import types
 
+        # Structured output is requested through JSON mime mode; the caller validates the shape
+        # (pydantic + grounding) so no provider-specific schema dialect is relied on.
         config = types.GenerateContentConfig(
             temperature=0,
             response_mime_type="application/json",
-            response_schema=schema,
             system_instruction=system,
+            **({"response_json_schema": schema} if isinstance(schema, dict) else {}),
         )
         last_error: Exception | None = None
         for attempt in range(4):

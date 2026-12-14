@@ -240,7 +240,7 @@ X-Synthetic: NOT VALID FOR REIMBURSEMENT
 
 Hello there,
 
-Your ride with Delta Transit 024 on 29 June 2026 (pick-up at 23:19) is complete.
+Your ride with Delta Transit 024 in Bengaluru on 29 June 2026 (pick-up at 23:19) is complete.
 Pick-up: Conference venue
 Drop: Client office
 Driver partner type: APP
@@ -415,7 +415,7 @@ X-Synthetic: NOT VALID FOR REIMBURSEMENT
 
 Hello there,
 
-Your ride with Kaveri City Cabs 096 on 25 September 2026 (pick-up at 09:20) is complete.
+Your ride with Kaveri City Cabs 096 in Hyderabad on 25 September 2026 (pick-up at 09:20) is complete.
 Pick-up: Airport terminal
 Drop: Client office
 Driver partner type: LOCAL
@@ -937,7 +937,7 @@ X-Synthetic: NOT VALID FOR REIMBURSEMENT
 
 Hello there,
 
-Your ride with Delta Taxi 114 on 11 January 2026 (pick-up at 22:05) is complete.
+Your ride with Delta Taxi 114 in Chennai on 11 January 2026 (pick-up at 22:05) is complete.
 Pick-up: Airport terminal
 Drop: Hotel
 Driver partner type: APP
@@ -1278,7 +1278,7 @@ X-Synthetic: NOT VALID FOR REIMBURSEMENT
 
 Hello there,
 
-Your ride with Cedar City Cabs 093 on 23 November 2026 (pick-up at 21:15) is complete.
+Your ride with Cedar City Cabs 093 in Bengaluru on 23 November 2026 (pick-up at 21:15) is complete.
 Pick-up: Client office
 Drop: Guest house
 Driver partner type: APP
@@ -1453,7 +1453,7 @@ X-Synthetic: NOT VALID FOR REIMBURSEMENT
 
 Hello there,
 
-Your ride with Blue Transit 062 on 15 October 2026 (pick-up at 21:33) is complete.
+Your ride with Blue Transit 062 in Delhi on 15 October 2026 (pick-up at 21:33) is complete.
 Pick-up: Client office
 Drop: Client office
 Driver partner type: LOCAL
@@ -2494,7 +2494,7 @@ X-Synthetic: NOT VALID FOR REIMBURSEMENT
 
 Hello there,
 
-Your ride with Nova Mobility 049 on 21 March 2026 (pick-up at 16:31) is complete.
+Your ride with Nova Mobility 049 in Hyderabad on 21 March 2026 (pick-up at 16:31) is complete.
 Pick-up: Project site
 Drop: Client office
 Driver partner type: APP

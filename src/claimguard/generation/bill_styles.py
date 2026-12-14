@@ -170,7 +170,7 @@ def dev_narrative(facts: Facts, rng: random.Random) -> str:
     if v.category == "FOOD":
         body = f"Bill{ref}: {who} dined with us on {when}" + (f" at {v.get('bill_time')}" if v.get("bill_time") else "") + f" in {v.get('bill_city')}. Meal: {v.detail('meal_type') or 'meal'}."
     elif v.category == "CAB":
-        body = (f"Trip{ref}: ride on {when}" + (f", starting {v.detail('ride_time')}" if v.detail("ride_time") else "")
+        body = (f"Trip{ref}: ride in {v.get('bill_city')} on {when}" + (f", starting {v.detail('ride_time')}" if v.detail("ride_time") else "")
                 + (f", from {v.detail('pickup')} to {v.detail('drop')}" if v.detail("pickup") else "") + f". Operator type: {v.detail('provider_type')}."
                 + (f" Passenger: {v.detail('rider_name')}." if v.detail("rider_name") else "") + (f" Ride id {v.detail('ride_id')}." if v.detail("ride_id") else ""))
     elif v.category == "HOTEL":
@@ -262,7 +262,7 @@ def email_confirmation(facts: Facts, rng: random.Random) -> str:
     if v.category == "FOOD":
         out.append(f"Thanks for dining at {vendor}, {v.get('bill_city') or 'our outlet'}, on {when}" + (f" at {v.get('bill_time')}" if v.get("bill_time") else "") + f". You had {str(v.detail('meal_type') or 'a meal').lower()}.")
     elif v.category == "CAB":
-        out.append(f"Your ride with {vendor} on {when}" + (f" (pick-up at {v.detail('ride_time')})" if v.detail("ride_time") else "") + " is complete.")
+        out.append(f"Your ride with {vendor} in {v.get('bill_city')} on {when}" + (f" (pick-up at {v.detail('ride_time')})" if v.detail("ride_time") else "") + " is complete.")
         out += _present([f"Pick-up: {v.detail('pickup')}" if v.detail("pickup") else None, f"Drop: {v.detail('drop')}" if v.detail("drop") else None,
                          f"Driver partner type: {v.detail('provider_type')}", f"Rider: {v.detail('rider_name')}" if v.detail("rider_name") else None,
                          f"Ride ID: {v.detail('ride_id')}" if v.detail("ride_id") else None])

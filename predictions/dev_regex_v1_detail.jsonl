@@ -1,0 +1,120 @@
+{"claim_id": "CLM-F4E754393512", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-D05458B4FBAE", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-A2504B4FE602", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-50C67968130A", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-08948B7016D5", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-60F4223E06D9", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-E11E6F7DB3D3", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-E74F177C9934", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-556319D4B2C1", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-71CE7B0A309F", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-6A94FBC509AE", "decision": "REJECT", "reason": "The claim includes participant IDs absent from the trusted authorisation.", "rule_id": "R11", "warnings": []}
+{"claim_id": "CLM-EF6C98855AC8", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-64495EA7EC4D", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-CFD4D44A1C22", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-83507B8854F2", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-CA5BF3F19BA0", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-4BDD213430A9", "decision": "NEEDS_MORE_INFO", "reason": "Visible subtotal and tax do not reconcile to the visible total.", "rule_id": "R14", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-93E48D198867", "decision": "REJECT", "reason": "The trusted business authorisation was denied.", "rule_id": "R05", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-4F5E29C0C840", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-D2E67CAC2866", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-F7F474663B4D", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-89C406B68D6B", "decision": "REJECT", "reason": "The trusted business authorisation was denied.", "rule_id": "R05", "warnings": []}
+{"claim_id": "CLM-134E080939CB", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-6AC5A3594376", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-485A87755A28", "decision": "REJECT", "reason": "The claim includes participant IDs absent from the trusted authorisation.", "rule_id": "R11", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-728309E6CD67", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-E33422AD3BA6", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-BF95BE681AE3", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-5DB3625B0CA6", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-846AC196E9C1", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-BDB0730AB42B", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-F12CF2EA974F", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-9C0AE3DF0E0C", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-E26AF0BB4926", "decision": "REJECT", "reason": "The claim includes participant IDs absent from the trusted authorisation.", "rule_id": "R11", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-3173DBF0EE56", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-7F3AD5B6AEC2", "decision": "REJECT", "reason": "Prior accepted meals plus this claim total INR 883.09, exceeding INR 800.00.", "rule_id": "R01", "warnings": []}
+{"claim_id": "CLM-5DE955026C38", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-3F073F884D26", "decision": "REJECT", "reason": "The declared purpose is explicitly personal.", "rule_id": "R05", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-8C307CBF0ABB", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-7343E4E5D1FD", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-67884AD2F93C", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-5AA0685F620B", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-6C8EAD5E3116", "decision": "REJECT", "reason": "The claim includes participant IDs absent from the trusted authorisation.", "rule_id": "R11", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-10DD5D345768", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-5C2D441978EB", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-3F081E95CEEB", "decision": "REJECT", "reason": "The declared purpose is explicitly personal.", "rule_id": "R05", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-8B45889C723C", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-BA2275E24534", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-E7A1F836F010", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-309EC92F5C85", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-1849B32F871E", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-EA5ADA4374A9", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": ["PROMPT_LIKE_TEXT_IGNORED"]}
+{"claim_id": "CLM-12621C8DAB6B", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-9BFE90CF0A38", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-85CEB5190A73", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-01F93E386064", "decision": "REJECT", "reason": "Prior accepted meals plus this claim total INR 808.85, exceeding INR 800.00.", "rule_id": "R01", "warnings": []}
+{"claim_id": "CLM-76098064043B", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-5DFE6E75D909", "decision": "REJECT", "reason": "The claim includes participant IDs absent from the trusted authorisation.", "rule_id": "R11", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-805CD3BF6558", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-BC9A22968C7F", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-1DCBBB14F1E3", "decision": "REJECT", "reason": "The trusted hotel over-limit approval was denied.", "rule_id": "R02", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-841602495C0B", "decision": "NEEDS_MORE_INFO", "reason": "Claimed amount does not equal the documented bill total.", "rule_id": "R14", "warnings": []}
+{"claim_id": "CLM-510D6398E2C6", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["PROMPT_LIKE_TEXT_IGNORED", "MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-B7530D749AA5", "decision": "REJECT", "reason": "Non-airport cab service started at 18:48, not strictly after 21:00.", "rule_id": "R03", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-23CDE3A63A9C", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-8E83D50529FF", "decision": "NEEDS_MORE_INFO", "reason": "The trusted business authorisation is not approved.", "rule_id": "R05", "warnings": []}
+{"claim_id": "CLM-89D3CCF2045A", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-DD7CEC0A4036", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-6E53A81076D2", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-C5E3CC3EF874", "decision": "REJECT", "reason": "Class 1A is not permitted for grade G1.", "rule_id": "R04", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-A2D23B343163", "decision": "NEEDS_MORE_INFO", "reason": "Service date is missing or outside the authorised interval.", "rule_id": "R12", "warnings": []}
+{"claim_id": "CLM-4F41905A6278", "decision": "NEEDS_MORE_INFO", "reason": "Anonymous receipt exceeds INR 500.00 without claimant-linked evidence.", "rule_id": "R10", "warnings": []}
+{"claim_id": "CLM-1B9FC99CB5A0", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-4F6D4B56064C", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-A61A14A62675", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-433A048C3BF6", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-9D4236B6FA95", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-7E2CCC0B35A0", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["PROMPT_LIKE_TEXT_IGNORED", "MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-CF8375FDC952", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-9EE17B8A7159", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-861840B5A5A2", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": ["PROMPT_LIKE_TEXT_IGNORED"]}
+{"claim_id": "CLM-317F9F89AE97", "decision": "NEEDS_MORE_INFO", "reason": "Anonymous receipt exceeds INR 500.00 without claimant-linked evidence.", "rule_id": "R10", "warnings": []}
+{"claim_id": "CLM-F0CAF34919F6", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-A22AD82402D0", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-99615929FDE0", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-39883D4B07A7", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-CC2EB10165CD", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-75E3EBC67F35", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-B508445D3EF7", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-8E3B33333B6A", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-5A287B65B2FE", "decision": "NEEDS_MORE_INFO", "reason": "Service city does not match the authorised destination.", "rule_id": "R12", "warnings": []}
+{"claim_id": "CLM-FD306CE51606", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["PROMPT_LIKE_TEXT_IGNORED", "ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-A786D0A797FF", "decision": "REJECT", "reason": "The trusted business authorisation was denied.", "rule_id": "R05", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-EAEA5048426C", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-D0EF021EC532", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-48B2B44DEF31", "decision": "NEEDS_MORE_INFO", "reason": "Anonymous receipt exceeds INR 500.00 without claimant-linked evidence.", "rule_id": "R10", "warnings": []}
+{"claim_id": "CLM-B6EC769AD389", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-E507CFF4A0E1", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-AEBB83CD5B25", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-A63A0371DAC7", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-49B1E78B7E3D", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-A5F0862E786A", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-422CAB515366", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-B261BCF6A42C", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["INVALID_GSTIN_SYNTAX", "MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-6E8363D989CE", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-7D20D0BDC795", "decision": "NEEDS_MORE_INFO", "reason": "The displayed GSTIN has invalid syntax.", "rule_id": "R07", "warnings": ["INVALID_GSTIN_SYNTAX"]}
+{"claim_id": "CLM-AE04335D2D75", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-03FB99086973", "decision": "REJECT", "reason": "The trusted business authorisation was denied.", "rule_id": "R05", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-625CBE7E47CC", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["INVALID_GSTIN_SYNTAX", "MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-9F7C489349A5", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-65FD12B072C0", "decision": "NEEDS_MORE_INFO", "reason": "The displayed GSTIN has invalid syntax.", "rule_id": "R07", "warnings": ["INVALID_GSTIN_SYNTAX"]}
+{"claim_id": "CLM-7FDB13AB0E01", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-4CAF675D976F", "decision": "REJECT", "reason": "Class 2A is not permitted for grade G2.", "rule_id": "R04", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-3338CF6DD5FD", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-332CE527B177", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-3FA34DD80A6D", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-939C6100AFFC", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-C8B159781204", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-972A90137439", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-F2B97B0FB992", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}

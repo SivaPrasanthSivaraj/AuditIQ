@@ -1,0 +1,1400 @@
+{
+  "accuracy": 0.375,
+  "accuracy_ci95": [
+    0.2935,
+    0.4642
+  ],
+  "by_bill_style": {
+    "dev_invoice": {
+      "accuracy": 0.3333,
+      "n": 24
+    },
+    "dev_narrative": {
+      "accuracy": 0.4583,
+      "n": 24
+    },
+    "dev_pos": {
+      "accuracy": 0.4167,
+      "n": 24
+    },
+    "tpl_a": {
+      "accuracy": 0.4583,
+      "n": 24
+    },
+    "tpl_b": {
+      "accuracy": 0.2083,
+      "n": 24
+    }
+  },
+  "by_category": {
+    "CAB": {
+      "accuracy": 0.4333,
+      "n": 30
+    },
+    "FOOD": {
+      "accuracy": 0.375,
+      "n": 40
+    },
+    "HOTEL": {
+      "accuracy": 0.3929,
+      "n": 28
+    },
+    "TRAIN": {
+      "accuracy": 0.2727,
+      "n": 22
+    }
+  },
+  "confusion_matrix": {
+    "APPROVE": {
+      "APPROVE": 0,
+      "NEEDS_MORE_INFO": 40,
+      "REJECT": 0
+    },
+    "NEEDS_MORE_INFO": {
+      "APPROVE": 0,
+      "NEEDS_MORE_INFO": 45,
+      "REJECT": 0
+    },
+    "REJECT": {
+      "APPROVE": 0,
+      "NEEDS_MORE_INFO": 35,
+      "REJECT": 0
+    }
+  },
+  "decision_and_rule_accuracy": 0.0917,
+  "errors": [
+    {
+      "claim_id": "CLM-01F93E386064",
+      "label": [
+        "REJECT",
+        "R01"
+      ],
+      "note": "over_daily_cap",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-03FB99086973",
+      "label": [
+        "REJECT",
+        "R05"
+      ],
+      "note": "claimed_mismatch+trip_denied",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-08948B7016D5",
+      "label": [
+        "REJECT",
+        "R06"
+      ],
+      "note": "duplicate",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-10DD5D345768",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ],
+      "note": "claimed_mismatch+group_no_evidence",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-12621C8DAB6B",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R03"
+      ],
+      "note": "missing_time+colleague_booking_ok",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-134E080939CB",
+      "label": [
+        "REJECT",
+        "R01"
+      ],
+      "note": "over_daily_cap",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-1849B32F871E",
+      "label": [
+        "REJECT",
+        "R13"
+      ],
+      "note": "partial_refund_full_claim+prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-1B9FC99CB5A0",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R12"
+      ],
+      "note": "date_outside_trip",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-1DCBBB14F1E3",
+      "label": [
+        "REJECT",
+        "R02"
+      ],
+      "note": "over_cap_denied",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-23CDE3A63A9C",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R03"
+      ],
+      "note": "missing_time",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-309EC92F5C85",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-3173DBF0EE56",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R03"
+      ],
+      "note": "missing_time",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-317F9F89AE97",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-332CE527B177",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R09"
+      ],
+      "note": "rider_mismatch+missing_time",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-3338CF6DD5FD",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R10"
+      ],
+      "note": "anon_high",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-39883D4B07A7",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R09"
+      ],
+      "note": "missing_dates+name_mismatch",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-3F073F884D26",
+      "label": [
+        "REJECT",
+        "R05"
+      ],
+      "note": "personal_purpose",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-3F081E95CEEB",
+      "label": [
+        "REJECT",
+        "R05"
+      ],
+      "note": "personal_purpose",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-3FA34DD80A6D",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ],
+      "note": "arithmetic_mismatch+prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-422CAB515366",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ],
+      "note": "claimed_mismatch+local_no_reference",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-433A048C3BF6",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R09"
+      ],
+      "note": "name_mismatch",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-485A87755A28",
+      "label": [
+        "REJECT",
+        "R11"
+      ],
+      "note": "group_unauthorised",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-48B2B44DEF31",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-4BDD213430A9",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ],
+      "note": "arithmetic_mismatch+group_corroborated",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-4CAF675D976F",
+      "label": [
+        "REJECT",
+        "R04"
+      ],
+      "note": "ineligible_class",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-4F41905A6278",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "near_cap_ok",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-4F5E29C0C840",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-4F6D4B56064C",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R12"
+      ],
+      "note": "city_mismatch+missing_time",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-50C67968130A",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R11"
+      ],
+      "note": "group_no_evidence",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-510D6398E2C6",
+      "label": [
+        "REJECT",
+        "R01"
+      ],
+      "note": "over_daily_cap+prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-556319D4B2C1",
+      "label": [
+        "REJECT",
+        "R02"
+      ],
+      "note": "over_cap_denied",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-5A287B65B2FE",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R12"
+      ],
+      "note": "city_mismatch+near_cap_ok",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-5AA0685F620B",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ],
+      "note": "arithmetic_mismatch+city_mismatch",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-5C2D441978EB",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-5DB3625B0CA6",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-5DE955026C38",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-5DFE6E75D909",
+      "label": [
+        "REJECT",
+        "R11"
+      ],
+      "note": "group_unauthorised",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-60F4223E06D9",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-625CBE7E47CC",
+      "label": [
+        "REJECT",
+        "R06"
+      ],
+      "note": "invalid_gstin+duplicate+prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-64495EA7EC4D",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-67884AD2F93C",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R10"
+      ],
+      "note": "local_no_reference",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-6A94FBC509AE",
+      "label": [
+        "REJECT",
+        "R11"
+      ],
+      "note": "group_unauthorised",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-6AC5A3594376",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-6C8EAD5E3116",
+      "label": [
+        "REJECT",
+        "R11"
+      ],
+      "note": "group_unauthorised+invalid_gstin",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-6E53A81076D2",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R09"
+      ],
+      "note": "name_mismatch+missing_class",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-6E8363D989CE",
+      "label": [
+        "REJECT",
+        "R06"
+      ],
+      "note": "invalid_gstin+duplicate",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-71CE7B0A309F",
+      "label": [
+        "REJECT",
+        "R02"
+      ],
+      "note": "over_cap_denied+trip_pending",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-728309E6CD67",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-7343E4E5D1FD",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-75E3EBC67F35",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-76098064043B",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-7E2CCC0B35A0",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R02"
+      ],
+      "note": "over_cap_no_approval+prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-7F3AD5B6AEC2",
+      "label": [
+        "REJECT",
+        "R01"
+      ],
+      "note": "over_daily_cap",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-7FDB13AB0E01",
+      "label": [
+        "REJECT",
+        "R06"
+      ],
+      "note": "duplicate",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-805CD3BF6558",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-83507B8854F2",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-841602495C0B",
+      "label": [
+        "REJECT",
+        "R05"
+      ],
+      "note": "personal_purpose+claimed_mismatch",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-846AC196E9C1",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ],
+      "note": "arithmetic_mismatch",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-85CEB5190A73",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R09"
+      ],
+      "note": "name_mismatch",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-861840B5A5A2",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-89C406B68D6B",
+      "label": [
+        "REJECT",
+        "R05"
+      ],
+      "note": "trip_denied",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-89D3CCF2045A",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-8B45889C723C",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-8C307CBF0ABB",
+      "label": [
+        "REJECT",
+        "R02"
+      ],
+      "note": "over_cap_denied+prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-8E83D50529FF",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R05"
+      ],
+      "note": "trip_pending",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-939C6100AFFC",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-93E48D198867",
+      "label": [
+        "REJECT",
+        "R05"
+      ],
+      "note": "trip_denied+arithmetic_mismatch",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-972A90137439",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R05"
+      ],
+      "note": "trip_pending",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-99615929FDE0",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-9BFE90CF0A38",
+      "label": [
+        "REJECT",
+        "R01"
+      ],
+      "note": "over_daily_cap",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-9C0AE3DF0E0C",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R05"
+      ],
+      "note": "trip_pending+over_cap_approved",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-9D4236B6FA95",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-9EE17B8A7159",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R12"
+      ],
+      "note": "stay_outside_trip+over_cap_limit_too_low",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-9F7C489349A5",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-A22AD82402D0",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-A2504B4FE602",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R05"
+      ],
+      "note": "trip_pending",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-A2D23B343163",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R12"
+      ],
+      "note": "date_outside_trip",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-A61A14A62675",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R10"
+      ],
+      "note": "anon_high",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-A63A0371DAC7",
+      "label": [
+        "REJECT",
+        "R06"
+      ],
+      "note": "duplicate+city_mismatch",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-A786D0A797FF",
+      "label": [
+        "REJECT",
+        "R05"
+      ],
+      "note": "trip_denied",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-AEBB83CD5B25",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R09"
+      ],
+      "note": "name_mismatch+prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-B508445D3EF7",
+      "label": [
+        "REJECT",
+        "R06"
+      ],
+      "note": "duplicate",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-B6EC769AD389",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-B7530D749AA5",
+      "label": [
+        "REJECT",
+        "R03"
+      ],
+      "note": "date_outside_trip+not_eligible_time",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-BC9A22968C7F",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-BDB0730AB42B",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-BF95BE681AE3",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R10"
+      ],
+      "note": "anon_high",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-C5E3CC3EF874",
+      "label": [
+        "REJECT",
+        "R04"
+      ],
+      "note": "ineligible_class",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-C8B159781204",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ],
+      "note": "claimed_mismatch",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-CA5BF3F19BA0",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-CF8375FDC952",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-CFD4D44A1C22",
+      "label": [
+        "REJECT",
+        "R01"
+      ],
+      "note": "over_daily_cap",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-D05458B4FBAE",
+      "label": [
+        "REJECT",
+        "R06"
+      ],
+      "note": "duplicate",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-D0EF021EC532",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R12"
+      ],
+      "note": "route_mismatch",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-DD7CEC0A4036",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-E11E6F7DB3D3",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-E26AF0BB4926",
+      "label": [
+        "REJECT",
+        "R13"
+      ],
+      "note": "group_unauthorised+partial_refund_full_claim",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-E33422AD3BA6",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-E74F177C9934",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-E7A1F836F010",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-EA5ADA4374A9",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-EAEA5048426C",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-EF6C98855AC8",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-F0CAF34919F6",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-F12CF2EA974F",
+      "label": [
+        "REJECT",
+        "R02"
+      ],
+      "note": "over_cap_denied",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-F2B97B0FB992",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ],
+      "note": "missing_time+claimed_mismatch",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-F4E754393512",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R02"
+      ],
+      "note": "over_cap_no_approval",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-F7F474663B4D",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-FD306CE51606",
+      "label": [
+        "REJECT",
+        "R06"
+      ],
+      "note": "duplicate+prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    }
+  ],
+  "false_approval_rate": 0.0,
+  "false_approvals": 0,
+  "macro_f1": 0.1818,
+  "n": 120,
+  "per_class": {
+    "APPROVE": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "support": 40
+    },
+    "NEEDS_MORE_INFO": {
+      "f1": 0.5455,
+      "precision": 0.375,
+      "recall": 1.0,
+      "support": 45
+    },
+    "REJECT": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "support": 35
+    }
+  },
+  "should_not_approve": 80
+}

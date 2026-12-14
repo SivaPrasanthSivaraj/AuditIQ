@@ -87,6 +87,8 @@ def check_facts(visible: dict, text: str) -> list[str]:
     if visible.get("customer_name") and not grounding.contains_name(text, visible["customer_name"]):
         problems.append("missing customer_name")
     category = visible["category"]
+    if category in {"FOOD", "CAB"} and visible.get("bill_city") and visible["bill_city"].lower() not in text.lower():
+        problems.append("missing bill_city")
     if category == "FOOD":
         if details.get("meal_type") and details["meal_type"].lower() not in text.lower():
             problems.append("missing meal_type")
@@ -157,7 +159,7 @@ class LLMBillWriter:
             try:
                 response, _ = cached_complete_json(
                     self.client, prompt_version=PROMPT_VERSION, text=f"{style}|{attempt}|{facts}", prompt=prompt,
-                    schema={"type": "object", "properties": {"text": {"type": "string"}}, "required": ["text"]}, system=_SYSTEM,
+                    schema=None, system=_SYSTEM,
                 )
             except (LLMUnavailable, LLMError) as exc:
                 print(f"[bill_writer] {claim_id}: {exc}", file=sys.stderr)

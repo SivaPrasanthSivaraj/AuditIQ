@@ -1,5 +1,5 @@
 SYNTHETIC - NOT VALID FOR REIMBURSEMENT
 Urban Taxi 080
-Trip (reference CA304-D67271): ride on October 21, 2026, starting 06:48, from Airport terminal to Client office. Operator type: APP. Ride id RID-342382.
+Trip (reference CA304-D67271): ride in Mumbai on October 21, 2026, starting 06:48, from Airport terminal to Client office. Operator type: APP. Ride id RID-342382.
 Charges: base INR 476.19, GST INR 23.81. Settled by CASH.
 GSTIN 23TSTAA0304X1Z4.

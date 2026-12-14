@@ -570,7 +570,7 @@ Mode of payment         : CASH
 ```text
 SYNTHETIC - NOT VALID FOR REIMBURSEMENT
 Lotus City Cabs 057
-Trip (reference CA281-D41497): ride on September 8, 2026, starting 16:19, from Airport terminal to Hotel. Operator type: APP. Passenger: Edhitha Dhar. Ride id RID-136923.
+Trip (reference CA281-D41497): ride in Bengaluru on September 8, 2026, starting 16:19, from Airport terminal to Hotel. Operator type: APP. Passenger: Edhitha Dhar. Ride id RID-136923.
 Amount charged: INR 749.77 (base INR 714.07, GST INR 35.70). Settled by CARD.
 GSTIN 25TSTAA0281X1Z1.
 ```
@@ -768,7 +768,7 @@ Mode of payment         : CARD
 ```text
 SYNTHETIC - NOT VALID FOR REIMBURSEMENT
 Urban Taxi 080
-Trip (reference CA304-D67271): ride on October 21, 2026, starting 06:48, from Airport terminal to Client office. Operator type: APP. Ride id RID-342382.
+Trip (reference CA304-D67271): ride in Mumbai on October 21, 2026, starting 06:48, from Airport terminal to Client office. Operator type: APP. Ride id RID-342382.
 Charges: base INR 476.19, GST INR 23.81. Settled by CASH.
 GSTIN 23TSTAA0304X1Z4.
 ```
@@ -1354,7 +1354,7 @@ Mode of payment         : CASH
 ```text
 SYNTHETIC - NOT VALID FOR REIMBURSEMENT
 Cedar Mobility 123
-Trip (reference CA347-D83327): ride on November 6, 2026, from Project site to Hotel. Operator type: APP. Ride id RID-769065.
+Trip (reference CA347-D83327): ride in Chennai on November 6, 2026, from Project site to Hotel. Operator type: APP. Ride id RID-769065.
 Amount charged: INR 365.85 (base INR 348.43, GST INR 17.42). Settled by CASH.
 GSTIN 21TSTAA0347X1Z7.
 ```
@@ -1748,7 +1748,7 @@ Mode of payment         : CARD
 ```text
 SYNTHETIC - NOT VALID FOR REIMBURSEMENT
 Delta City Cabs 014
-Trip (reference CA238-D84174): ride on July 21, 2026, starting 15:07, from Client office to Airport terminal. Operator type: APP. Ride id RID-729888.
+Trip (reference CA238-D84174): ride in Pune on July 21, 2026, starting 15:07, from Client office to Airport terminal. Operator type: APP. Ride id RID-729888.
 Amount charged: INR 479.96 (base INR 457.10, GST INR 22.86). Settled by CASH.
 ```
 
@@ -2529,7 +2529,7 @@ Mode of payment         : CARD
 ```text
 SYNTHETIC - NOT VALID FOR REIMBURSEMENT
 Urban Transit 030
-Trip (reference CA254-D78148): ride on January 17, 2026, from Conference venue to Hotel. Operator type: APP. Ride id RID-717086.
+Trip (reference CA254-D78148): ride in Pune on January 17, 2026, from Conference venue to Hotel. Operator type: APP. Ride id RID-717086.
 Amount charged: INR 500.00 (base INR 476.19, GST INR 23.81). Settled by CASH.
 GSTIN 28TSTAA0254X1Z4.
 ```
@@ -4486,7 +4486,7 @@ Mode of payment         : CARD
 ```text
 SYNTHETIC - NOT VALID FOR REIMBURSEMENT
 Cedar City Cabs 013
-Trip (reference CA237-D99435): ride on October 22, 2026, from Project site to Guest house. Operator type: APP. Passenger: Thomas Tandon. Ride id RID-687964.
+Trip (reference CA237-D99435): ride in Mumbai on October 22, 2026, from Project site to Guest house. Operator type: APP. Passenger: Thomas Tandon. Ride id RID-687964.
 Amount charged: INR 321.34 (base INR 306.04, GST INR 15.30). Settled by CASH.
 GSTIN 27TSTAA0237X1Z7.
 ```
@@ -4683,7 +4683,7 @@ Mode of payment         : UPI
 ```text
 SYNTHETIC - NOT VALID FOR REIMBURSEMENT
 Cedar Mobility 123
-Trip (reference CA347-D96991): ride on May 26, 2026, from Client office to Guest house. Operator type: APP. Passenger: Frederick Srinivas. Ride id RID-378942.
+Trip (reference CA347-D96991): ride in Delhi on May 26, 2026, from Client office to Guest house. Operator type: APP. Passenger: Frederick Srinivas. Ride id RID-378942.
 Amount charged: INR 327.70 (base INR 312.10, GST INR 15.60). Settled by UPI.
 GSTIN 21TSTAA0347X1Z7.
 ```

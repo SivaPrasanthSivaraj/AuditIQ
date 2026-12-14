@@ -1,0 +1,344 @@
+{
+  "accuracy": 0.8833,
+  "accuracy_ci95": [
+    0.8137,
+    0.9292
+  ],
+  "by_bill_style": {
+    "dev_invoice": {
+      "accuracy": 1.0,
+      "n": 24
+    },
+    "dev_narrative": {
+      "accuracy": 0.75,
+      "n": 24
+    },
+    "dev_pos": {
+      "accuracy": 1.0,
+      "n": 24
+    },
+    "tpl_a": {
+      "accuracy": 0.875,
+      "n": 24
+    },
+    "tpl_b": {
+      "accuracy": 0.7917,
+      "n": 24
+    }
+  },
+  "by_category": {
+    "CAB": {
+      "accuracy": 0.8667,
+      "n": 30
+    },
+    "FOOD": {
+      "accuracy": 0.975,
+      "n": 40
+    },
+    "HOTEL": {
+      "accuracy": 0.7143,
+      "n": 28
+    },
+    "TRAIN": {
+      "accuracy": 0.9545,
+      "n": 22
+    }
+  },
+  "confusion_matrix": {
+    "APPROVE": {
+      "APPROVE": 28,
+      "NEEDS_MORE_INFO": 12,
+      "REJECT": 0
+    },
+    "NEEDS_MORE_INFO": {
+      "APPROVE": 0,
+      "NEEDS_MORE_INFO": 45,
+      "REJECT": 0
+    },
+    "REJECT": {
+      "APPROVE": 0,
+      "NEEDS_MORE_INFO": 2,
+      "REJECT": 33
+    }
+  },
+  "decision_and_rule_accuracy": 0.825,
+  "errors": [
+    {
+      "claim_id": "CLM-309EC92F5C85",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    },
+    {
+      "claim_id": "CLM-5DE955026C38",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    },
+    {
+      "claim_id": "CLM-67884AD2F93C",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R10"
+      ],
+      "note": "local_no_reference",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    },
+    {
+      "claim_id": "CLM-71CE7B0A309F",
+      "label": [
+        "REJECT",
+        "R02"
+      ],
+      "note": "over_cap_denied+trip_pending",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    },
+    {
+      "claim_id": "CLM-728309E6CD67",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    },
+    {
+      "claim_id": "CLM-7343E4E5D1FD",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R09"
+      ]
+    },
+    {
+      "claim_id": "CLM-7E2CCC0B35A0",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R02"
+      ],
+      "note": "over_cap_no_approval+prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    },
+    {
+      "claim_id": "CLM-83507B8854F2",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R09"
+      ]
+    },
+    {
+      "claim_id": "CLM-841602495C0B",
+      "label": [
+        "REJECT",
+        "R05"
+      ],
+      "note": "personal_purpose+claimed_mismatch",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    },
+    {
+      "claim_id": "CLM-85CEB5190A73",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R09"
+      ],
+      "note": "name_mismatch",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    },
+    {
+      "claim_id": "CLM-8B45889C723C",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    },
+    {
+      "claim_id": "CLM-99615929FDE0",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    },
+    {
+      "claim_id": "CLM-9C0AE3DF0E0C",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R05"
+      ],
+      "note": "trip_pending+over_cap_approved",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    },
+    {
+      "claim_id": "CLM-9EE17B8A7159",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R12"
+      ],
+      "note": "stay_outside_trip+over_cap_limit_too_low",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    },
+    {
+      "claim_id": "CLM-A61A14A62675",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R10"
+      ],
+      "note": "anon_high",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R09"
+      ]
+    },
+    {
+      "claim_id": "CLM-BC9A22968C7F",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    },
+    {
+      "claim_id": "CLM-BDB0730AB42B",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    },
+    {
+      "claim_id": "CLM-D0EF021EC532",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R12"
+      ],
+      "note": "route_mismatch",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R09"
+      ]
+    },
+    {
+      "claim_id": "CLM-E11E6F7DB3D3",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    },
+    {
+      "claim_id": "CLM-E33422AD3BA6",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    },
+    {
+      "claim_id": "CLM-F7F474663B4D",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "clean",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    }
+  ],
+  "false_approval_rate": 0.0,
+  "false_approvals": 0,
+  "macro_f1": 0.8865,
+  "n": 120,
+  "per_class": {
+    "APPROVE": {
+      "f1": 0.8235,
+      "precision": 1.0,
+      "recall": 0.7,
+      "support": 40
+    },
+    "NEEDS_MORE_INFO": {
+      "f1": 0.8654,
+      "precision": 0.7627,
+      "recall": 1.0,
+      "support": 45
+    },
+    "REJECT": {
+      "f1": 0.9706,
+      "precision": 1.0,
+      "recall": 0.9429,
+      "support": 35
+    }
+  },
+  "should_not_approve": 80
+}

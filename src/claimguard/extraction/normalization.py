@@ -23,7 +23,10 @@ def parse_money(value: str) -> Decimal | None:
 
 def parse_date(value: str) -> date | None:
     candidate = value.strip().replace(",", "")
-    for pattern in ("%Y-%m-%d", "%d/%m/%Y", "%d-%m-%Y", "%d %b %Y", "%d %B %Y"):
+    candidate = re.sub(r"(?<=\d)(?:st|nd|rd|th)\b", "", candidate, flags=re.IGNORECASE).replace(".", "/") if re.fullmatch(r"\d{1,2}\.\d{1,2}\.\d{2,4}", candidate) else candidate
+    for pattern in (
+        "%Y-%m-%d", "%d/%m/%Y", "%d-%m-%Y", "%d %b %Y", "%d %B %Y", "%d-%b-%Y", "%d/%m/%y", "%d-%m-%y", "%B %d %Y", "%b %d %Y", "%d %b. %Y", "%b. %d %Y",
+    ):
         try:
             return datetime.strptime(candidate, pattern).date()
         except ValueError:

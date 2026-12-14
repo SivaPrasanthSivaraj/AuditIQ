@@ -1,5 +1,5 @@
 SYNTHETIC - NOT VALID FOR REIMBURSEMENT
 Cedar City Cabs 013
-Trip (reference CA237-D99435): ride on October 22, 2026, from Project site to Guest house. Operator type: APP. Passenger: Thomas Tandon. Ride id RID-687964.
+Trip (reference CA237-D99435): ride in Mumbai on October 22, 2026, from Project site to Guest house. Operator type: APP. Passenger: Thomas Tandon. Ride id RID-687964.
 Amount charged: INR 321.34 (base INR 306.04, GST INR 15.30). Settled by CASH.
 GSTIN 27TSTAA0237X1Z7.
