@@ -10,8 +10,9 @@ from psycopg.errors import UniqueViolation
 from claimguard.contracts import BillExtraction, ClaimForm
 from claimguard.db.connection import transaction
 from claimguard.db.repository import ClaimRepository
-from claimguard.domain import EvaluationContext
+from claimguard.domain import DecisionResult, EvaluationContext
 from claimguard.policy_engine import PolicyEngine
+from claimguard.retrieval import PolicyRetriever
 
 
 class _DryRunRollback(Exception):
@@ -30,6 +31,23 @@ class ClaimEvaluationService:
         history = repository.history(claim, bill, document_sha256)
         return EvaluationContext(claim=claim, bill=bill, employee=employee, trip=trip, approvals=approvals, history=history)
 
+    @staticmethod
+    def _with_policy_text(connection, result: DecisionResult, category: str | None) -> DecisionResult:
+        """Attach the cited rule's exact text and up to three related passages (full-text retrieval).
+
+        The rule text is explanation and audit context only; the decision itself is already fixed
+        by the deterministic engine. When ``policy_rules`` has no rows for this version (the policy
+        was not loaded) the result is returned unchanged.
+        """
+
+        retriever = PolicyRetriever(connection)
+        cited = retriever.rule(result.primary_rule_id, result.policy_version)
+        if cited is None:
+            return result
+        query = " ".join([result.reason, *result.missing_evidence])
+        related = retriever.related(query, result.policy_version, category=category, exclude=(result.primary_rule_id,))
+        return result.model_copy(update={"cited_rule": cited, "related_passages": related})
+
     def evaluate_and_persist(
         self,
         claim: ClaimForm,
@@ -43,10 +61,10 @@ class ClaimEvaluationService:
             repository = ClaimRepository(connection)
             existing = repository.existing_decision(claim.claim_id)
             if existing is not None:
-                return existing
+                return self._with_policy_text(connection, existing, claim.category.value)
             repository.lock_employee_day(claim.employee_id, claim.expense_date)
             context = self._context(repository, claim, bill, document_sha256)
-            result = self.engine.evaluate(context)
+            result = self._with_policy_text(connection, self.engine.evaluate(context), claim.category.value)
             try:
                 with connection.transaction():
                     repository.persist_claim_and_decision(claim, bill, result, vendor_id, document_sha256)
@@ -57,7 +75,7 @@ class ClaimEvaluationService:
                 if not history.duplicates.exact_accepted_claim_id:
                     raise
                 context = context.model_copy(update={"history": history})
-                result = self.engine.evaluate(context)
+                result = self._with_policy_text(connection, self.engine.evaluate(context), claim.category.value)
                 with connection.transaction():
                     repository.persist_claim_and_decision(claim, bill, result, vendor_id, document_sha256)
             return result

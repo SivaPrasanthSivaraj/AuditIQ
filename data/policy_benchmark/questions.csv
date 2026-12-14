@@ -1,0 +1,26 @@
+question_id,question,expected_rule
+Q01,"A cab ride that started at 8:30 pm from the client site back to my hotel, is it covered?",R03
+Q02,"I took a taxi to the airport in the afternoon for a client trip",R03
+Q03,"What is the most I can spend on food in one day?",R01
+Q04,"I had lunch and dinner on the same day and together they came to 950 rupees",R01
+Q05,"How much can a hotel room cost per night before it needs advance approval?",R02
+Q06,"My room is 5200 a night and nobody signed it off before check-in",R02
+Q07,"Which train classes may a G1 employee book?",R04
+Q08,"Am I allowed to travel in first AC on a train?",R04
+Q09,"Do I need an approved trip before I can claim anything?",R05
+Q10,"My trip request is still pending but I already have the bills",R05
+Q11,"The same restaurant bill was already reimbursed to a colleague",R06
+Q12,"I submitted an invoice again that was paid last month",R06
+Q13,"The bill does not show a total amount or a date",R07
+Q14,"The GST number printed on the bill looks wrong",R07
+Q15,"My hotel folio includes minibar and alcohol charges",R08
+Q16,"The guest name on the hotel booking is a different person and the company made the reservation",R09
+Q17,"The train ticket is in someone else's name",R09
+Q18,"I lost the receipt and only have a handwritten note for 450 rupees from a roadside stall",R10
+Q19,"The local cab receipt has no ride reference and no rider name",R10
+Q20,"I paid for a team dinner for four colleagues and want the whole bill back",R11
+Q21,"My hotel stay is outside the dates of the approved trip",R12
+Q22,"The ticket is for a different route than the one I was authorised to travel",R12
+Q23,"My train ticket was cancelled and the money came back but I claimed it anyway",R13
+Q24,"The bill total does not match the base amount plus tax",R14
+Q25,"Two similar bills from the same hotel with overlapping stay dates",R15

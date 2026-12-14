@@ -98,6 +98,13 @@ class RuleResult(StrictModel):
     missing_evidence: list[str] = Field(default_factory=list)
 
 
+class PolicyPassage(StrictModel):
+    rule_id: str
+    title: str
+    text: str
+    rank: float | None = None
+
+
 class DecisionResult(StrictModel):
     claim_id: str
     decision: Decision
@@ -108,4 +115,6 @@ class DecisionResult(StrictModel):
     rule_results: list[RuleResult]
     missing_evidence: list[str] = Field(default_factory=list)
     extraction_warnings: list[str] = Field(default_factory=list)
+    cited_rule: PolicyPassage | None = None
+    related_passages: list[PolicyPassage] = Field(default_factory=list)
 
