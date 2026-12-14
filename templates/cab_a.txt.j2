@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+{{ vendor_name }} - RIDE RECEIPT
+Ride ID: {{ details.ride_id or invoice_number or 'NOT SHOWN' }}
+Date/time: {{ bill_date }} {{ details.ride_time or bill_time or 'NOT SHOWN' }}
+Route: {{ details.pickup or 'NOT SHOWN' }} -> {{ details.drop or 'NOT SHOWN' }}
+Rider: {{ details.rider_name or 'NOT DISPLAYED' }}
+Provider type: {{ details.provider_type }}
+Pickup city: {{ details.pickup_city or 'NOT SHOWN' }} | Drop city: {{ details.drop_city or 'NOT SHOWN' }}
+Fare before tax INR {{ subtotal or 'NOT SHOWN' }}
+Tax INR {{ tax_amount or 'NOT SHOWN' }}
+Paid Amount INR {{ total_amount or 'NOT SHOWN' }}
+GSTIN: {{ gstin or 'NOT DISPLAYED' }} | Payment: {{ payment_method or 'NOT DISPLAYED' }}
+{% if boilerplate %}{{ boilerplate }}{% endif %}

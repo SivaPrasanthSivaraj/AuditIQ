@@ -1,0 +1,199 @@
+version: '1.0'
+effective_from: '2026-01-01'
+timezone: Asia/Kolkata
+currency: INR
+reject_priority: [R06, R05, R13, R08, R11, R01, R02, R03, R04]
+needs_info_priority: [R07, R14, R15, R05, R12, R09, R10, R11, R02, R03, R04, R13, R01]
+rules:
+  - id: R00
+    title: Eligible claim
+    description: Approve only after every mandatory applicable rule passes or is not applicable and no material evidence remains unresolved.
+    version: '1.0'
+    effective_from: '2026-01-01'
+    categories: ALL
+    priority: 999
+    handler: approve_when_clear
+    params: {}
+    failure_actions: {}
+    enabled: true
+    mandatory: true
+  - id: R01
+    title: Daily meal allowance
+    description: Cumulative approved or reimbursed FOOD including the current tax-inclusive claim must not exceed INR 800 per employee per local service day.
+    version: '1.0'
+    effective_from: '2026-01-01'
+    categories: [FOOD]
+    priority: 5
+    handler: cumulative_daily_cap
+    params: {limit: '800.00', statuses: [APPROVED, REIMBURSED]}
+    failure_actions: {exceeded: REJECT, missing_evidence: NEEDS_MORE_INFO}
+    enabled: true
+    mandatory: true
+  - id: R02
+    title: Hotel nightly room cap
+    description: HOTEL room-only total including tax divided by checkout-exclusive nights must not exceed INR 4000 unless a trusted prior approval covers the amount before check-in.
+    version: '1.0'
+    effective_from: '2026-01-01'
+    categories: [HOTEL]
+    priority: 6
+    handler: hotel_nightly_cap
+    params: {nightly_limit: '4000.00', checkout_exclusive: true}
+    failure_actions: {denied_approval: REJECT, missing_approval: NEEDS_MORE_INFO}
+    enabled: true
+    mandatory: true
+  - id: R03
+    title: Cab time or airport eligibility
+    description: CAB service is eligible only when it starts strictly after 21:00 local time or a trusted route proves an airport-related business trip; exactly 21:00 is not late.
+    version: '1.0'
+    effective_from: '2026-01-01'
+    categories: [CAB]
+    priority: 7
+    handler: cab_eligibility
+    params: {late_after: '21:00', airport_route_allowed: true}
+    failure_actions: {ineligible: REJECT, missing_evidence: NEEDS_MORE_INFO}
+    enabled: true
+    mandatory: true
+  - id: R04
+    title: Grade-based train class
+    description: TRAIN classes are G1 SL/2S/CC; G2 adds 3A/3E; G3 adds 2A/EC; 1A is ineligible in v1.
+    version: '1.0'
+    effective_from: '2026-01-01'
+    categories: [TRAIN]
+    priority: 8
+    handler: train_class_eligibility
+    params: {G1: [SL, 2S, CC], G2: [SL, 2S, CC, 3A, 3E], G3: [SL, 2S, CC, 3A, 3E, 2A, EC]}
+    failure_actions: {ineligible: REJECT, missing_evidence: NEEDS_MORE_INFO}
+    enabled: true
+    mandatory: true
+  - id: R05
+    title: Business authorisation
+    description: An approved business trip or verified local business authorisation and a business purpose are required.
+    version: '1.0'
+    effective_from: '2026-01-01'
+    categories: ALL
+    priority: 2
+    handler: business_context
+    params: {accepted_statuses: [APPROVED]}
+    failure_actions: {personal_or_denied: REJECT, unverified: NEEDS_MORE_INFO}
+    enabled: true
+    mandatory: true
+  - id: R06
+    title: Duplicate reimbursement
+    description: A bill already approved or reimbursed under the normalized vendor, invoice reference, bill date and amount key must not be reimbursed again across any employee.
+    version: '1.0'
+    effective_from: '2026-01-01'
+    categories: ALL
+    priority: 1
+    handler: exact_duplicate
+    params: {statuses: [APPROVED, REIMBURSED], global_scope: true}
+    failure_actions: {confirmed_duplicate: REJECT, conflicting_evidence: NEEDS_MORE_INFO}
+    enabled: true
+    mandatory: true
+  - id: R07
+    title: Required bill fields
+    description: Applicable required common and category fields, a positive amount, INR currency, covered policy version and trusted identity lookup must be available; an invalid displayed GSTIN requires clarification.
+    version: '1.0'
+    effective_from: '2026-01-01'
+    categories: ALL
+    priority: 10
+    handler: required_fields
+    params: {currency: INR, gstin_optional: true}
+    failure_actions: {missing_or_invalid: NEEDS_MORE_INFO}
+    enabled: true
+    mandatory: true
+  - id: R08
+    title: Personal charges excluded
+    description: Personal charges are ineligible and the requested amount must exclude them; v1 does not automatically partially reimburse a claim.
+    version: '1.0'
+    effective_from: '2026-01-01'
+    categories: ALL
+    priority: 4
+    handler: personal_charges
+    params: {partial_reimbursement: false}
+    failure_actions: {included: REJECT, unclear: NEEDS_MORE_INFO}
+    enabled: true
+    mandatory: true
+  - id: R09
+    title: Traveller ownership
+    description: HOTEL and TRAIN require exact normalized traveller identity or a corroborated name variant or booking; contradictory named FOOD or CAB receipts require clarification.
+    version: '1.0'
+    effective_from: '2026-01-01'
+    categories: ALL
+    priority: 12
+    handler: ownership
+    params: {fuzzy_name_alone_sufficient: false}
+    failure_actions: {unresolved: NEEDS_MORE_INFO}
+    enabled: true
+    mandatory: true
+  - id: R10
+    title: Anonymous receipt evidence
+    description: Anonymous FOOD or CAB up to INR 500 inclusive may use a declaration plus matching authorised context; higher values require claimant-linked payment or booking evidence, and local cabs always need a reference or corroboration.
+    version: '1.0'
+    effective_from: '2026-01-01'
+    categories: [FOOD, CAB]
+    priority: 13
+    handler: anonymous_evidence_threshold
+    params: {inclusive_limit: '500.00', local_cab_reference_required: true}
+    failure_actions: {missing_evidence: NEEDS_MORE_INFO}
+    enabled: true
+    mandatory: true
+  - id: R11
+    title: Group claim evidence
+    description: Group claims require approved participants, documented eligible costs and evidence that the claimant paid; v1 permits one payer to claim the full eligible bill and no split reimbursement.
+    version: '1.0'
+    effective_from: '2026-01-01'
+    categories: ALL
+    priority: 3
+    handler: group_claim
+    params: {split_reimbursement: false}
+    failure_actions: {known_ineligible: REJECT, missing_evidence: NEEDS_MORE_INFO}
+    enabled: true
+    mandatory: true
+  - id: R12
+    title: Trip date city and route alignment
+    description: Service date, city, stay interval or train route and journey date must fit the approved trip or local authorisation.
+    version: '1.0'
+    effective_from: '2026-01-01'
+    categories: ALL
+    priority: 11
+    handler: trip_alignment
+    params: {hotel_checkout_on_trip_end_only: true}
+    failure_actions: {unexplained_mismatch: NEEDS_MORE_INFO}
+    enabled: true
+    mandatory: true
+  - id: R13
+    title: Refund and cancellation net amount
+    description: Fully refunded or cancelled TRAIN, CAB or HOTEL costs cannot be claimed; a partial refund reduces the eligible net amount.
+    version: '1.0'
+    effective_from: '2026-01-01'
+    categories: [TRAIN, CAB, HOTEL]
+    priority: 3
+    handler: refund_net_amount
+    params: {claim_net_of_refund: true}
+    failure_actions: {recovered_cost_claimed: REJECT, unclear: NEEDS_MORE_INFO}
+    enabled: true
+    mandatory: true
+  - id: R14
+    title: Arithmetic and claimed amount reconciliation
+    description: The visible total must reconcile with available components within INR 0.01 and claimed amount must equal documented eligible net cost.
+    version: '1.0'
+    effective_from: '2026-01-01'
+    categories: ALL
+    priority: 9
+    handler: arithmetic_reconciliation
+    params: {tolerance: '0.01'}
+    failure_actions: {unexplained_mismatch: NEEDS_MORE_INFO}
+    enabled: true
+    mandatory: true
+  - id: R15
+    title: Near duplicate and overlap review
+    description: Similar vendor/reference/date/amount combinations and overlapping HOTEL stays are review cases rather than proof of fraud.
+    version: '1.0'
+    effective_from: '2026-01-01'
+    categories: ALL
+    priority: 8
+    handler: near_duplicate_review
+    params: {automatic_reject: false}
+    failure_actions: {unresolved: NEEDS_MORE_INFO}
+    enabled: true
+    mandatory: true

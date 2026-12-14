@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+RAIL E-TICKET (FICTIONAL)
+{{ vendor_name }} | Ticket {{ invoice_number or 'NOT SHOWN' }}
+Issued {{ bill_date }} {{ bill_time or '' }}
+Name(s) {{ details.passenger_names | join(' / ') if details.passenger_names else 'NOT DISPLAYED' }}
+{{ details.origin or 'NOT SHOWN' }} -> {{ details.destination or 'NOT SHOWN' }}
+Travel date {{ details.journey_date or bill_date }}
+Travel class {{ details.travel_class or 'NOT SHOWN' }}
+Booking status {{ details.booking_status or 'NOT SHOWN' }}
+Subtotal INR {{ subtotal or 'NOT SHOWN' }} | Tax INR {{ tax_amount or 'NOT SHOWN' }}
+PAID INR {{ total_amount or 'NOT SHOWN' }} | REFUNDED INR {{ details.refunded_amount or '0.00' }}
+GSTIN {{ gstin or 'NOT DISPLAYED' }} | Payment {{ payment_method or 'NOT DISPLAYED' }}
+{% if boilerplate %}Message: {{ boilerplate }}{% endif %}

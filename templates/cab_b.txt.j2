@@ -1,0 +1,12 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+LOCAL/APP CAB VOUCHER
+Provider {{ vendor_name }} | Receipt No. {{ invoice_number or 'NOT SHOWN' }}
+Service date {{ bill_date }} | Start {{ details.ride_time or bill_time or 'NOT SHOWN' }}
+Provider type {{ details.provider_type }} | Rider {{ details.rider_name or 'NOT DISPLAYED' }}
+Pickup {{ details.pickup or 'NOT SHOWN' }} ({{ details.pickup_city or 'NOT SHOWN' }})
+Drop {{ details.drop or 'NOT SHOWN' }} ({{ details.drop_city or 'NOT SHOWN' }})
+Distance {{ details.distance_km or 'N/A' }} km
+Base fare INR {{ subtotal or 'NOT SHOWN' }} | Tax INR {{ tax_amount or 'NOT SHOWN' }}
+NET FARE INR {{ total_amount or 'NOT SHOWN' }}
+GSTIN {{ gstin or 'NOT DISPLAYED' }} | Payment {{ payment_method or 'NOT DISPLAYED' }}
+{% if boilerplate %}Memo: {{ boilerplate }}{% endif %}
