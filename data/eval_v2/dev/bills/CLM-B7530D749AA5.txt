@@ -1,0 +1,18 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX INVOICE - Delta Mobility 004
+====================================
+Bill No                 : CA228-D20923
+Bill Date               : 10 April 2026
+Time                    : 18:48
+Place                   : Kochi
+Trip ID                 : RID-606386
+Pick-up                 : Conference venue
+Drop-off                : Guest house
+Trip start              : 18:48
+Operator type           : APP
+Passenger               : Mason Murthy
+Taxable value           : 477.60
+GST charged             : 23.88
+Amount Payable          : 501.48
+GSTIN                   : 25TSTAA0228X1Z8
+Mode of payment         : CARD

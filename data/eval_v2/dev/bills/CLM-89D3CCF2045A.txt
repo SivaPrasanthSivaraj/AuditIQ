@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+LOCAL/APP CAB VOUCHER
+Provider Blue Taxi 072 | Receipt No. CA296-D95966
+Ride ID RID-742506
+Service date 2026-03-18 | Start 06:54
+Provider type APP | Rider NOT DISPLAYED
+Pickup Airport terminal (Hyderabad)
+Drop Client office (Hyderabad)
+Distance 29 km
+Base fare INR 343.90 | Tax INR 17.20
+NET FARE INR 361.10
+GSTIN 27TSTAA0296X1Z6 | Payment UPI
+

@@ -1,0 +1,5 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Cedar Bistro 063
+Bill (reference FO062-D41506): the customer dined with us on September 27, 2026 at 21:12 in Bengaluru. Meal: DINNER.
+Amount charged: INR 322.78 (base INR 307.41, GST INR 15.37). Settled by CARD.
+GSTIN 24TSTAA0062X1Z2.

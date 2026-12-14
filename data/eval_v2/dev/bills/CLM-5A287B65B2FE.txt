@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Urban Cafe 050
+Invoice: FO049-D78111
+Date: 2026-04-27  Time: 11:12
+City: Kochi
+Customer: Advaith Deo
+Meal: LUNCH
+Subtotal: INR 179.94
+Tax: INR 9.00
+Grand Total: INR 188.94
+GSTIN: NOT DISPLAYED
+Payment: CARD
+

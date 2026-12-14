@@ -1,5 +1,7 @@
 from pathlib import Path
 
+import pytest
+
 from claimguard.generation.company import generate_employees, generate_trips, generate_vendors
 from claimguard.generation.rng import derived_seed, opaque_id
 from claimguard.generation.validation import validate_dataset
@@ -29,6 +31,10 @@ def test_company_master_generation_is_reproducible() -> None:
     assert trips_a == trips_b
 
 
+@pytest.mark.skipif(
+    not (PROJECT_ROOT / "data" / "generated" / "private" / "test_labels.jsonl").exists(),
+    reason="v1 private TEST labels are not part of the repository; the check only applies to the original v1 workspace",
+)
 def test_full_generated_artifacts_validate() -> None:
     result = validate_dataset(PROJECT_ROOT, PROJECT_ROOT / "data" / "generated")
     assert result["master_rows"] == 50_150

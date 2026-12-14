@@ -1,0 +1,17 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX INVOICE - Metro Suites 098
+====================================
+Bill No                 : HO447-D82640
+Bill Date               : 21 October 2026
+Place                   : Mumbai
+Billed to               : Wahab Oak
+Reservation             : HT-746002
+Guest name              : Wahab Oak
+Arrival                 : 2026-10-21
+Departure               : 2026-10-22
+Room charges incl. GST  : 4,000.01
+Taxable value           : 3,809.53
+GST charged             : 190.48
+Amount Payable          : 4,000.01
+GSTIN                   : 25TSTAA0447X1Z7
+Mode of payment         : CASH

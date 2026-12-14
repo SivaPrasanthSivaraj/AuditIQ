@@ -1,0 +1,18 @@
+From: no-reply@deltataxi114.example
+Subject: Your ride receipt [CA338-T89641]
+X-Synthetic: NOT VALID FOR REIMBURSEMENT
+
+Hello there,
+
+Your ride with Delta Taxi 114 in Chennai on 11 January 2026 (pick-up at 22:05) is complete.
+Pick-up: Airport terminal
+Drop: Hotel
+Driver partner type: APP
+Ride ID: RID-950991
+
+Fare/charges Rs. 212.92 plus GST Rs. 10.65.
+Total charged: Rs. 223.57 (all taxes included), paid via UPI.
+Supplier GSTIN: 22TSTAA0338X1Z8
+
+Regards,
+Team Delta Taxi 114

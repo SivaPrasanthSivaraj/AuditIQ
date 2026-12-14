@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Delta Cafe 124
+Invoice: FO123-D98749
+Date: 2026-01-12  Time: 18:02
+City: Chennai
+Customer: Diya Sama
+Meal: DINNER
+Subtotal: INR 749.96
+Tax: INR 37.50
+Grand Total: INR 787.46
+GSTIN: 25TSTAA0123X1Z3
+Payment: CARD
+

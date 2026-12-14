@@ -1,0 +1,4 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Lotus Rail Tickets 027
+Ticket (reference TR476-D88178) (booking TR-176812): Tamanna Sami travelling Mumbai to Pune on 2026-01-11 in class 1A. Booking status: CONFIRMED.
+Amount charged: INR 3,699.08 (base INR 3,522.93, GST INR 176.15). Settled by CARD.

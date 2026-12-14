@@ -1,0 +1,19 @@
+From: no-reply@urbanresidency01.example
+Subject: Your stay receipt [HO359-T29910]
+X-Synthetic: NOT VALID FOR REIMBURSEMENT
+
+Hello Widisha Kala,
+
+Your stay at Urban Residency 010, Chennai, is confirmed and settled.
+Guest(s): Widisha Kala
+Reservation number: HT-304772
+Arrival: 31 October 2026
+Departure: 4 November 2026
+
+Receipt date: 31 October 2026
+Fare/charges Rs. 12,390.21 plus GST Rs. 619.51.
+Paid via CARD.
+Supplier GSTIN: 22TSTAA0359X1Z9
+
+Regards,
+Team Urban Residency 010

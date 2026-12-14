@@ -1,0 +1,14 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+RAIL E-TICKET (FICTIONAL)
+Aster Travel Desk 011 | Ticket TR460-D95908
+PNR TR-640128
+Issued 2026-09-10 
+Name(s) Advika Kaur
+Chennai -> Pune
+Travel date 2026-09-10
+Travel class SL
+Booking status CONFIRMED
+Subtotal INR 578.01 | Tax INR 28.90
+PAID INR 606.91 | REFUNDED INR 0.00
+GSTIN 28TSTAA0460X1Z0 | Payment CASH
+

@@ -1,0 +1,19 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX INVOICE - Kaveri Rail Desk 046
+====================================
+Bill No                 : TR495-D97617
+Bill Date               : 27 February 2026
+Place                   : Delhi
+Billed to               : Nathaniel Garg
+PNR                     : TR-360398
+Traveller(s)            : Nathaniel Garg / Lavanya Mutti / Lajita Nazareth
+From                    : Mumbai
+To                      : Delhi
+Date of travel          : 2026-02-27
+Class of travel         : SL
+Ticket status           : CONFIRMED
+Taxable value           : 842.43
+GST charged             : 42.12
+Amount Payable          : 884.55
+GSTIN                   : 21TSTAA0495X1Z5
+Mode of payment         : CARD

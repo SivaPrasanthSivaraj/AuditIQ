@@ -1,0 +1,54 @@
+{
+  "fulltext": {
+    "recall_at_1": 0.6,
+    "recall_at_3": 0.92
+  },
+  "ilike": {
+    "recall_at_1": 0.68,
+    "recall_at_3": 0.88
+  },
+  "misses_at_3": {
+    "fulltext": [
+      {
+        "expected": "R01",
+        "id": "Q04",
+        "top3": []
+      },
+      {
+        "expected": "R05",
+        "id": "Q10",
+        "top3": [
+          "R12",
+          "R07",
+          "R06"
+        ]
+      }
+    ],
+    "ilike": [
+      {
+        "expected": "R01",
+        "id": "Q04",
+        "top3": []
+      },
+      {
+        "expected": "R10",
+        "id": "Q18",
+        "top3": [
+          "R00",
+          "R02",
+          "R09"
+        ]
+      },
+      {
+        "expected": "R12",
+        "id": "Q22",
+        "top3": [
+          "R03",
+          "R09",
+          "R11"
+        ]
+      }
+    ]
+  },
+  "questions": 25
+}

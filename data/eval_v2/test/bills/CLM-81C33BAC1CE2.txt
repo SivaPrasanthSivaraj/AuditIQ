@@ -1,0 +1,20 @@
+KAVERI RAIL TICKETS 026
+(synthetic document - not valid for reimbursement)
+|--------------------------------------------|
+| Inv. No.                | TR475-T60071
+| Dt.                     | 01/02/2026
+| Station/City            | Mumbai
+| M/s                     | Saumya Mani
+| PNR No.                 | TR-418714
+| Passenger name(s)       | Saumya Mani
+| Boarding stn            | Mumbai
+| Destination stn         | Chennai
+| Date of journey         | 01/02/2026
+| Class                   | 3E
+| Ticket status           | CONFIRMED
+| Basic value (Rs.)       | 1,434.43
+| GST (Rs.)               | 71.72
+| Bill value (Rs.)        | 1,506.15
+| GST No.                 | 21TSTAA0475X1Z5
+| Pmt                     | CARD
+|--------------------------------------------|

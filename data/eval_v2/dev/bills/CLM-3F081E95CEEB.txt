@@ -1,0 +1,14 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Urban Taxi 120 - RIDE RECEIPT
+Ride ID: RID-978921
+Invoice: CA344-D43464
+Date/time: 2026-11-21 12:20
+Route: Airport terminal -> Client office
+Rider: Hemani Pandit
+Provider type: LOCAL
+Pickup city: Mumbai | Drop city: Mumbai
+Fare before tax INR 677.78
+Tax INR 33.89
+Paid Amount INR 711.67
+GSTIN: 28TSTAA0344X1Z4 | Payment: UPI
+

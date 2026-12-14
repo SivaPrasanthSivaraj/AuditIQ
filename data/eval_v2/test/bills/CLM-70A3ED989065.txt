@@ -1,0 +1,18 @@
+From: no-reply@cedarcitycabs093.example
+Subject: Your ride receipt [CA317-T98758]
+X-Synthetic: NOT VALID FOR REIMBURSEMENT
+
+Hello there,
+
+Your ride with Cedar City Cabs 093 in Bengaluru on 23 November 2026 (pick-up at 21:15) is complete.
+Pick-up: Client office
+Drop: Guest house
+Driver partner type: APP
+Ride ID: RID-582729
+
+Fare/charges Rs. 204.10 plus GST Rs. 10.21.
+Total charged: Rs. 214.31 (all taxes included), paid via CASH.
+Supplier GSTIN: 26TSTAA0317X1Z7
+
+Regards,
+Team Cedar City Cabs 093

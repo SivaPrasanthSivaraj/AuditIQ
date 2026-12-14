@@ -1,0 +1,17 @@
+LOTUS SUITES 057
+(synthetic document - not valid for reimbursement)
+|--------------------------------------------|
+| Inv. No.                | HO406-T25178
+| Dt.                     | 08/01/2026
+| Station/City            | Pune
+| M/s                     | Zilmil Singhal
+| Bkg. Ref.               | HT-753570
+| Name of guest(s)        | Zilmil Singhal
+| Date of arrival         | 08/01/2026
+| Date of departure       | 09/01/2026
+| Room rent with GST (Rs.)| 3,170.26
+| Basic value (Rs.)       | 3,019.30
+| GST (Rs.)               | 226.96
+| Bill value (Rs.)        | 3,170.26
+| Pmt                     | UPI
+|--------------------------------------------|

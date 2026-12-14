@@ -1,0 +1,14 @@
+From: no-reply@bluekitchen052.example
+Subject: Your order receipt [FO051-T32035]
+X-Synthetic: NOT VALID FOR REIMBURSEMENT
+
+Hello Matthew Parekh,
+
+Thanks for dining at Blue Kitchen 052, Pune, on 9 May 2026 at 12:44. You had lunch.
+
+Fare/charges Rs. 637.47 plus GST Rs. 31.87.
+Total charged: Rs. 669.34 (all taxes included), paid via UPI.
+Supplier GSTIN: 23TSTAA0051X1Z1
+
+Regards,
+Team Blue Kitchen 052

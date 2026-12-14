@@ -1,0 +1,15 @@
+DELTA MEALS 074
+(synthetic document - not valid for reimbursement)
+|--------------------------------------------|
+| Inv. No.                | FO073-T93070
+| Dt.                     | 08/07/2026
+| Time                    | 20:07
+| Station/City            | Chennai
+| M/s                     | William Sha
+| Particulars             | DINNER
+| Basic value (Rs.)       | 536.71
+| GST (Rs.)               | 26.84
+| Bill value (Rs.)        | 563.55
+| GST No.                 | 29TSTAA00O1X1Z1
+| Pmt                     | UPI
+|--------------------------------------------|

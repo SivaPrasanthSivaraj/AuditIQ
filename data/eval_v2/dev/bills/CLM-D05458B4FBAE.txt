@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+LOCAL/APP CAB VOUCHER
+Provider Elm City Cabs 055 | Receipt No. CA279-00028790
+Ride ID RID-00028790
+Service date 2026-06-15 | Start 22:54
+Provider type LOCAL | Rider Utkarsh Dara
+Pickup Airport terminal (Delhi)
+Drop Client office (Delhi)
+Distance 13 km
+Base fare INR 187.58 | Tax INR 9.38
+NET FARE INR 196.96
+GSTIN 28TSTAA0279X1Z9 | Payment CASH
+

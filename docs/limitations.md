@@ -1,0 +1,28 @@
+# Known limitations
+
+Written from what we observed in this repository, not from a wish list.
+
+## Evaluation and data
+- All data is synthetic. Bills are generated from known facts by nine style renderers (five for DEV, four for TEST). TEST styles differ from DEV styles on purpose, but they are still templates written by the same team; real scans, OCR noise beyond a simple label-only simulation, handwriting and multi-page PDFs are not covered. See `docs/eval_set_v2.md`.
+- DEV labels are the generator's intended label, computed by an oracle that applies the policy's priority lists. They test that the system agrees with the policy as written, not that the policy is right. TEST labels are written by a human (Member 1) and the agreement with the generator's intent is reported in `docs/evaluation.md` once available.
+- The regex extractor was fixed using DEV errors, so its DEV score is optimistic. The honest generalisation estimate is the one-shot TEST score.
+- The DEV and TEST claim mix is deliberately enriched with rule-violating cases and boundary amounts (about 20% within ±2% of a limit). It is not a natural prevalence, so accuracy here is not what a deployed system would see.
+- n = 120 DEV and n = 60 TEST claims; confidence intervals are wide (Wilson 95% intervals are reported).
+- No LLM result is claimed anywhere unless it appears in `reports/`. The Gemini client has not been exercised against the live service in this repository; it is covered by tests with a fake client and by cached responses once the cache is populated.
+
+## Policy engine (found on DEV)
+- R05 treats a purpose as personal only when it contains a keyword from a fixed list. Purposes such as "Visiting relatives" contain none, so a personal trip with a plain phrase is not rejected (the one DEV error with gold extraction, claim CLM-841602495C0B). The TEST set has a disjoint pool of such plain phrases, so TEST accuracy will show this gap. We did not add DEV phrases to the list, because that would tune on the examples.
+- R14 compares the claimed amount with the bill total. A claim correctly reduced by a refund or personal charge would be flagged as a mismatch, so the generator does not produce that case.
+- `decisions.primary_rule_id` in `sql/001_schema.sql` is constrained to `R00`–`R15`; new policy rules need a migration that relaxes the check.
+
+## Extraction
+- `regex-v2` is a set of label patterns. Layouts it has not seen (different labels, languages, unlabelled totals) fall to NEEDS_MORE_INFO through R07, which is safe but costs accuracy.
+- Some DEV prose styles omit fields that exist in the claim (for example the hotel city). Those fields stay empty; they are not guessed.
+- The LLM extractor can only keep values that appear in the bill text, so it cannot repair a bill with a missing field.
+
+## Retrieval
+- The benchmark has 25 questions written by us; it is a sanity check of the retrieval step, not a held-out result. Full-text search and an `ILIKE` baseline are close on it (see `docs/evaluation.md`); no embedding retrieval was built.
+- Retrieved passages do not influence the decision.
+
+## System
+- Attachments and internal approvals are simulated records, not authenticated documents.

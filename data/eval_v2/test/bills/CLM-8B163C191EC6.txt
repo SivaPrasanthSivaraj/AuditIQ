@@ -1,0 +1,17 @@
+From: no-reply@kavericitycabs09.example
+Subject: Your ride receipt
+X-Synthetic: NOT VALID FOR REIMBURSEMENT
+
+Hello there,
+
+Your ride with Kaveri City Cabs 096 in Hyderabad on 25 September 2026 (pick-up at 09:20) is complete.
+Pick-up: Airport terminal
+Drop: Client office
+Driver partner type: LOCAL
+
+Fare/charges Rs. 174.24 plus GST Rs. 8.71.
+Total charged: Rs. 182.95 (all taxes included), paid via UPI.
+Supplier GSTIN: 23TSTAA0320X1Z0
+
+Regards,
+Team Kaveri City Cabs 096

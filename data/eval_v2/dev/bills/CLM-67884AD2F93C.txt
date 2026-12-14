@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Blue Transit 062 - RIDE RECEIPT
+Ride ID: NOT SHOWN
+Date/time: 2026-03-01 21:01
+Route: Client office -> Hotel
+Rider: NOT DISPLAYED
+Provider type: LOCAL
+Pickup city: Hyderabad | Drop city: Hyderabad
+Fare before tax INR 476.19
+Tax INR 23.81
+Paid Amount INR 500.00
+GSTIN: 27TSTAA0286X1Z6 | Payment: CARD
+

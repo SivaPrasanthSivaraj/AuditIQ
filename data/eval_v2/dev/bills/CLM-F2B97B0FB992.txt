@@ -1,0 +1,5 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Cedar Mobility 123
+Trip (reference CA347-D96991): ride in Delhi on May 26, 2026, from Client office to Guest house. Operator type: APP. Passenger: Frederick Srinivas. Ride id RID-378942.
+Amount charged: INR 327.70 (base INR 312.10, GST INR 15.60). Settled by UPI.
+GSTIN 21TSTAA0347X1Z7.

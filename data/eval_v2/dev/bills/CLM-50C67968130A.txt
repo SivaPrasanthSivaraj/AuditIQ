@@ -1,0 +1,14 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX INVOICE - Elm Bistro 185
+====================================
+Bill No                 : FO184-D66998
+Bill Date               : 5 October 2026
+Time                    : 10:24
+Place                   : Bengaluru
+Billed to               : Vedika Sane
+Meal                    : BREAKFAST
+Taxable value           : 746.85
+GST charged             : 37.34
+Amount Payable          : 784.19
+GSTIN                   : 22TSTAA0184X1Z4
+Mode of payment         : CARD

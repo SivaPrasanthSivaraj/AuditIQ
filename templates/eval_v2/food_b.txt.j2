@@ -1,0 +1,11 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX RECEIPT | {{ vendor_name }} | {{ bill_city }}
+Receipt No. {{ invoice_number or 'NOT SHOWN' }}
+Served {{ bill_date }} at {{ bill_time or 'NOT SHOWN' }}
+{% if customer_name %}Billed to {{ customer_name }}
+{% endif %}{{ details.meal_type or 'FOOD' }}: INR {{ subtotal or 'NOT SHOWN' }}
+GST: INR {{ tax_amount or 'NOT SHOWN' }}
+PAID AMOUNT INR {{ total_amount or 'NOT SHOWN' }}
+Tax identifier: {{ gstin or 'UNREGISTERED / NOT DISPLAYED' }}
+Payment method: {{ payment_method or 'NOT DISPLAYED' }}
+{% if boilerplate %}Note: {{ boilerplate }}{% endif %}

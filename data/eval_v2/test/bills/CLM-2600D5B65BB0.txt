@@ -1,0 +1,14 @@
+From: no-reply@kavericafe046.example
+Subject: Your order receipt [FO045-T76344]
+X-Synthetic: NOT VALID FOR REIMBURSEMENT
+
+Hello there,
+
+Thanks for dining at Kaveri Cafe 046, Kochi, on 22 January 2026 at 19:06. You had dinner.
+
+Fare/charges Rs. 392.64 plus GST Rs. 19.63.
+Total charged: Rs. 412.27 (all taxes included), paid via UPI.
+Supplier GSTIN: 21TSTAA0045X1Z5
+
+Regards,
+Team Kaveri Cafe 046

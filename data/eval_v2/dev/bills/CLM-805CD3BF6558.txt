@@ -1,0 +1,17 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX INVOICE - Delta Residency 084
+====================================
+Bill No                 : HO433-D65347
+Bill Date               : 4 August 2026
+Place                   : Kochi
+Billed to               : Thomas Tandon
+Reservation             : HT-787001
+Guest name              : Thomas Tandon
+Arrival                 : 2026-08-04
+Departure               : 2026-08-06
+Room charges incl. GST  : 3,758.04
+Taxable value           : 3,579.09
+GST charged             : 178.95
+Amount Payable          : 3,758.04
+GSTIN                   : 28TSTAA0433X1Z3
+Mode of payment         : CARD

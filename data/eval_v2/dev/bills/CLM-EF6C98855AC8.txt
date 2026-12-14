@@ -1,0 +1,14 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+RAIL E-TICKET (FICTIONAL)
+Cedar Rail Tickets 023 | Ticket TR472-D61609
+PNR TR-376722
+Issued 2026-08-26 
+Name(s) Chakrika Bora
+Pune -> Hyderabad
+Travel date 2026-08-26
+Travel class 2S
+Booking status CONFIRMED
+Subtotal INR 389.08 | Tax INR 19.45
+PAID INR 408.53 | REFUNDED INR 0.00
+GSTIN 26TSTAA0472X1Z2 | Payment CARD
+

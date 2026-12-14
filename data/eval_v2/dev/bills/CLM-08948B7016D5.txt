@@ -1,0 +1,5 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Kaveri Cafe 006
+Bill (reference FO005-00010534): the customer dined with us on February 16, 2026 at 13:00 in Chennai. Meal: BREAKFAST.
+Amount charged: INR 241.80 (base INR 230.29, GST INR 11.51). Settled by UPI.
+GSTIN 23TSTAA0005X1Z5.

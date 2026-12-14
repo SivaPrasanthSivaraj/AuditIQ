@@ -1,0 +1,15 @@
+[transcription of handwritten receipt - synthetic, not valid for reimbursement]
+Lotus Journey Desk 037, Bengaluru
+Bill no. TR486-T35181      Date 15/07/26
+Received with thanks from Oviya Chada Rs. 1397.33/- (rupees one thousand three hundred ninety-seven only) towards train ticket.
+passenger(s): Oviya Chada
+Bengaluru to Mumbai
+journey 15/07/26
+class 3E
+status CANCELLED
+pnr TR-207498
+refund given Rs. 1397.33
+(basic 1330.79 + gst 66.54)
+GST no. GSTIN-PENDING
+paid by upi
+sd/- (signature)

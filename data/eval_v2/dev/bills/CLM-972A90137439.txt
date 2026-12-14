@@ -1,0 +1,18 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX INVOICE - Elm Transit 025
+====================================
+Bill No                 : CA249-D55264
+Bill Date               : 29 January 2026
+Time                    : 21:40
+Place                   : Kochi
+Trip ID                 : RID-455342
+Pick-up                 : Project site
+Drop-off                : Guest house
+Trip start              : 21:40
+Operator type           : APP
+Passenger               : Bakhshi Oak
+Taxable value           : 726.07
+GST charged             : 36.30
+Amount Payable          : 762.37
+GSTIN                   : 23TSTAA0249X1Z9
+Mode of payment         : UPI

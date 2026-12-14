@@ -1,0 +1,14 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Nova Mobility 049 - RIDE RECEIPT
+Ride ID: RID-787982
+Invoice: CA273-D86711
+Date/time: 2026-08-01 21:37
+Route: Client office -> Airport terminal
+Rider: Yashasvi Sule
+Provider type: APP
+Pickup city: Kochi | Drop city: Kochi
+Fare before tax INR 530.86
+Tax INR 26.54
+Paid Amount INR 557.40
+GSTIN: NOT DISPLAYED | Payment: CARD
+

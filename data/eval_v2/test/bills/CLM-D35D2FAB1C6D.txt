@@ -1,0 +1,15 @@
+NOVA BISTRO 069
+(synthetic document - not valid for reimbursement)
+|--------------------------------------------|
+| Inv. No.                | FO068-T59583
+| Dt.                     | 06/01/2026
+| Time                    | 10:14
+| Station/City            | Hyderabad
+| M/s                     | Ranbir Shere
+| Particulars             | BREAKFAST
+| Basic value (Rs.)       | 182.11
+| GST (Rs.)               | 9.11
+| Bill value (Rs.)        | 191.22
+| GST No.                 | 27TSTAA0068X1Z8
+| Pmt                     | CARD
+|--------------------------------------------|

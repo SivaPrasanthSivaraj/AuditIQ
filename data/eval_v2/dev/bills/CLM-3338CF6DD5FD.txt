@@ -1,0 +1,12 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX INVOICE - Aster Kitchen 211
+====================================
+Bill No                 : FO210-D16851
+Bill Date               : 23 March 2026
+Time                    : 22:23
+Place                   : Chennai
+Meal                    : DINNER
+Taxable value           : 546.95
+GST charged             : 27.35
+Amount Payable          : 574.30
+Mode of payment         : CARD

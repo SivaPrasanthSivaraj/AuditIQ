@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Cedar Kitchen 093
+Invoice: FO092-D96077
+Date: 2026-06-10  Time: 17:00
+City: Hyderabad
+Customer: Isaac Chahal
+Meal: DINNER
+Subtotal: INR 436.39
+Tax: INR 21.82
+Grand Total: INR 458.21
+GSTIN: 22TSTAA0092X1Z2
+Payment: CARD
+

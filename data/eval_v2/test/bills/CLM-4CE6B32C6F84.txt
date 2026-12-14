@@ -1,0 +1,18 @@
+CEDAR SUITES 093
+(synthetic document - not valid for reimbursement)
+|--------------------------------------------|
+| Inv. No.                | HO442-T68964
+| Dt.                     | 10/02/2026
+| Station/City            | Bengaluru
+| M/s                     | Arjun Thaker
+| Bkg. Ref.               | HT-310361
+| Name of guest(s)        | Arjun Thaker
+| Date of arrival         | 10/02/2026
+| Date of departure       | 12/02/2026
+| Room rent with GST (Rs.)| 7,618.52
+| Basic value (Rs.)       | 7,255.73
+| GST (Rs.)               | 362.79
+| Bill value (Rs.)        | 7,618.52
+| GST No.                 | 28TSTAA0442X1Z2
+| Pmt                     | CARD
+|--------------------------------------------|

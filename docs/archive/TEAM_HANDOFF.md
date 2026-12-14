@@ -162,7 +162,7 @@ The first extractor implementation incorrectly matched `Subtotal` as `Total`; th
 Run from the `claimguard` directory:
 
 ```powershell
-Set-Location "E:\College\Sem 7\CDOT\claimguard"
+Set-Location "<project root>"
 .\.venv\Scripts\Activate.ps1
 $env:PYTHONPATH = (Resolve-Path ".\src").Path
 $env:DATABASE_URL = "postgresql://claimguard:change-me@localhost:5432/claimguard"

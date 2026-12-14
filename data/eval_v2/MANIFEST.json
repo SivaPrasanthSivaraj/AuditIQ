@@ -1,0 +1,16 @@
+{
+  "eval_seed": 20261215,
+  "generator_version": "eval-v2.1",
+  "history_seed": 20261214,
+  "splits": {
+    "dev": {
+      "claims": 120,
+      "llm_fallbacks": []
+    },
+    "test": {
+      "claims": 60,
+      "llm_fallbacks": []
+    }
+  },
+  "writer": "styles"
+}

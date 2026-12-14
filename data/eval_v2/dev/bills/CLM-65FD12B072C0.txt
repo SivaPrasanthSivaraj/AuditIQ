@@ -1,0 +1,12 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Kaveri Cafe 206
+Invoice: FO205-D63494
+Date: 2026-10-16  Time: 11:38
+City: Bengaluru
+Meal: LUNCH
+Subtotal: INR 247.00
+Tax: INR 12.35
+Grand Total: INR 259.35
+GSTIN: INVALID-GSTIN
+Payment: CARD
+

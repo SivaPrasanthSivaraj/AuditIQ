@@ -1,0 +1,5 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Delta Rail Desk 004
+Ticket (reference TR453-D11726) (booking TR-105402): Yashasvi Sule travelling Bengaluru to Chennai on 2026-08-27 in class 3E. Booking status: CONFIRMED.
+Amount charged: INR 1,457.50 (base INR 1,388.10, GST INR 69.40). Settled by CARD.
+GSTIN 21TSTAA0453X1Z3.

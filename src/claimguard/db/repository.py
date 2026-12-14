@@ -9,7 +9,6 @@ from decimal import Decimal
 from pathlib import Path
 
 from psycopg import Connection
-from psycopg.errors import UniqueViolation
 
 from claimguard.contracts import BillExtraction, ClaimForm, Decision
 from claimguard.db.canonical import canonical_bill_key

@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+LOCAL/APP CAB VOUCHER
+Provider Metro Transit 068 | Receipt No. CA292-D79158
+Ride ID RID-724602
+Service date 2026-07-04 | Start 08:30
+Provider type APP | Rider Alexander Kunda
+Pickup Airport terminal (Delhi)
+Drop Client office (Delhi)
+Distance 9 km
+Base fare INR 696.51 | Tax INR 34.83
+NET FARE INR 731.34
+GSTIN 22TSTAA0292X1Z2 | Payment CARD
+

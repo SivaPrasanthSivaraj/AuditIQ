@@ -1,0 +1,4 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Delta City Cabs 014
+Trip (reference CA238-D84174): ride in Pune on July 21, 2026, starting 15:07, from Client office to Airport terminal. Operator type: APP. Ride id RID-729888.
+Amount charged: INR 479.96 (base INR 457.10, GST INR 22.86). Settled by CASH.

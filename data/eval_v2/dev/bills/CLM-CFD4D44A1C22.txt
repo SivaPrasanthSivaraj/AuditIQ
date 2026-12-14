@@ -1,0 +1,14 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX INVOICE - Cedar Kitchen 133
+====================================
+Bill No                 : FO132-D98137
+Bill Date               : 12 July 2026
+Time                    : 09:22
+Place                   : Mumbai
+Billed to               : Chatresh Nath
+Meal                    : BREAKFAST
+Taxable value           : 205.33
+GST charged             : 10.27
+Amount Payable          : 215.60
+GSTIN                   : 24TSTAA0132X1Z2
+Mode of payment         : CASH
