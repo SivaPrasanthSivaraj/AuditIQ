@@ -10,7 +10,6 @@ from pydantic import Field, model_validator
 
 from claimguard.contracts import (
     BillExtraction,
-    Category,
     ClaimForm,
     Decision,
     EvidenceStatus,

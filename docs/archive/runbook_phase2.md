@@ -1,11 +1,11 @@
 # Phase 2 verification commands — run by the team
 
-The coding agent did not execute these commands. Run them from `E:\College\Sem 7\CDOT\claimguard` and return full output, including warnings and failures.
+The coding agent did not execute these commands. Run them from `<project root>` and return full output, including warnings and failures.
 
 ## 1. Install/update the isolated environment
 
 ```powershell
-Set-Location "E:\College\Sem 7\CDOT\claimguard"
+Set-Location "<project root>"
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip

@@ -7,7 +7,7 @@ from datetime import datetime, time, timedelta
 from decimal import Decimal
 
 from claimguard.contracts import Category, Grade
-from claimguard.generation.common import iso, json_text, linked_row, money
+from claimguard.generation.common import json_text, linked_row, money
 from claimguard.generation.company import IST
 from claimguard.generation.records import Employee, Trip, Vendor
 from claimguard.generation.rng import opaque_id, stream_rng

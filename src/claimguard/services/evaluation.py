@@ -10,7 +10,7 @@ from psycopg.errors import UniqueViolation
 from claimguard.contracts import BillExtraction, ClaimForm
 from claimguard.db.connection import transaction
 from claimguard.db.repository import ClaimRepository
-from claimguard.domain import DuplicateEvidence, EvaluationContext
+from claimguard.domain import EvaluationContext
 from claimguard.policy_engine import PolicyEngine
 
 

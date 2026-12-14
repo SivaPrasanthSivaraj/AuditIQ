@@ -189,7 +189,7 @@ class FailureAction(StrictModel):
 
 
 class RuleDefinition(StrictModel):
-    id: str = Field(pattern=r"^R(?:0\d|1[0-5])$")
+    id: str = Field(pattern=r"^R\d{2}$")
     title: str
     description: str
     version: str
@@ -217,8 +217,12 @@ class PolicyDefinition(StrictModel):
         ids = [rule.id for rule in self.rules]
         if len(ids) != len(set(ids)):
             raise ValueError("policy rule IDs must be unique")
-        if set(ids) != {f"R{i:02d}" for i in range(16)}:
-            raise ValueError("v1 policy must define exactly R00 through R15")
+        if "R00" not in ids:
+            raise ValueError("policy must define the approval rule R00")
+        known = set(ids)
+        for listed in (*self.reject_priority, *self.needs_info_priority):
+            if listed not in known:
+                raise ValueError(f"priority list references undefined rule {listed}")
         for rule in self.rules:
             if rule.version != self.version or rule.effective_from != self.effective_from:
                 raise ValueError(f"{rule.id} version/effective date differs from policy")
