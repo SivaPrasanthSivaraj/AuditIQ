@@ -28,9 +28,9 @@ Problems a judge would catch, which this plan fixes:
 |---|---|---|
 | **M1 — Data & database** (SivaPrasanthSivaraj) | Existing generator/history/schema/loader (already committed). New: **human labels for TEST v2** (no AI needed), `scripts/bootstrap.py` one-command setup, query-plan evidence + index pruning, partitioning design, kickoff data-layer change, `DATA.md`, `docs/data_model.md` | Any free assistant; tasks in `docs/team/MEMBER1_TASKS.md` |
 | **M2 — API, packaging, CI** | `src/claimguard/api/**`, `tests/api/**`, `Dockerfile`, `.dockerignore`, app service in `compose.yaml`, `.github/workflows/ci.yml`, `docs/api.md`, optional deploy | Weaker model; exact prompt in `docs/team/MEMBER2_PROMPT.md` |
-| **M3 — ML/LLM, evaluation, docs lead** (repo owner) | Repo hygiene, eval-set v2 generator, LLM bill writer, extraction v2 (LLM + grounding + fallback), regex fixes, policy retrieval (FTS), baselines + predict + score + error analysis, kickoff policy rules, README, `docs/architecture.md`, `docs/evaluation.md`, `docs/limitations.md`, `docs/runbook.md`, `AI_USAGE.md` | Claude Code (Sonnet), guided by `CLAUDE.md` |
+| **M3 — ML/LLM, evaluation, docs lead** (abiruth29) | Repo hygiene, eval-set v2 generator, LLM bill writer, extraction v2 (LLM + grounding + fallback), regex fixes, policy retrieval (FTS), baselines + predict + score + error analysis, kickoff policy rules, README, `docs/architecture.md`, `docs/evaluation.md`, `docs/limitations.md`, `docs/runbook.md`, `AI_USAGE.md` | Claude Code (Sonnet), guided by `CLAUDE.md` |
 
-Branches: `m1-data`, `m2-api`, `m3-ml`. Open a PR into `main` and merge after each finished gate (merged commits keep their author). Pull `main` into your branch before starting each gate. Last merge **17:30**.
+Team repo: `github.com/SivaPrasanthSivaraj/Claimgaurd` (owner: M1; M2 and M3 are collaborators). Branches: `m1-data`, `m2-api`, `m3-ml` (M3's draft PR is #1). Open a PR into `main` and merge after each finished gate (merged commits keep their author). Pull `main` into your branch before starting each gate. Last merge **17:30**.
 
 **Stable interfaces (do not change signatures without telling the team):**
 - `claimguard.extraction.extract_bill(path: Path, category_hint: Category | None = None) -> BillExtraction`; M3 may add a keyword-only `mode: str = "auto"` argument.

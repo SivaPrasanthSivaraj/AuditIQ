@@ -2,12 +2,28 @@
 
 **How to use this file:** work on branch `m2-api`. Paste **one STEP at a time** into your AI assistant (Gemini / Antigravity / any free model), together with the CONTEXT block below. Run the check command after every step. Commit when the check passes. Do not let the assistant edit files outside your list. If it tries, say no. You must be able to explain every line in the interview, so ask the assistant to explain anything unclear.
 
+**Before you start:** accept Siva's collaborator invite for `github.com/SivaPrasanthSivaraj/Claimgaurd` (check your email). Install Python 3.11+, Git and Docker Desktop.
+
 ```
-git checkout main && git pull && git checkout -b m2-api
-python -m venv .venv && .venv\Scripts\activate      # Windows
+git clone https://github.com/SivaPrasanthSivaraj/Claimgaurd.git claimguard
+cd claimguard
+git config user.name "<your GitHub username>"; git config user.email "<your GitHub email>"
+git checkout -b m2-api
+python -m venv .venv; .venv\Scripts\Activate.ps1      # Windows PowerShell
 pip install -e ".[test]"
 pip install fastapi "uvicorn[standard]" python-multipart httpx ruff   # only if M3 has not merged Gate 0 yet
 ```
+
+Database for local checks (Steps 1–3 and 5 need it; Step 4 does not):
+```
+copy .env.example .env
+$env:PYTHONPATH = "src"; $env:DATABASE_URL = "postgresql://claimguard:change-me@localhost:5432/claimguard"
+docker compose up -d postgres
+python -m scripts.migrate_database
+python -m scripts.generate_data --seed 20261214 --history-count 50000 --dev-count 110 --test-count 40
+python -m scripts.load_database --split HISTORY
+```
+Every time you start work: `git pull origin main` into your branch first. Commit with your own account; push with `git push -u origin m2-api`.
 
 ---
 
