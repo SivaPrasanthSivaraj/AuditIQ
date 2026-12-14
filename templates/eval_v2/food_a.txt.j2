@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+{{ vendor_name }}
+Invoice: {{ invoice_number or 'NOT SHOWN' }}
+Date: {{ bill_date }}  Time: {{ bill_time or 'NOT SHOWN' }}
+City: {{ bill_city }}
+{% if customer_name %}Customer: {{ customer_name }}
+{% endif %}Meal: {{ details.meal_type or 'Meal' }}
+Subtotal: INR {{ subtotal or 'NOT SHOWN' }}
+Tax: INR {{ tax_amount or 'NOT SHOWN' }}
+Grand Total: INR {{ total_amount or 'NOT SHOWN' }}
+GSTIN: {{ gstin or 'NOT DISPLAYED' }}
+Payment: {{ payment_method or 'NOT DISPLAYED' }}
+{% if boilerplate %}{{ boilerplate }}{% endif %}

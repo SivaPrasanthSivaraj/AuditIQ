@@ -1,0 +1,15 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Blue Lodge 072 - HOTEL FOLIO
+Folio: HO421-D41437
+Booking: HT-718867 | Issued: 2026-06-13 
+Guest: Raksha Samra
+Guest list: Raksha Samra
+Check-in: 2026-06-13
+Check-out: 2026-06-16
+Room total incl. tax: INR 12224.52
+Personal charges: INR 0.00
+Room subtotal: INR 11642.40 | Tax: INR 582.12
+Grand Total: INR 12224.52
+GSTIN: 24TSTAA0421X1Z1
+Payment: CARD
+

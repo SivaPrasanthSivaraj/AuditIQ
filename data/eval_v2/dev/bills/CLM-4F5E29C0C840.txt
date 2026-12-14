@@ -1,0 +1,17 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX INVOICE - Delta Residency 044
+====================================
+Bill No                 : HO393-D41817
+Bill Date               : 18 April 2026
+Place                   : Delhi
+Billed to               : Vihaan Buch
+Reservation             : HT-100667
+Guest name              : Vihaan Buch
+Arrival                 : 2026-04-18
+Departure               : 2026-04-19
+Room charges incl. GST  : 1,986.99
+Taxable value           : 1,892.37
+GST charged             : 94.62
+Amount Payable          : 1,986.99
+GSTIN                   : 22TSTAA0393X1Z3
+Mode of payment         : CARD

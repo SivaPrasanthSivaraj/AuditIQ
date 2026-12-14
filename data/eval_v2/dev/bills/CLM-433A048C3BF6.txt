@@ -1,0 +1,15 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Delta Residency 084 - HOTEL FOLIO
+Folio: HO433-D44658
+Booking: HT-391549 | Issued: 2026-02-21 
+Guest: Ekta Lal
+Guest list: Ekta Lal
+Check-in: 2026-02-21
+Check-out: 2026-02-22
+Room total incl. tax: INR 2039.30
+Personal charges: INR 0.00
+Room subtotal: INR 1942.19 | Tax: INR 97.11
+Grand Total: INR 2039.30
+GSTIN: 28TSTAA0433X1Z3
+Payment: CARD
+

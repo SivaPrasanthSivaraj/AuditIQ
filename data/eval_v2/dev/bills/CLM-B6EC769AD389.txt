@@ -1,0 +1,14 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+RAIL E-TICKET (FICTIONAL)
+Aster Rail Desk 041 | Ticket TR490-D26250
+PNR TR-973647
+Issued 2026-09-24 
+Name(s) Bimala Handa
+Kochi -> Pune
+Travel date 2026-09-24
+Travel class SL
+Booking status CONFIRMED
+Subtotal INR 847.69 | Tax INR 42.38
+PAID INR 890.07 | REFUNDED INR 0.00
+GSTIN NOT DISPLAYED | Payment CARD
+

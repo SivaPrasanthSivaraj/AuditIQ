@@ -1,0 +1,14 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+RAIL E-TICKET (FICTIONAL)
+Delta Rail Tickets 024 | Ticket TR473-D61270
+PNR TR-651219
+Issued 2026-05-22 
+Name(s) Champak Wali / Ucchal Datta / Jagrati Hans / Wishi De
+Bengaluru -> Mumbai
+Travel date 2026-05-22
+Travel class CC
+Booking status CONFIRMED
+Subtotal INR 903.68 | Tax INR 120.21
+PAID INR 948.86 | REFUNDED INR 0.00
+GSTIN 28TSTAA0473X1Z3 | Payment CARD
+

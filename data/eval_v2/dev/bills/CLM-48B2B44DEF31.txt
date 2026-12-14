@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Delta Meals 194
+Invoice: FO193-D87962
+Date: 2026-06-25  Time: 18:53
+City: Delhi
+Customer: Onveer Yohannan
+Meal: DINNER
+Subtotal: INR 560.80
+Tax: INR 28.04
+Grand Total: INR 588.84
+GSTIN: 22TSTAA0193X1Z3
+Payment: CASH
+

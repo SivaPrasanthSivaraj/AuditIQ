@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+STAY STATEMENT | {{ vendor_name }} | {{ bill_city }}
+Booking {{ details.booking_reference or invoice_number or 'NOT SHOWN' }}
+Folio {{ invoice_number or 'NOT SHOWN' }} | Issued {{ bill_date }} {{ bill_time or '' }}
+Registered guest(s): {{ details.guest_names | join(', ') if details.guest_names else 'NOT DISPLAYED' }}
+{% if customer_name %}Billed to {{ customer_name }}
+{% endif %}Stay {{ details.check_in or 'NOT SHOWN' }} to {{ details.check_out or 'NOT SHOWN' }}
+Room and tax INR {{ details.room_total_incl_tax or total_amount or 'NOT SHOWN' }}
+Personal charges INR {{ details.personal_charges or '0.00' }}
+Subtotal INR {{ subtotal or 'NOT SHOWN' }} | Tax INR {{ tax_amount or 'NOT SHOWN' }}
+Total paid INR {{ total_amount or 'NOT SHOWN' }}
+GSTIN {{ gstin or 'NOT DISPLAYED' }} | Payment {{ payment_method or 'NOT DISPLAYED' }}
+{% if boilerplate %}Review note: {{ boilerplate }}{% endif %}

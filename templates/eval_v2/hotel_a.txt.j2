@@ -1,0 +1,15 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+{{ vendor_name }} - HOTEL FOLIO
+Folio: {{ invoice_number or 'NOT SHOWN' }}
+Booking: {{ details.booking_reference or 'NOT SHOWN' }} | Issued: {{ bill_date }} {{ bill_time or '' }}
+Guest: {{ customer_name or 'NOT DISPLAYED' }}
+{% if details.guest_names %}Guest list: {{ details.guest_names | join(', ') }}
+{% endif %}Check-in: {{ details.check_in or 'NOT SHOWN' }}
+Check-out: {{ details.check_out or 'NOT SHOWN' }}
+Room total incl. tax: INR {{ details.room_total_incl_tax or total_amount or 'NOT SHOWN' }}
+Personal charges: INR {{ details.personal_charges or '0.00' }}
+Room subtotal: INR {{ subtotal or 'NOT SHOWN' }} | Tax: INR {{ tax_amount or 'NOT SHOWN' }}
+Grand Total: INR {{ total_amount or 'NOT SHOWN' }}
+GSTIN: {{ gstin or 'NOT DISPLAYED' }}
+Payment: {{ payment_method or 'NOT DISPLAYED' }}
+{% if boilerplate %}{{ boilerplate }}{% endif %}

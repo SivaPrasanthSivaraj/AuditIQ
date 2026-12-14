@@ -1,0 +1,15 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Blue Residency 002 - HOTEL FOLIO
+Folio: HO351-D97733
+Booking: HT-128196 | Issued: 2026-08-19 
+Guest: Eesha Borah
+Guest list: Eesha Borah
+Check-in: 2026-08-19
+Check-out: 2026-08-20
+Room total incl. tax: INR 3951.03
+Personal charges: INR 0.00
+Room subtotal: INR 3762.89 | Tax: INR 188.14
+Grand Total: INR 3951.03
+GSTIN: 28TSTAA0351X1Z1
+Payment: CARD
+

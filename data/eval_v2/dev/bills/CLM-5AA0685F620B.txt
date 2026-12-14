@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+LOCAL/APP CAB VOUCHER
+Provider Urban Transit 070 | Receipt No. CA294-D75469
+Ride ID RID-458115
+Service date 2026-06-09 | Start 21:06
+Provider type APP | Rider NOT DISPLAYED
+Pickup Conference venue (Coimbatore)
+Drop Guest house (Coimbatore)
+Distance 9 km
+Base fare INR 287.60 | Tax INR 121.78
+NET FARE INR 301.98
+GSTIN NOT DISPLAYED | Payment CASH
+

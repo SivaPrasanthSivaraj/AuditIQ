@@ -1,0 +1,17 @@
+From: no-reply@bluetransit062.example
+Subject: Your ride receipt
+X-Synthetic: NOT VALID FOR REIMBURSEMENT
+
+Hello there,
+
+Your ride with Blue Transit 062 on 15 October 2026 (pick-up at 21:33) is complete.
+Pick-up: Client office
+Drop: Client office
+Driver partner type: LOCAL
+
+Fare/charges Rs. 467.05 plus GST Rs. 23.35.
+Total charged: Rs. 490.40 (all taxes included), paid via CARD.
+Supplier GSTIN: 27TSTAA0286X1Z6
+
+Regards,
+Team Blue Transit 062

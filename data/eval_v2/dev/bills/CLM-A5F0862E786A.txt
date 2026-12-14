@@ -1,0 +1,14 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+RAIL E-TICKET (FICTIONAL)
+Nova Rail Tickets 029 | Ticket TR478-D79784
+PNR TR-729801
+Issued 2026-08-31 
+Name(s) Charles Gaba
+Kochi -> Delhi
+Travel date 2026-08-31
+Travel class 2S
+Booking status CONFIRMED
+Subtotal INR 375.97 | Tax INR 18.80
+PAID INR 394.77 | REFUNDED INR 0.00
+GSTIN 29TSTAA00O1X1Z1 | Payment CASH
+

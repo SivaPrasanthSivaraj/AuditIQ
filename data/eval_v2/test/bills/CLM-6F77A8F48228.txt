@@ -1,0 +1,19 @@
+URBAN TAXI 040
+(synthetic document - not valid for reimbursement)
+|--------------------------------------------|
+| Inv. No.                | CA264-T12456
+| Dt.                     | 20/07/2026
+| Time                    | 14:10
+| Station/City            | Coimbatore
+| Cab Ref                 | RID-605259
+| Boarding point          | Airport terminal
+| Alighting point         | Hotel
+| Boarding time           | 14:10
+| Cab category            | APP
+| Name of passenger       | Urvashi Narayan
+| Basic value (Rs.)       | 647.50
+| GST (Rs.)               | 32.38
+| Bill value (Rs.)        | 679.88
+| GST No.                 | 26TSTAA0264X1Z4
+| Pmt                     | CASH
+|--------------------------------------------|

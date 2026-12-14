@@ -1,0 +1,15 @@
+LOTUS KITCHEN 097
+(synthetic document - not valid for reimbursement)
+|--------------------------------------------|
+| Inv. No.                | FO096-T31094
+| Dt.                     | 01/07/2026
+| Time                    | 21:10
+| Station/City            | Chennai
+| M/s                     | Ansh Cherian
+| Particulars             | DINNER
+| Basic value (Rs.)       | 702.50
+| GST (Rs.)               | 35.13
+| Bill value (Rs.)        | 737.63
+| GST No.                 | GSTIN-PENDING
+| Pmt                     | CARD
+|--------------------------------------------|

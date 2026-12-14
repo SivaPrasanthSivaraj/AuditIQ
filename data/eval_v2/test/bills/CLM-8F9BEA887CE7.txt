@@ -1,0 +1,14 @@
+From: no-reply@asterkitchen171.example
+Subject: Your order receipt [FO170-T34682]
+X-Synthetic: NOT VALID FOR REIMBURSEMENT
+
+Hello Gaurang Sankaran,
+
+Thanks for dining at Aster Kitchen 171, Kochi, on 12 May 2026 at 15:47. You had lunch.
+
+Fare/charges Rs. 759.40 plus GST Rs. 37.97.
+Total charged: Rs. 797.37 (all taxes included), paid via CARD.
+Supplier GSTIN: 24TSTAA0170X1Z0
+
+Regards,
+Team Aster Kitchen 171

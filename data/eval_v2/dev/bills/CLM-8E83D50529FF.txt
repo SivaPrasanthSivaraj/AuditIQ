@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Lotus Rail Desk 047 - TRAIN BOOKING
+Reference: TR-214213
+Ticket: TR496-D57545 | Issued: 2026-04-20 
+Passenger: Amruta Varghese
+Journey: 2026-04-20
+Route: Mumbai to Chennai
+Class: CC | Status: CONFIRMED
+Refund: INR 0.00
+Subtotal INR 853.55 | Tax INR 42.68
+Net Fare: INR 896.23
+GSTIN 24TSTAA0496X1Z6 | Payment CARD
+

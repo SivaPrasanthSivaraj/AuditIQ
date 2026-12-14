@@ -1,0 +1,15 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Elm Suites 055 - HOTEL FOLIO
+Folio: HO404-D48547
+Booking: HT-789210 | Issued: 2026-08-23 
+Guest: Jacob Bains
+Guest list: Jacob Bains
+Check-in: 2026-08-23
+Check-out: 2026-08-24
+Room total incl. tax: INR 6423.40
+Personal charges: INR 0.00
+Room subtotal: INR 6117.52 | Tax: INR 305.88
+Grand Total: INR 6423.40
+GSTIN: 24TSTAA0404X1Z4
+Payment: CARD
+

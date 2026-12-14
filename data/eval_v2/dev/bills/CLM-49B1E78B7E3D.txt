@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Lotus Taxi 117 - RIDE RECEIPT
+Ride ID: NOT SHOWN
+Date/time: 2026-08-05 21:43
+Route: Project site -> Client office
+Rider: NOT DISPLAYED
+Provider type: LOCAL
+Pickup city: Bengaluru | Drop city: Bengaluru
+Fare before tax INR 476.19
+Tax INR 23.81
+Paid Amount INR NOT SHOWN
+GSTIN: 26TSTAA0341X1Z1 | Payment: CASH
+

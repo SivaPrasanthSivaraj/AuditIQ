@@ -1,0 +1,19 @@
+From: no-reply@deltatransit024.example
+Subject: Your ride receipt [CA248-T67249]
+X-Synthetic: NOT VALID FOR REIMBURSEMENT
+
+Hello there,
+
+Your ride with Delta Transit 024 on 29 June 2026 (pick-up at 23:19) is complete.
+Pick-up: Conference venue
+Drop: Client office
+Driver partner type: APP
+Rider: Faqid Sathe
+Ride ID: RID-975388
+
+Fare/charges Rs. 163.72 plus GST Rs. 119.79.
+Total charged: Rs. 171.91 (all taxes included), paid via CARD.
+Supplier GSTIN: 21TSTAA0248X1Z8
+
+Regards,
+Team Delta Transit 024

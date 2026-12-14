@@ -1,0 +1,13 @@
+From: no-reply@bluekitchen092.example
+Subject: Your order receipt [FO091-T85353]
+X-Synthetic: NOT VALID FOR REIMBURSEMENT
+
+Hello there,
+
+Thanks for dining at Blue Kitchen 092, Pune, on 21 May 2026 at 12:02. You had lunch.
+
+Fare/charges Rs. 193.57 plus GST Rs. 9.68.
+Paid via UPI.
+
+Regards,
+Team Blue Kitchen 092

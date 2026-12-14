@@ -1,0 +1,15 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Metro Suites 018 - HOTEL FOLIO
+Folio: HO367-D37321
+Booking: HT-861739 | Issued: 2026-07-12 
+Guest: Ishwar Pathak
+Guest list: Ishwar Pathak
+Check-in: NOT SHOWN
+Check-out: NOT SHOWN
+Room total incl. tax: INR 3118.49
+Personal charges: INR 0.00
+Room subtotal: INR 2969.99 | Tax: INR 148.50
+Grand Total: INR 3118.49
+GSTIN: 27TSTAA0367X1Z7
+Payment: CARD
+

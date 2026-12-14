@@ -1,0 +1,5 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Lotus City Cabs 057
+Trip (reference CA281-D41497): ride on September 8, 2026, starting 16:19, from Airport terminal to Hotel. Operator type: APP. Passenger: Edhitha Dhar. Ride id RID-136923.
+Amount charged: INR 749.77 (base INR 714.07, GST INR 35.70). Settled by CARD.
+GSTIN 25TSTAA0281X1Z1.

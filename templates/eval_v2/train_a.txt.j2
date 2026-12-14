@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+{{ vendor_name }} - TRAIN BOOKING
+Reference: {{ details.booking_reference or 'NOT SHOWN' }}
+Ticket: {{ invoice_number or 'NOT SHOWN' }} | Issued: {{ bill_date }} {{ bill_time or '' }}
+Passenger: {{ details.passenger_names | join(', ') if details.passenger_names else 'NOT DISPLAYED' }}
+Journey: {{ details.journey_date or bill_date }}
+Route: {{ details.origin or 'NOT SHOWN' }} to {{ details.destination or 'NOT SHOWN' }}
+Class: {{ details.travel_class or 'NOT SHOWN' }} | Status: {{ details.booking_status or 'NOT SHOWN' }}
+Refund: INR {{ details.refunded_amount or '0.00' }}
+Subtotal INR {{ subtotal or 'NOT SHOWN' }} | Tax INR {{ tax_amount or 'NOT SHOWN' }}
+Net Fare: INR {{ total_amount or 'NOT SHOWN' }}
+GSTIN {{ gstin or 'NOT DISPLAYED' }} | Payment {{ payment_method or 'NOT DISPLAYED' }}
+{% if boilerplate %}{{ boilerplate }}{% endif %}

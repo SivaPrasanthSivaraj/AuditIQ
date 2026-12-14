@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX INVOICE - Metro Bistro 028
+====================================
+Bill No                 : FO027-00008900
+Bill Date               : 16 April 2026
+Time                    : 13:00
+Place                   : Delhi
+Meal                    : DINNER
+Taxable value           : 560.76
+GST charged             : 28.04
+Amount Payable          : 588.80
+GSTIN                   : 23TSTAA0027X1Z7
+Mode of payment         : CARD

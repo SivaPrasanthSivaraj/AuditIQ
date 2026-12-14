@@ -1,0 +1,5 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Cedar Mobility 123
+Trip (reference CA347-D83327): ride on November 6, 2026, from Project site to Hotel. Operator type: APP. Ride id RID-769065.
+Amount charged: INR 365.85 (base INR 348.43, GST INR 17.42). Settled by CASH.
+GSTIN 21TSTAA0347X1Z7.

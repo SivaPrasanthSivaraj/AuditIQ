@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX INVOICE - Aster Bistro 101
+====================================
+Bill No                 : FO100-D77842
+Bill Date               : 22 August 2026
+Time                    : 20:21
+Place                   : Pune
+Meal                    : DINNER
+Taxable value           : 291.50
+GST charged             : 14.58
+Amount Payable          : 306.08
+GSTIN                   : 24TSTAA0100X1Z0
+Mode of payment         : CASH

@@ -1,0 +1,18 @@
+~~~ SYNTHETIC / NOT VALID FOR REIMBURSEMENT ~~~
+** URBAN TRAVEL DESK 020 **
+PUNE
+----------------------------
+INV N0. TR469-T92926
+DT 14/07/2026
+PAX: Lavanya Bhargava
+PNR TR-856744
+Coimbatore -> Pune
+JOURNEY 14/07/2026
+CL5 CC
+STATU5 CONFIRMED
+CU5T: Lavanya Bhargava
+----------------------------
+SUB T 0TAL 900.42
+G5T 45.02
+PA1D BY CARD
+THANK YOU VISIT AGAIN

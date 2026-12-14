@@ -14,9 +14,21 @@ from claimguard.domain import EvaluationContext
 from claimguard.policy_engine import PolicyEngine
 
 
+class _DryRunRollback(Exception):
+    """Raised inside the transaction so that a dry run always rolls back."""
+
+
 class ClaimEvaluationService:
     def __init__(self, policy_path: Path):
         self.engine = PolicyEngine(policy_path)
+
+    @staticmethod
+    def _context(repository: ClaimRepository, claim: ClaimForm, bill: BillExtraction, document_sha256: str | None) -> EvaluationContext:
+        employee = repository.employee(claim.employee_id)
+        trip = repository.trip(claim.trip_id)
+        approvals = repository.approvals(claim.employee_id, claim.trip_id, claim.submitted_at)
+        history = repository.history(claim, bill, document_sha256)
+        return EvaluationContext(claim=claim, bill=bill, employee=employee, trip=trip, approvals=approvals, history=history)
 
     def evaluate_and_persist(
         self,
@@ -33,11 +45,7 @@ class ClaimEvaluationService:
             if existing is not None:
                 return existing
             repository.lock_employee_day(claim.employee_id, claim.expense_date)
-            employee = repository.employee(claim.employee_id)
-            trip = repository.trip(claim.trip_id)
-            approvals = repository.approvals(claim.employee_id, claim.trip_id, claim.submitted_at)
-            history = repository.history(claim, bill, document_sha256)
-            context = EvaluationContext(claim=claim, bill=bill, employee=employee, trip=trip, approvals=approvals, history=history)
+            context = self._context(repository, claim, bill, document_sha256)
             result = self.engine.evaluate(context)
             try:
                 with connection.transaction():
@@ -54,3 +62,28 @@ class ClaimEvaluationService:
                     repository.persist_claim_and_decision(claim, bill, result, vendor_id, document_sha256)
             return result
 
+    def evaluate_dry_run(
+        self,
+        claim: ClaimForm,
+        bill: BillExtraction,
+        *,
+        vendor_id: str | None = None,
+        document_bytes: bytes | None = None,
+    ):
+        """Same decision as ``evaluate_and_persist`` but nothing is written.
+
+        The transaction is always rolled back, so a prediction run is repeatable and
+        independent of the order of claims (earlier predictions never become history).
+        ``vendor_id`` is accepted for signature parity and unused: no row is written.
+        """
+
+        document_sha256 = hashlib.sha256(document_bytes).hexdigest() if document_bytes is not None else None
+        outcome = []
+        try:
+            with transaction() as connection:
+                repository = ClaimRepository(connection)
+                outcome.append(self.engine.evaluate(self._context(repository, claim, bill, document_sha256)))
+                raise _DryRunRollback
+        except _DryRunRollback:
+            pass
+        return outcome[0]

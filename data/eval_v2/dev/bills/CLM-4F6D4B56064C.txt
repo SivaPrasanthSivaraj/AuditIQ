@@ -1,0 +1,15 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX INVOICE - Kaveri City Cabs 016
+====================================
+Bill No                 : CA240-D29108
+Bill Date               : 22 April 2026
+Place                   : Delhi
+Trip ID                 : RID-932224
+Pick-up                 : Conference venue
+Drop-off                : Client office
+Operator type           : APP
+Taxable value           : 424.39
+GST charged             : 21.22
+Amount Payable          : 445.61
+GSTIN                   : 25TSTAA0240X1Z0
+Mode of payment         : CARD

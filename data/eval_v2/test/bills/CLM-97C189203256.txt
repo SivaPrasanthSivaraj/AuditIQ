@@ -1,0 +1,12 @@
+ASTER KITCHEN 211
+(synthetic document - not valid for reimbursement)
+|--------------------------------------------|
+| Inv. No.                | FO210-T78040
+| Dt.                     | 24/01/2026
+| Time                    | 17:12
+| Station/City            | Pune
+| Particulars             | DINNER
+| Basic value (Rs.)       | 474.44
+| GST (Rs.)               | 23.72
+| Pmt                     | UPI
+|--------------------------------------------|

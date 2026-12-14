@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX INVOICE - Aster Meals 191
+====================================
+Bill No                 : FO190-D54208
+Bill Date               : 23 August 2026
+Time                    : 12:16
+Place                   : Mumbai
+Meal                    : LUNCH
+Taxable value           : 205.53
+GST charged             : 10.28
+Amount Payable          : 215.81
+GSTIN                   : 28TSTAA0190X1Z0
+Mode of payment         : CARD

@@ -14,7 +14,7 @@ MAX_FILE_BYTES = 5 * 1024 * 1024
 SUPPORTED_SUFFIXES = {".txt", ".pdf"}
 
 
-def extract_bill(path: Path, category_hint: Category | None = None) -> BillExtraction:
+def extract_bill(path: Path, category_hint: Category | None = None, *, mode: str = "auto") -> BillExtraction:
     resolved = path.resolve(strict=True)
     if resolved.suffix.lower() not in SUPPORTED_SUFFIXES:
         raise ValueError(f"unsupported bill type: {resolved.suffix}")
@@ -27,4 +27,6 @@ def extract_bill(path: Path, category_hint: Category | None = None) -> BillExtra
         if len(reader.pages) > 20:
             raise ValueError("PDF exceeds 20 pages")
         text = "\n".join(page.extract_text() or "" for page in reader.pages)
+    if mode not in ("auto", "regex", "llm"):
+        raise ValueError(f"unsupported extraction mode: {mode!r}")
     return extract_text_bill(text, category_hint=category_hint)

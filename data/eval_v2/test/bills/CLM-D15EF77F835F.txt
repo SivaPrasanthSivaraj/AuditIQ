@@ -1,0 +1,21 @@
+From: no-reply@novarailtickets0.example
+Subject: Your ticket receipt [TR478-T21317]
+X-Synthetic: NOT VALID FOR REIMBURSEMENT
+
+Hello Charan Raj,
+
+Your e-ticket with Nova Rail Tickets 029 is below.
+Passenger(s): Charan Raj
+PNR: TR-585296
+Route: Mumbai to Delhi
+Date of journey: 5 August 2026
+Class: SL
+Booking status: CONFIRMED
+
+Receipt date: 5 August 2026
+Fare/charges Rs. 821.74 plus GST Rs. 41.09.
+Total charged: Rs. 862.83 (all taxes included), paid via CASH.
+Supplier GSTIN: 23TSTAA0478X1Z8
+
+Regards,
+Team Nova Rail Tickets 029

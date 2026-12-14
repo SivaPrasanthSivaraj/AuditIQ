@@ -1,0 +1,21 @@
+From: no-reply@cedarrailtickets.example
+Subject: Your ticket receipt [TR472-T56699]
+X-Synthetic: NOT VALID FOR REIMBURSEMENT
+
+Hello Ishita Borah,
+
+Your e-ticket with Cedar Rail Tickets 023 is below.
+Passenger(s): Ishita Borah
+PNR: TR-939222
+Route: Hyderabad to Mumbai
+Date of journey: 25 March 2026
+Class: CC
+Booking status: CONFIRMED
+
+Receipt date: 25 March 2026
+Fare/charges Rs. 853.65 plus GST Rs. 42.68.
+Total charged: Rs. 896.33 (all taxes included), paid via UPI.
+Supplier GSTIN: 26TSTAA0472X1Z2
+
+Regards,
+Team Cedar Rail Tickets 023

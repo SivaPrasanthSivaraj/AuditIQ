@@ -1,0 +1,20 @@
+CEDAR RAIL TICKETS 023
+(synthetic document - not valid for reimbursement)
+|--------------------------------------------|
+| Inv. No.                | TR472-T61122
+| Dt.                     | 07/05/2026
+| Station/City            | Chennai
+| M/s                     | Samaksh Zacharia
+| PNR No.                 | TR-908417
+| Passenger name(s)       | Samaksh Zacharia
+| Boarding stn            | Chennai
+| Destination stn         | Pune
+| Date of journey         | 07/05/2026
+| Class                   | 2S
+| Ticket status           | CONFIRMED
+| Basic value (Rs.)       | 270.60
+| GST (Rs.)               | 13.53
+| Bill value (Rs.)        | 284.13
+| GST No.                 | 26TSTAA0472X1Z2
+| Pmt                     | CARD
+|--------------------------------------------|

@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Urban Rail Desk 050 - TRAIN BOOKING
+Reference: TR-923222
+Ticket: TR499-D47349 | Issued: 2026-06-14 
+Passenger: Kabir Seshadri
+Journey: 2026-06-14
+Route: Coimbatore to Delhi
+Class: SL | Status: CONFIRMED
+Refund: INR 0.00
+Subtotal INR 602.72 | Tax INR 30.14
+Net Fare: INR 632.86
+GSTIN 28TSTAA0499X1Z9 | Payment CARD
+

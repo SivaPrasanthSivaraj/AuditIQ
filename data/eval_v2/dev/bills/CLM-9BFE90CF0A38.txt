@@ -1,0 +1,14 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX INVOICE - Nova Cafe 209
+====================================
+Bill No                 : FO208-D67116
+Bill Date               : 1 June 2026
+Time                    : 11:30
+Place                   : Coimbatore
+Billed to               : Balvan Dasgupta
+Meal                    : LUNCH
+Taxable value           : 106.01
+GST charged             : 5.30
+Amount Payable          : 111.31
+GSTIN                   : 26TSTAA0208X1Z8
+Mode of payment         : CASH

@@ -1,0 +1,17 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX INVOICE - Delta Residency 084
+====================================
+Bill No                 : HO433-D29982
+Bill Date               : 22 September 2026
+Place                   : Delhi
+Billed to               : Warinder Jani
+Reservation             : HT-842533
+Guest name              : Warinder Jani
+Arrival                 : 2026-09-22
+Departure               : 2026-09-25
+Room charges incl. GST  : 7,677.99
+Taxable value           : 7,312.37
+GST charged             : 365.62
+Amount Payable          : 7,677.99
+GSTIN                   : 28TSTAA0433X1Z3
+Mode of payment         : CASH

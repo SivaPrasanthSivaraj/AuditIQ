@@ -1,0 +1,18 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX INVOICE - Nova Rail Desk 049
+====================================
+Bill No                 : TR498-D60919
+Bill Date               : 13 October 2026
+Place                   : Hyderabad
+Billed to               : Gavin Bobal
+PNR                     : TR-107815
+Traveller(s)            : Gavin Bobal
+From                    : Hyderabad
+To                      : Kochi
+Date of travel          : 2026-10-13
+Ticket status           : CONFIRMED
+Taxable value           : 1,606.90
+GST charged             : 80.34
+Amount Payable          : 1,687.24
+GSTIN                   : 25TSTAA0498X1Z8
+Mode of payment         : CASH

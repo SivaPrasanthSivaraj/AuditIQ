@@ -1,0 +1,19 @@
+LOTUS RAIL TICKETS 027
+(synthetic document - not valid for reimbursement)
+|--------------------------------------------|
+| Inv. No.                | TR476-T65586
+| Dt.                     | 04/11/2026
+| Station/City            | Delhi
+| M/s                     | Champak Swamy
+| PNR No.                 | TR-293878
+| Passenger name(s)       | Champak Swamy
+| Boarding stn            | Delhi
+| Destination stn         | Chennai
+| Date of journey         | 04/11/2026
+| Class                   | 3E
+| Ticket status           | CONFIRMED
+| Basic value (Rs.)       | 1,333.34
+| GST (Rs.)               | 66.67
+| Bill value (Rs.)        | 1,400.01
+| Pmt                     | UPI
+|--------------------------------------------|

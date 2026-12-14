@@ -1,0 +1,16 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+TAX INVOICE - Nova Mobility 049
+====================================
+Bill No                 : CA273-D99274
+Bill Date               : 28 February 2026
+Time                    : 19:14
+Place                   : Kochi
+Trip ID                 : RID-696262
+Pick-up                 : Hotel
+Drop-off                : Airport terminal
+Trip start              : 19:14
+Operator type           : APP
+Taxable value           : 421.08
+GST charged             : 21.05
+Amount Payable          : 442.13
+Mode of payment         : CARD

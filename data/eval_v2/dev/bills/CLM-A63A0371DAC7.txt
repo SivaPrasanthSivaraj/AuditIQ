@@ -1,0 +1,5 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Lotus Kitchen 097
+Bill (reference FO096-00000817): the customer dined with us on June 6, 2026 at 13:00 in Coimbatore. Meal: DINNER.
+Amount charged: INR 308.62 (base INR 293.92, GST INR 14.70). Settled by CASH.
+GSTIN 26TSTAA0096X1Z6.

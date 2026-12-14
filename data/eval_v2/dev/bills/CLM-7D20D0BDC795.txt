@@ -1,0 +1,12 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Cedar Cafe 043
+Invoice: FO042-D44640
+Date: 2026-08-07  Time: 13:22
+City: Coimbatore
+Meal: LUNCH
+Subtotal: INR 350.09
+Tax: INR 17.50
+Grand Total: INR 367.59
+GSTIN: 07TSTAA9999X1Z99
+Payment: UPI
+

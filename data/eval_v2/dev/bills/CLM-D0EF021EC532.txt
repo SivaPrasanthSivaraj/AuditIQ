@@ -1,0 +1,4 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Urban Travel Desk 020
+Ticket (reference TR469-D96050) (booking TR-659736): Reyansh Doctor travelling Chennai to Coimbatore on 2026-11-20 in class CC. Booking status: CONFIRMED.
+Amount charged: INR 884.40 (base INR 842.29, GST INR 42.11). Settled by CARD.

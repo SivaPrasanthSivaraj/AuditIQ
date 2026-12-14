@@ -1,0 +1,14 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Blue Mobility 002 - RIDE RECEIPT
+Ride ID: RID-425420
+Invoice: CA226-D22185
+Date/time: 2026-04-26 19:56
+Route: Airport terminal -> Client office
+Rider: Aarnav Vasa
+Provider type: LOCAL
+Pickup city: Pune | Drop city: Pune
+Fare before tax INR 406.66
+Tax INR 20.33
+Paid Amount INR 426.99
+GSTIN: 24TSTAA0226X1Z6 | Payment: CARD
+

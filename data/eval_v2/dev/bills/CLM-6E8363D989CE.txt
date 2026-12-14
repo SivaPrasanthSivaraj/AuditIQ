@@ -1,0 +1,5 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Lotus Travel Desk 017
+Ticket (reference TR466-00048782) (booking TR-00048782): Krishna Chokshi travelling Coimbatore to Delhi on 2026-02-26 in class 2S. Booking status: CONFIRMED.
+Amount charged: INR 524.90 (base INR 499.90, GST INR 25.00). Settled by UPI.
+GSTIN INVALID-GSTIN.

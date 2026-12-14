@@ -1,0 +1,14 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+RAIL E-TICKET (FICTIONAL)
+Cedar Travel Desk 013 | Ticket TR462-00049086
+PNR TR-00049086
+Issued 2026-06-27 
+Name(s) Anthony Oza
+Mumbai -> Chennai
+Travel date 2026-06-27
+Travel class 2S
+Booking status CONFIRMED
+Subtotal INR 257.19 | Tax INR 12.86
+PAID INR 270.05 | REFUNDED INR 0.00
+GSTIN NOT DISPLAYED | Payment CARD
+

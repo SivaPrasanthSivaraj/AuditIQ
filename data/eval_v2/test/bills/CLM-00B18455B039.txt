@@ -1,0 +1,15 @@
+ELM CAFE 125
+(synthetic document - not valid for reimbursement)
+|--------------------------------------------|
+| Inv. No.                | FO124-T48733
+| Dt.                     | 13/05/2026
+| Time                    | 14:02
+| Station/City            | Bengaluru
+| M/s                     | Leena Dhawan
+| Particulars             | LUNCH
+| Basic value (Rs.)       | 433.72
+| GST (Rs.)               | 21.69
+| Bill value (Rs.)        | 455.41
+| GST No.                 | 23TSTAA0124X1Z4
+| Pmt                     | CARD
+|--------------------------------------------|

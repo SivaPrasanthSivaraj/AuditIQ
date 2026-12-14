@@ -1,0 +1,14 @@
+From: no-reply@deltakitchen174.example
+Subject: Your order receipt [FO173-T13051]
+X-Synthetic: NOT VALID FOR REIMBURSEMENT
+
+Hello there,
+
+Thanks for dining at Delta Kitchen 174, Kochi, on 17 September 2026 at 16:16. You had dinner.
+
+Fare/charges Rs. 103.99 plus GST Rs. 5.20.
+Total charged: Rs. 109.19 (all taxes included), paid via CASH.
+Supplier GSTIN: 28TSTAA0173X1Z3
+
+Regards,
+Team Delta Kitchen 174

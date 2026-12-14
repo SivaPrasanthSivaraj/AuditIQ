@@ -1,0 +1,13 @@
+SYNTHETIC - NOT VALID FOR REIMBURSEMENT
+Cedar Meals 113
+Invoice: FO112-D99850
+Date: 2026-09-08  Time: 19:47
+City: Chennai
+Customer: Jacob Peri
+Meal: DINNER
+Subtotal: INR 542.74
+Tax: INR 27.14
+Grand Total: INR 569.88
+GSTIN: NOT DISPLAYED
+Payment: UPI
+

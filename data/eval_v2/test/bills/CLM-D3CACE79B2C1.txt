@@ -1,0 +1,14 @@
+ELM CAFE 125
+(synthetic document - not valid for reimbursement)
+|--------------------------------------------|
+| Inv. No.                | FO124-T56169
+| Dt.                     | 27/03/2026
+| Time                    | 08:08
+| Station/City            | Coimbatore
+| Particulars             | BREAKFAST
+| Basic value (Rs.)       | 470.80
+| GST (Rs.)               | 23.54
+| Bill value (Rs.)        | 494.34
+| GST No.                 | 23TSTAA0124X1Z4
+| Pmt                     | CARD
+|--------------------------------------------|

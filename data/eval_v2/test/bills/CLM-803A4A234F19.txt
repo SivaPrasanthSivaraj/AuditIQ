@@ -1,0 +1,17 @@
+KAVERI MOBILITY 006
+(synthetic document - not valid for reimbursement)
+|--------------------------------------------|
+| Inv. No.                | CA230-T71280
+| Dt.                     | 13/09/2026
+| Station/City            | Kochi
+| Cab Ref                 | RID-384456
+| Boarding point          | Client office
+| Alighting point         | Guest house
+| Cab category            | APP
+| Name of passenger       | Avi Tandon
+| Basic value (Rs.)       | 215.82
+| GST (Rs.)               | 10.79
+| Bill value (Rs.)        | 226.61
+| GST No.                 | 23TSTAA0230X1Z0
+| Pmt                     | CASH
+|--------------------------------------------|
