@@ -158,7 +158,7 @@ def extract_text_bill(text: str, category_hint: Category | None = None) -> BillE
     if len(distinct_totals) > 1:
         warnings.append("AMBIGUOUS_TOTAL")
     subtotal_values = _money_after(r"(?:room\s+)?(?:sub\s*total|base\s+fare|fare\s+before\s+tax|taxable\s+value|basic\s+value|base)", text)
-    tax_values = _money_after(r"(?<!incl\. )(?<!incl )(?<!with )(?<!total )(?:gst\s+charged|gst|tax)", text)
+    tax_values = _money_after(r"(?<!incl\. )(?<!incl )(?<!including )(?<!with )(?<!total )(?<!and )(?<!before )(?<!\+)(?:gst\s+charged|gst|tax)", text)
     subtotal = parse_money(subtotal_values[0]) if subtotal_values else None
     tax = parse_money(tax_values[0]) if tax_values else None
     gstin, gstin_quote = _first([r"(?<![A-Za-z])(?:GSTIN|GST\s+No\.?|tax\s+identifier|GST)\s*:?\s*([A-Z0-9][A-Z0-9-]{9,19})\b"], text)
@@ -166,10 +166,14 @@ def extract_text_bill(text: str, category_hint: Category | None = None) -> BillE
     if city is None:
         city, _ = _first([rf"\b({CITIES})\b"], lines[1] if len(lines) > 1 else "")
     bill_time, _ = _first([r"(?<![A-Za-z])(?:time|start|at|date/time\s*:\s*\S+)\s*:?\s*((?:[01]?\d|2[0-3]):[0-5]\d)", r"\b((?:[01]?\d|2[0-3]):[0-5]\d)\b"], text)
-    customer, _ = _first([r"(?<![A-Za-z])(?:customer|billed\s+to|m/s|cust)\s*:?\s*([^\n|]+)", r"(?<![A-Za-z])name\s+([A-Z][^\n|]+)$"], text)
+    customer, _ = _first([r"(?<![A-Za-z])(?:customer|cust|m/s)\s*:\s*([^\n|,.]+)", r"(?<![A-Za-z])billed\s+to\s*:?\s*([^\n|,.]+)", r"(?<![A-Za-z])name(?:\(s\))?\s+([A-Z][^\n|,.]+)$"], text)
     payment, _ = _first([r"(?<![A-Za-z])(?:payment(?:\s+method)?|mode\s+of\s+payment|pmt|paid\s+by|settled\s+by|paid)\s*:?\s*(CARD|CASH|UPI|COMPANY)\b"], text)
 
     category = _category(text, category_hint)
+    stayed = re.search(rf"([A-Z][A-Za-z'-]+(?: [A-Z][A-Za-z'-]+)*)\s+stayed\s+from\s+{DATE}\s+(?:until|to)\s+{DATE}", text)
+    travelling = re.search(r"([A-Z][A-Za-z'-]+(?: [A-Z][A-Za-z'-]+)*)\s+travell?ing\s+([A-Z][A-Za-z]+(?: [A-Z][A-Za-z]+)*)\s+to\s+([A-Z][A-Za-z]+(?: [A-Z][A-Za-z]+)*)\s+on\b", text)
+    if customer is None:
+        customer = stayed.group(1) if stayed else (travelling.group(1) if travelling else None)
     bill_date = parse_date(date_value or "")
     if gstin and not valid_gstin(gstin):
         warnings.append("INVALID_GSTIN_SYNTAX")
@@ -187,8 +191,8 @@ def extract_text_bill(text: str, category_hint: Category | None = None) -> BillE
     elif category == Category.CAB:
         ride_id, _ = _first([r"(?<![A-Za-z])(?:ride\s*id|trip\s*id|cab\s*ref)\s*:?\s*([A-Z0-9-]{4,})", r"ride\s+id\s+([A-Z0-9-]{4,})"], text)
         pickup, _ = _first([r"route\s*:\s*(.+?)\s*->", r"\bFROM\s+(.+?)\s+TO\b", r"(?<![A-Za-z])pick-?up(?!\s*city)(?:\s+point)?\s*:?\s*([^\n(|]+)", r"\bfrom\s+(.+?)\s+to\s"], text)
-        drop, _ = _first([r"->\s*([^\n|]+)", r"\bFROM\s+.+?\s+TO\s+(.+)$", r"(?<![A-Za-z])drop(?!\s*city)(?:-?off)?(?:\s+point)?\s*:?\s*([^\n(|]+)", r"\bfrom\s+.+?\s+to\s+([^.\n]+)"], text)
-        rider, _ = _first([r"(?<![A-Za-z])(?:rider|passenger)\s*:?\s*([^\n|]+)"], text)
+        drop, _ = _first([r"->\s*([^\n|]+)", r"\bFROM\s+.+?\s+TO\s+([^.\n|]+)", r"(?<![A-Za-z])drop(?!\s*city)(?:-?off)?(?:\s+point)?\s*:?\s*([^\n(|]+)", r"\bfrom\s+.+?\s+to\s+([^.\n]+)"], text)
+        rider, _ = _first([r"(?<![A-Za-z])(?:rider|passenger)\s*:?\s*([^\n|,.]+)"], text)
         start, _ = _first([r"(?<![A-Za-z])(?:start|trip\s+start)\s*:?\s*((?:[01]?\d|2[0-3]):[0-5]\d)", r"date/time\s*:\s*\S+\s+((?:[01]?\d|2[0-3]):[0-5]\d)"], text)
         provider = "LOCAL" if re.search(r"(?i)(?:type|operator)\s*:?\s*LOCAL", text) or (not re.search(r"(?i)(?:type|operator)\s*:?\s*APP", text) and "LOCAL" in text.upper().replace("LOCAL/APP", "")) else "APP"
         details = CabDetails(
@@ -202,6 +206,9 @@ def extract_text_bill(text: str, category_hint: Category | None = None) -> BillE
         co, _ = _date_after(r"check-?\s*out|departure", text)
         if stay:
             ci, co = ci or stay.group(1), co or stay.group(2)
+        if stayed:
+            ci, co = ci or stayed.group(2), co or stayed.group(3)
+            guest_value = guest_value or stayed.group(1)
         room_values = _money_after(r"(?:room\s+total\s+incl\.?\s+tax|room\s+and\s+tax|room\s+charges\s+incl\.?\s+gst|room\s+rent\s+with\s+gst(?:\s*\(Rs\.?\))?)", text)
         personal_values = _money_after(r"(?:personal\s+charges|extras\s*\(personal\))", text)
         details = HotelDetails(
@@ -214,6 +221,9 @@ def extract_text_bill(text: str, category_hint: Category | None = None) -> BillE
         journey, _ = _date_after(r"journey|travel\s+date|date\s+of\s+travel", text)
         origin, _ = _first([r"(?<![A-Za-z])route\s*:\s*(.+?)\s+to\s+", r"^(\S[^\n|>-]*?)\s*(?:->|>)\s*", r"(?<![A-Za-z])from\s*:?\s*(\w+)"], text)
         destination, _ = _first([r"(?<![A-Za-z])route\s*:\s*.+?\s+to\s+([^\n|]+)", r"(?:->|>)\s*([^\n|]+)", r"(?<![A-Za-z])to\s*:?\s*(\w+)\s*$"], text)
+        if travelling:
+            passengers = passengers or travelling.group(1)
+            origin, destination = origin or travelling.group(2), destination or travelling.group(3)
         status, _ = _first([r"(?<![A-Za-z])(?:status|booking\s+status|ticket\s+status)\s*:?\s*(CONFIRMED|CANCELLED|WAITLISTED)\b"], text)
         refund_values = _money_after(r"(?:refund(?:ed)?(?:\s+amount)?|amount\s+refunded)", text)
         details = TrainDetails(
