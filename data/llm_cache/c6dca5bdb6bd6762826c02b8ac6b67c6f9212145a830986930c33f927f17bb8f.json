@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-09-24",
+    "bill_time": null,
+    "booking_reference": "TR-973647",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": null,
+    "destination": "Pune",
+    "drop": null,
+    "gstin": null,
+    "guest_names": null,
+    "invoice_number": "TR490-D26250",
+    "journey_date": "2026-09-24",
+    "meal_type": null,
+    "origin": "Kochi",
+    "passenger_names": [
+      "Bimala Handa"
+    ],
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": 0.0,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 847.69,
+    "tax_amount": 42.38,
+    "total_amount": 890.07,
+    "travel_class": "SL",
+    "vendor_name": "Aster Rail Desk"
+  }
+}

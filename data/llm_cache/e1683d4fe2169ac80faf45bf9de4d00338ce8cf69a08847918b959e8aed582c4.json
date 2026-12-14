@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-01-19",
+    "bill_time": null,
+    "booking_reference": "HT-532949",
+    "booking_status": null,
+    "check_in": "2026-01-19",
+    "check_out": "2026-01-24",
+    "customer_name": "Upadhriti Mukherjee",
+    "destination": null,
+    "drop": null,
+    "gstin": "23TSTAA0362X1Z2",
+    "guest_names": [
+      "Upadhriti Mukherjee"
+    ],
+    "invoice_number": "HO362-D37383",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "UPI",
+    "personal_charges": 0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 25043.45,
+    "subtotal": 23850.9,
+    "tax_amount": 1192.55,
+    "total_amount": 25043.45,
+    "travel_class": null,
+    "vendor_name": "Cedar Suites 013"
+  }
+}

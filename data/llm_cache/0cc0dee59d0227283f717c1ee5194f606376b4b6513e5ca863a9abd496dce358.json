@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Kochi",
+    "bill_date": "2026-11-26",
+    "bill_time": null,
+    "booking_reference": "HT-220486",
+    "booking_status": null,
+    "check_in": "2026-11-26",
+    "check_out": "2026-11-27",
+    "customer_name": "Aachal Vyas",
+    "destination": null,
+    "drop": null,
+    "gstin": "25TSTAA0352X1Z2",
+    "guest_names": [
+      "Aachal Vyas"
+    ],
+    "invoice_number": "HO352-D38668",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CARD",
+    "personal_charges": 0.0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 3679.56,
+    "subtotal": 3504.34,
+    "tax_amount": 175.22,
+    "total_amount": 3679.56,
+    "travel_class": null,
+    "vendor_name": "Cedar Residency"
+  }
+}

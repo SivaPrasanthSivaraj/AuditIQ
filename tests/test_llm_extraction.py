@@ -152,3 +152,12 @@ def test_regex_prefers_invoice_over_ride_id_and_reads_new_formats() -> None:
     assert bill.invoice_number == "CA001-D55555" and bill.bill_date == date(2026, 10, 13)
     assert bill.total_amount == Decimal("1250.00")
     assert extract_text_bill("SYNTHETIC\nCafe\nNet Amt Rs 90.50\nDate 03/10/2026\n", Category.FOOD).total_amount == Decimal("90.50")
+
+
+def test_placeholder_values_from_the_model_count_as_absent() -> None:
+    from claimguard.extraction.llm_extract import ground_fields
+
+    text = "Cedar Bistro\nTotal INR 322.78\nGSTIN NOT DISPLAYED\n"
+    kept, warnings = ground_fields({"gstin": "NOT DISPLAYED", "customer_name": "N/A", "total_amount": "322.78"}, text)
+    assert "gstin" not in kept and "customer_name" not in kept and kept["total_amount"] == Decimal("322.78")
+    assert not warnings

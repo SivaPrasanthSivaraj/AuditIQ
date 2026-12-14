@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Delhi",
+    "bill_date": "2026-09-14",
+    "bill_time": null,
+    "booking_reference": "HT-365741",
+    "booking_status": null,
+    "check_in": "2026-09-14",
+    "check_out": "2026-09-18",
+    "customer_name": "ClaimGuard Synthetic Company",
+    "destination": null,
+    "drop": null,
+    "gstin": "29TSTAA00O1X1Z1",
+    "guest_names": [
+      "Dakshesh Agrawal"
+    ],
+    "invoice_number": "HO386-D90098",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CASH",
+    "personal_charges": 0.0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 15380.84,
+    "subtotal": 14648.42,
+    "tax_amount": 732.42,
+    "total_amount": 15380.84,
+    "travel_class": null,
+    "vendor_name": "Lotus Lodge 037"
+  }
+}

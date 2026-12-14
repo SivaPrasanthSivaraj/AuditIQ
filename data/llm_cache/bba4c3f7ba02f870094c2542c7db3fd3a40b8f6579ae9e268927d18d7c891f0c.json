@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Chennai",
+    "bill_date": "2026-09-29",
+    "bill_time": null,
+    "booking_reference": "HT-623040",
+    "booking_status": null,
+    "check_in": "2026-09-29",
+    "check_out": "2026-10-01",
+    "customer_name": "Dakshesh Barman",
+    "destination": null,
+    "drop": null,
+    "gstin": "24TSTAA0421X1Z1",
+    "guest_names": [
+      "Dakshesh Barman"
+    ],
+    "invoice_number": "HO421-D75904",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "UPI",
+    "personal_charges": 0.0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 5597.74,
+    "subtotal": 5331.18,
+    "tax_amount": 266.56,
+    "total_amount": 5597.74,
+    "travel_class": null,
+    "vendor_name": "Blue Lodge 072"
+  }
+}

@@ -46,11 +46,12 @@ Our own evaluation set, our own baselines. DEV (n = 120; labels are the generato
 | majority class | 0.375 (0.293–0.464) | 0.000 |
 | regex-v1 (original extractor + engine) | 0.575 (0.486–0.660) | 0.062 |
 | regex-v2 + engine | 0.992 (0.954–0.999) | 0.000 |
+| LLM extraction (`gemini-3.5-flash-lite`) + engine | 0.983 (0.941–0.995) | 0.000 |
 
-regex-v2 was fixed by reading DEV errors, so this DEV number is a development score. TEST (n = 60, human labels, run once after the freeze) and the LLM extractor are **not reported yet**; the procedure, the error analysis and the retrieval benchmark are in [docs/evaluation.md](docs/evaluation.md).
+regex-v2 was fixed by reading DEV errors, so this DEV number is a development score. TEST (n = 60, human labels, run once after the freeze) is **not reported yet**; the procedure, the error analysis and the retrieval benchmark are in [docs/evaluation.md](docs/evaluation.md).
 
 ## Known limitations
-Summarised in [docs/limitations.md](docs/limitations.md): synthetic data and template bills, an engine keyword list that misses plain personal purposes (the one remaining DEV error), small n, the LLM path not measured, a 25-question retrieval benchmark on which full-text search is not clearly better than a keyword baseline.
+Summarised in [docs/limitations.md](docs/limitations.md): synthetic data and template bills, an engine keyword list that misses plain personal purposes (the one remaining DEV error), small n, the LLM extractor measured on DEV only (one prompt, no TEST yet), a 25-question retrieval benchmark on which full-text search is not clearly better than a keyword baseline.
 
 ## Schema and index rationale, with query plans
 _Owned by Member 1 (`docs/data_model.md`)._

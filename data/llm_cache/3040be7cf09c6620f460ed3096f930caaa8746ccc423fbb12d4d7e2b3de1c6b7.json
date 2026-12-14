@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Kochi",
+    "bill_date": "2026-08-04",
+    "bill_time": null,
+    "booking_reference": "HT-787001",
+    "booking_status": null,
+    "check_in": "2026-08-04",
+    "check_out": "2026-08-06",
+    "customer_name": "Thomas Tandon",
+    "destination": null,
+    "drop": null,
+    "gstin": "28TSTAA0433X1Z3",
+    "guest_names": [
+      "Thomas Tandon"
+    ],
+    "invoice_number": "HO433-D65347",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 3758.04,
+    "subtotal": 3579.09,
+    "tax_amount": 178.95,
+    "total_amount": 3758.04,
+    "travel_class": null,
+    "vendor_name": "Delta Residency 084"
+  }
+}

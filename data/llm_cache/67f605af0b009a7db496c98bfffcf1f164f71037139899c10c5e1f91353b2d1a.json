@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Bengaluru",
+    "bill_date": "2026-02-14",
+    "bill_time": null,
+    "booking_reference": "TR-298727",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": "Hitesh Sha",
+    "destination": "Coimbatore",
+    "drop": null,
+    "gstin": "24TSTAA0496X1Z6",
+    "guest_names": null,
+    "invoice_number": "TR496-D54213",
+    "journey_date": "2026-02-14",
+    "meal_type": null,
+    "origin": "Bengaluru",
+    "passenger_names": [
+      "Hitesh Sha"
+    ],
+    "payment_method": "CASH",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": 305.4,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 807.93,
+    "tax_amount": 40.4,
+    "total_amount": 848.33,
+    "travel_class": "CC",
+    "vendor_name": "Lotus Rail Desk 047"
+  }
+}

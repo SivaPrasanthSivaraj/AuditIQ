@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-03-13",
+    "bill_time": null,
+    "booking_reference": "TR-240975",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": null,
+    "destination": "Hyderabad",
+    "drop": null,
+    "gstin": "27TSTAA0487X1Z7",
+    "guest_names": null,
+    "invoice_number": "TR487-D89139",
+    "journey_date": "2026-03-13",
+    "meal_type": null,
+    "origin": "Bengaluru",
+    "passenger_names": [
+      "Vidhi Lanka"
+    ],
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": 249.92,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 952.08,
+    "tax_amount": 47.6,
+    "total_amount": 999.68,
+    "travel_class": "CC",
+    "vendor_name": "Metro Journey Desk 038"
+  }
+}

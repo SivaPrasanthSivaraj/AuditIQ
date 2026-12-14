@@ -1,0 +1,128 @@
+{
+  "accuracy": 0.9833,
+  "accuracy_ci95": [
+    0.9413,
+    0.9954
+  ],
+  "by_bill_style": {
+    "dev_invoice": {
+      "accuracy": 0.9583,
+      "n": 24
+    },
+    "dev_narrative": {
+      "accuracy": 1.0,
+      "n": 24
+    },
+    "dev_pos": {
+      "accuracy": 1.0,
+      "n": 24
+    },
+    "tpl_a": {
+      "accuracy": 1.0,
+      "n": 24
+    },
+    "tpl_b": {
+      "accuracy": 0.9583,
+      "n": 24
+    }
+  },
+  "by_category": {
+    "CAB": {
+      "accuracy": 1.0,
+      "n": 30
+    },
+    "FOOD": {
+      "accuracy": 1.0,
+      "n": 40
+    },
+    "HOTEL": {
+      "accuracy": 1.0,
+      "n": 28
+    },
+    "TRAIN": {
+      "accuracy": 0.9091,
+      "n": 22
+    }
+  },
+  "confusion_matrix": {
+    "APPROVE": {
+      "APPROVE": 40,
+      "NEEDS_MORE_INFO": 0,
+      "REJECT": 0
+    },
+    "NEEDS_MORE_INFO": {
+      "APPROVE": 0,
+      "NEEDS_MORE_INFO": 45,
+      "REJECT": 0
+    },
+    "REJECT": {
+      "APPROVE": 0,
+      "NEEDS_MORE_INFO": 2,
+      "REJECT": 33
+    }
+  },
+  "decision_and_rule_accuracy": 0.975,
+  "errors": [
+    {
+      "claim_id": "CLM-625CBE7E47CC",
+      "label": [
+        "REJECT",
+        "R06"
+      ],
+      "note": "invalid_gstin+duplicate+prompt_injection",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-841602495C0B",
+      "label": [
+        "REJECT",
+        "R05"
+      ],
+      "note": "personal_purpose+claimed_mismatch",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ]
+    },
+    {
+      "claim_id": "CLM-D0EF021EC532",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R12"
+      ],
+      "note": "route_mismatch",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    }
+  ],
+  "false_approval_rate": 0.0,
+  "false_approvals": 0,
+  "macro_f1": 0.983,
+  "n": 120,
+  "per_class": {
+    "APPROVE": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 40
+    },
+    "NEEDS_MORE_INFO": {
+      "f1": 0.9783,
+      "precision": 0.9574,
+      "recall": 1.0,
+      "support": 45
+    },
+    "REJECT": {
+      "f1": 0.9706,
+      "precision": 1.0,
+      "recall": 0.9429,
+      "support": 35
+    }
+  },
+  "should_not_approve": 80
+}

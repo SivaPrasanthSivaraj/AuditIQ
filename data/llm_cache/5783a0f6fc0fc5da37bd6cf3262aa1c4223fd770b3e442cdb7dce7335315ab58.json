@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-08-27",
+    "bill_time": null,
+    "booking_reference": "TR-105402",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": null,
+    "destination": "Chennai",
+    "drop": null,
+    "gstin": "21TSTAA0453X1Z3",
+    "guest_names": null,
+    "invoice_number": "TR453-D11726",
+    "journey_date": "2026-08-27",
+    "meal_type": null,
+    "origin": "Bengaluru",
+    "passenger_names": [
+      "Yashasvi Sule"
+    ],
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": 0,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 1388.1,
+    "tax_amount": 69.4,
+    "total_amount": 1457.5,
+    "travel_class": "3E",
+    "vendor_name": "Delta Rail Desk 004"
+  }
+}

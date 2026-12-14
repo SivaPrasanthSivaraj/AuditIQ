@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-01-13",
+    "bill_time": null,
+    "booking_reference": "HT-726237",
+    "booking_status": null,
+    "check_in": "2026-01-13",
+    "check_out": "2026-01-14",
+    "customer_name": "Varenya Kalita",
+    "destination": null,
+    "drop": null,
+    "gstin": "24TSTAA0421X1Z1",
+    "guest_names": [
+      "Varenya Kalita"
+    ],
+    "invoice_number": "HO421-D98752",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CASH",
+    "personal_charges": 0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 2271.0,
+    "subtotal": 2162.86,
+    "tax_amount": 108.14,
+    "total_amount": 2271.0,
+    "travel_class": null,
+    "vendor_name": "Blue Lodge 072"
+  }
+}

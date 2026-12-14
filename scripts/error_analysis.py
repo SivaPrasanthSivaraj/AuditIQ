@@ -25,7 +25,7 @@ from claimguard.contracts import BillExtraction, Category
 from claimguard.extraction import extract_bill
 
 EVAL = Path("data/eval_v2/dev")
-FIELDS = ["total_amount", "subtotal", "tax_amount", "bill_date", "bill_time", "vendor_name", "customer_name", "invoice_number", "bill_city", "payment_method"]
+FIELDS = ["total_amount", "subtotal", "tax_amount", "bill_date", "bill_time", "vendor_name", "customer_name", "invoice_number", "bill_city", "payment_method", "gstin"]
 
 
 def category_fields(bill: BillExtraction) -> dict:
@@ -58,7 +58,7 @@ def main() -> None:
     gold = {json.loads(line)["claim_id"]: BillExtraction.model_validate(json.loads(line)["gold"]) for line in (EVAL / "extraction_gold.jsonl").read_text(encoding="utf-8").splitlines()}
     claims = {json.loads(line)["claim_form"]["claim_id"]: json.loads(line) for line in (EVAL / "claims.jsonl").read_text(encoding="utf-8").splitlines() if line.strip()}
     styles = {r["claim_id"]: r["bill_style"] for r in csv.DictReader((EVAL / "bill_styles.csv").open(encoding="utf-8"))}
-    rows, buckets = [], {"extraction": 0, "ungrounded": 0, "rule gap": 0}
+    rows, buckets = [], {"extraction": 0, "ungrounded": 0, "rule gap": 0, "unexplained": 0}
     for claim_id, label in labels.items():
         pred = preds[claim_id]
         if (pred["decision"], pred["rule_id"]) == (label["decision"], label["rule_id"]):
@@ -76,7 +76,7 @@ def main() -> None:
         elif diffs:
             bucket = "extraction"
         else:
-            bucket = "rule gap"
+            bucket = "unexplained"  # engine right on gold, no compared field differs: look at the claim by hand
         buckets[bucket] += 1
         rows.append((claim_id, category, styles.get(claim_id, ""), label, pred, bucket, diffs, warnings))
     lines = [f"### Error analysis: {args.pred.name}", "", f"{len(rows)} of {len(labels)} DEV claims differ from the label (decision or rule).", ""]

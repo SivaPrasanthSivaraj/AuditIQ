@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Hyderabad",
+    "bill_date": "2026-04-12",
+    "bill_time": null,
+    "booking_reference": "HT-762989",
+    "booking_status": null,
+    "check_in": "2026-04-12",
+    "check_out": "2026-04-13",
+    "customer_name": "Tanay Taneja",
+    "destination": null,
+    "drop": null,
+    "gstin": "26TSTAA0436X1Z6",
+    "guest_names": [
+      "Tanay Taneja"
+    ],
+    "invoice_number": "HO436-D56046",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "UPI",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 4870.8,
+    "subtotal": 4638.86,
+    "tax_amount": 231.94,
+    "total_amount": 4870.8,
+    "travel_class": null,
+    "vendor_name": "Lotus Residency 087"
+  }
+}

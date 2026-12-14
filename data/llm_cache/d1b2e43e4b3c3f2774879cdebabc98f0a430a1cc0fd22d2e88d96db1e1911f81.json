@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Kochi",
+    "bill_date": "2026-08-24",
+    "bill_time": null,
+    "booking_reference": "TR-862609",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": null,
+    "destination": "Mumbai",
+    "drop": null,
+    "gstin": "21TSTAA0451X1Z1",
+    "guest_names": null,
+    "invoice_number": "TR451-D99344",
+    "journey_date": "2026-08-24",
+    "meal_type": null,
+    "origin": "Kochi",
+    "passenger_names": [
+      "Utkarsh Manda"
+    ],
+    "payment_method": "CASH",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 946.56,
+    "tax_amount": 47.33,
+    "total_amount": 993.89,
+    "travel_class": "CC",
+    "vendor_name": "BLUE RAIL DESK 002"
+  }
+}

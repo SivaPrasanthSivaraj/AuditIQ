@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-03-08",
+    "bill_time": null,
+    "booking_reference": "TR-668882",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": null,
+    "destination": "Pune",
+    "drop": null,
+    "gstin": "21TSTAA0495X1Z5",
+    "guest_names": null,
+    "invoice_number": "TR495-D78513",
+    "journey_date": "2026-03-08",
+    "meal_type": null,
+    "origin": "Mumbai",
+    "passenger_names": [
+      "Aditya Kaul"
+    ],
+    "payment_method": "UPI",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": 0.0,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 1486.26,
+    "tax_amount": 74.31,
+    "total_amount": 1560.57,
+    "travel_class": "3A",
+    "vendor_name": "Kaveri Rail Desk"
+  }
+}

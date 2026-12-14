@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Delhi",
+    "bill_date": "2026-03-03",
+    "bill_time": null,
+    "booking_reference": "HT-00036331",
+    "booking_status": null,
+    "check_in": "2026-03-02",
+    "check_out": "2026-03-03",
+    "customer_name": "Chakrika Bora",
+    "destination": null,
+    "drop": null,
+    "gstin": "28TSTAA0433X1Z3",
+    "guest_names": [
+      "Chakrika Bora"
+    ],
+    "invoice_number": "HO433-00036331",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CARD",
+    "personal_charges": 0.0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 3285.86,
+    "subtotal": 3129.39,
+    "tax_amount": 156.47,
+    "total_amount": 3285.86,
+    "travel_class": null,
+    "vendor_name": "Delta Residency 084"
+  }
+}

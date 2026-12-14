@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Delhi",
+    "bill_date": "2026-06-18",
+    "bill_time": null,
+    "booking_reference": "HT-870265",
+    "booking_status": null,
+    "check_in": "2026-06-18",
+    "check_out": "2026-06-21",
+    "customer_name": "Daksh Dada",
+    "destination": null,
+    "drop": null,
+    "gstin": "25TSTAA0389X1Z9",
+    "guest_names": [
+      "Daksh Dada"
+    ],
+    "invoice_number": "HO389-D38674",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 18305.55,
+    "subtotal": 17433.86,
+    "tax_amount": 871.69,
+    "total_amount": 18305.55,
+    "travel_class": null,
+    "vendor_name": "URBAN LODGE 040"
+  }
+}

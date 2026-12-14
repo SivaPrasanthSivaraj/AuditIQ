@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Delhi",
+    "bill_date": "2026-02-27",
+    "bill_time": null,
+    "booking_reference": "TR-930559",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": "Hemal Ganguly",
+    "destination": "Kochi",
+    "drop": null,
+    "gstin": "28TSTAA0467X1Z7",
+    "guest_names": null,
+    "invoice_number": "TR467-D45472",
+    "journey_date": "2026-02-27",
+    "meal_type": null,
+    "origin": "Delhi",
+    "passenger_names": [
+      "Hemal Ganguly"
+    ],
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 569.97,
+    "tax_amount": 28.5,
+    "total_amount": 598.47,
+    "travel_class": "2S",
+    "vendor_name": "Metro Travel Desk 018"
+  }
+}

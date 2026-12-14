@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-07-12",
+    "bill_time": null,
+    "booking_reference": "HT-861739",
+    "booking_status": null,
+    "check_in": null,
+    "check_out": null,
+    "customer_name": "Ishwar Pathak",
+    "destination": null,
+    "drop": null,
+    "gstin": "27TSTAA0367X1Z7",
+    "guest_names": [
+      "Ishwar Pathak"
+    ],
+    "invoice_number": "HO367-D37321",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CARD",
+    "personal_charges": 0.0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 3118.49,
+    "subtotal": 2969.99,
+    "tax_amount": 148.5,
+    "total_amount": 3118.49,
+    "travel_class": null,
+    "vendor_name": "Metro Suites 018"
+  }
+}

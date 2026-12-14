@@ -1,0 +1,41 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Delhi",
+    "bill_date": "2026-02-27",
+    "bill_time": null,
+    "booking_reference": "TR-360398",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": "Nathaniel Garg",
+    "destination": "Delhi",
+    "drop": null,
+    "gstin": "21TSTAA0495X1Z5",
+    "guest_names": null,
+    "invoice_number": "TR495-D97617",
+    "journey_date": "2026-02-27",
+    "meal_type": null,
+    "origin": "Mumbai",
+    "passenger_names": [
+      "Nathaniel Garg",
+      "Lavanya Mutti",
+      "Lajita Nazareth"
+    ],
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 842.43,
+    "tax_amount": 42.12,
+    "total_amount": 884.55,
+    "travel_class": "SL",
+    "vendor_name": "Kaveri Rail Desk 046"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-05-03",
+    "bill_time": null,
+    "booking_reference": "HT-313193",
+    "booking_status": null,
+    "check_in": "2026-05-03",
+    "check_out": "2026-05-04",
+    "customer_name": "Ojas Swamy",
+    "destination": null,
+    "drop": null,
+    "gstin": "24TSTAA0358X1Z8",
+    "guest_names": [
+      "Ojas Swamy"
+    ],
+    "invoice_number": "HO358-D95108",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 2358.87,
+    "subtotal": 2246.54,
+    "tax_amount": 112.33,
+    "total_amount": 2358.87,
+    "travel_class": null,
+    "vendor_name": "Nova Residency 009"
+  }
+}

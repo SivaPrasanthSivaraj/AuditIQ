@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-05-03",
+    "bill_time": null,
+    "booking_reference": "HT-756738",
+    "booking_status": null,
+    "check_in": "2026-05-03",
+    "check_out": "2026-05-06",
+    "customer_name": "Udant Wadhwa",
+    "destination": null,
+    "drop": null,
+    "gstin": "INVALID-GSTIN",
+    "guest_names": [
+      "Udant Wadhwa"
+    ],
+    "invoice_number": "HO433-D41779",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CARD",
+    "personal_charges": 0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 11912.91,
+    "subtotal": 11345.63,
+    "tax_amount": 567.28,
+    "total_amount": 11912.91,
+    "travel_class": null,
+    "vendor_name": "Delta Residency 084"
+  }
+}
