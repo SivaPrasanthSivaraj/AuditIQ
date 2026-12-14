@@ -16,6 +16,7 @@ Actual issues caught so far:
 Tool: Claude Code (Sonnet), driven from the repository with `CLAUDE.md` as standing instructions. The assistant wrote most of the extraction, evaluation-set, retrieval and documentation code under Member 3's direction; Member 3 reviews and owns every commit. The log above describes the earlier Phase 1 work done with a different agent.
 
 ## Where AI was used
+- The HTTP API, Dockerfile, CI workflow and `docs/api.md` (written by the assistant for Member 3, who took over this scope).
 - Evaluation set v2 generator and bill styles, the LLM client/cache/grounding layer, regex-v2 extractor, scoring and prediction scripts, policy retrieval and its benchmark, tests, and these documents.
 - Not used for decisions: the policy engine is deterministic and the LLM (when enabled) only extracts fields. No TEST labels existed during the build and the assistant has not read any; the rule is stated in `CLAUDE.md`.
 
