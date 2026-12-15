@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "DELHI",
+    "bill_date": "2026-08-20",
+    "bill_time": null,
+    "booking_reference": "HT-586795",
+    "booking_status": null,
+    "check_in": "2026-08-20",
+    "check_out": "2026-08-24",
+    "customer_name": "Baghyawati Mital",
+    "destination": null,
+    "drop": null,
+    "gstin": "21TSTAA0388X1Z8",
+    "guest_names": [
+      "Baghyawati Mital"
+    ],
+    "invoice_number": "HO388-T83611",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 23071.88,
+    "subtotal": 21973.22,
+    "tax_amount": 1098.66,
+    "total_amount": 23071.88,
+    "travel_class": null,
+    "vendor_name": "NOVA LODGE 039"
+  }
+}

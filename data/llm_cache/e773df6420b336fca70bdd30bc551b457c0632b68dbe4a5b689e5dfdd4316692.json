@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Delhi",
+    "bill_date": "2026-11-04",
+    "bill_time": null,
+    "booking_reference": "TR-293878",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": "Champak Swamy",
+    "destination": "Chennai",
+    "drop": null,
+    "gstin": null,
+    "guest_names": null,
+    "invoice_number": "TR476-T65586",
+    "journey_date": "2026-11-04",
+    "meal_type": null,
+    "origin": "Delhi",
+    "passenger_names": [
+      "Champak Swamy"
+    ],
+    "payment_method": "UPI",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 1333.34,
+    "tax_amount": 66.67,
+    "total_amount": 1400.01,
+    "travel_class": "3E",
+    "vendor_name": "LOTUS RAIL TICKETS 027"
+  }
+}

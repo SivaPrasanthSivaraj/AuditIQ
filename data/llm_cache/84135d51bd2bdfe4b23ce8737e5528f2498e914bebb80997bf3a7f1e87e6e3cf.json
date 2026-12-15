@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Bengaluru",
+    "bill_date": "2026-07-15",
+    "bill_time": null,
+    "booking_reference": "TR-207498",
+    "booking_status": "CANCELLED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": "Oviya Chada",
+    "destination": "Mumbai",
+    "drop": null,
+    "gstin": "GSTIN-PENDING",
+    "guest_names": null,
+    "invoice_number": "TR486-T35181",
+    "journey_date": "2026-07-15",
+    "meal_type": null,
+    "origin": "Bengaluru",
+    "passenger_names": [
+      "Oviya Chada"
+    ],
+    "payment_method": "UPI",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": 1397.33,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 1330.79,
+    "tax_amount": 66.54,
+    "total_amount": 1397.33,
+    "travel_class": "3E",
+    "vendor_name": "Lotus Journey Desk"
+  }
+}

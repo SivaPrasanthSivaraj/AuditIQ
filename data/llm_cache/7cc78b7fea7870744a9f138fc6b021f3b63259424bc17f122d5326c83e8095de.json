@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Pune",
+    "bill_date": "2026-01-08",
+    "bill_time": null,
+    "booking_reference": "HT-753570",
+    "booking_status": null,
+    "check_in": "2026-01-08",
+    "check_out": "2026-01-09",
+    "customer_name": "Zilmil Singhal",
+    "destination": null,
+    "drop": null,
+    "gstin": null,
+    "guest_names": [
+      "Zilmil Singhal"
+    ],
+    "invoice_number": "HO406-T25178",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "UPI",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 3170.26,
+    "subtotal": 3019.3,
+    "tax_amount": 226.96,
+    "total_amount": 3170.26,
+    "travel_class": null,
+    "vendor_name": "LOTUS SUITES 057"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Bengaluru",
+    "bill_date": "2026-02-10",
+    "bill_time": null,
+    "booking_reference": "HT-310361",
+    "booking_status": null,
+    "check_in": "2026-02-10",
+    "check_out": "2026-02-12",
+    "customer_name": "Arjun Thaker",
+    "destination": null,
+    "drop": null,
+    "gstin": "28TSTAA0442X1Z2",
+    "guest_names": [
+      "Arjun Thaker"
+    ],
+    "invoice_number": "HO442-T68964",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 7618.52,
+    "subtotal": 7255.73,
+    "tax_amount": 362.79,
+    "total_amount": 7618.52,
+    "travel_class": null,
+    "vendor_name": "CEDAR SUITES 093"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "KOCHI",
+    "bill_date": "2026-06-19",
+    "bill_time": null,
+    "booking_reference": "TR-825601",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": "Balendra Maharaj",
+    "destination": "Mumbai",
+    "drop": null,
+    "gstin": "23TSTAA0461X1Z1",
+    "guest_names": null,
+    "invoice_number": "TR461-T18078",
+    "journey_date": "2026-06-19",
+    "meal_type": null,
+    "origin": "Coimbatore",
+    "passenger_names": [
+      "Balendra Maharaj"
+    ],
+    "payment_method": "CASH",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": 0,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 852.47,
+    "tax_amount": 42.62,
+    "total_amount": 895.09,
+    "travel_class": "SL",
+    "vendor_name": "BLUE TRAVEL DESK 012"
+  }
+}

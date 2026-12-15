@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "KOCHI",
+    "bill_date": "2026-09-15",
+    "bill_time": null,
+    "booking_reference": "HT-636644",
+    "booking_status": null,
+    "check_in": "2026-09-15",
+    "check_out": "2026-09-17",
+    "customer_name": "Imaran Parekh",
+    "destination": null,
+    "drop": null,
+    "gstin": "26TSTAA0400X1Z0",
+    "guest_names": [
+      "Imaran Parekh"
+    ],
+    "invoice_number": "HO400-T34450",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 6719.36,
+    "subtotal": 6399.39,
+    "tax_amount": 319.97,
+    "total_amount": 6719.36,
+    "travel_class": null,
+    "vendor_name": "ASTER SUITES"
+  }
+}
