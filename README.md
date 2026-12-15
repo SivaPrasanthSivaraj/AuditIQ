@@ -50,18 +50,18 @@ Our own evaluation set, our own baselines. DEV (n = 120; labels are the generato
 
 regex-v2 was fixed by reading DEV errors, so this DEV number is a development score.
 
-**TEST** (n = TODO-FILL:n; labels proposed by an LLM annotator; claims 1–30 reviewed row by row by Member 1, claims 31–60 checked only through a 15-claim non-blind audit (see `docs/labelling_protocol.md`); run once after the code freeze, see `reports/test_run_log.jsonl`). The baseline is the majority class; the submitted system (`predictions/test_predictions.csv`) is the LLM extractor + engine, named before the run in [docs/evaluation.md](docs/evaluation.md).
+**TEST** (n = 60; labels proposed by an LLM annotator; claims 1–30 reviewed row by row by Member 1, claims 31–60 checked only through a 15-claim non-blind audit (see `docs/labelling_protocol.md`); run once after the code freeze, see `reports/test_run_log.jsonl`). The baseline is the majority class; the submitted system (`predictions/test_predictions.csv`) is the LLM extractor + engine, named before the run in [docs/evaluation.md](docs/evaluation.md).
 
 | System | Decision accuracy (95% CI) | Decision + rule | Macro-F1 | False-approval rate |
 |---|---|---|---|---|
-| majority class (baseline) | TODO-FILL:majority.acc | TODO-FILL:majority.dr | TODO-FILL:majority.f1 | TODO-FILL:majority.far |
-| regex-v2 + engine | TODO-FILL:regex.acc | TODO-FILL:regex.dr | TODO-FILL:regex.f1 | TODO-FILL:regex.far |
-| LLM extraction + engine (submitted) | TODO-FILL:llm.acc | TODO-FILL:llm.dr | TODO-FILL:llm.f1 | TODO-FILL:llm.far |
+| majority class (baseline) | 0.483 (0.362–0.607) | 0.167 | 0.217 | 0.000 (0/48) |
+| regex-v2 + engine | 0.600 (0.474–0.714) | 0.333 | 0.436 | 0.000 (0/48) |
+| LLM extraction + engine (submitted) | 0.917 (0.819–0.964) | 0.833 | 0.913 | 0.042 (2/48) |
 
 Agreement between a seeded 15-claim human audit sample and the LLM-proposed labels: 15 of 15 on the decision, 15 of 15 on decision and rule. The audit was not blind (the auditor had seen proposed labels for claims 1–30) and one audited claim also had an AI-assisted cross-check, so it is weak evidence about label noise. TEST scores measure fidelity to the written policy as read by that annotator. The error analysis and the retrieval benchmark are in [docs/evaluation.md](docs/evaluation.md).
 
 ## Known limitations
-Summarised in [docs/limitations.md](docs/limitations.md): synthetic data and template bills, an engine keyword list that misses plain personal purposes (the one remaining DEV error), small n, the LLM extractor measured on DEV only (one prompt, no TEST yet), a 25-question retrieval benchmark on which full-text search is not clearly better than a keyword baseline.
+Summarised in [docs/limitations.md](docs/limitations.md): synthetic data and template bills, an engine keyword list that misses plain personal purposes (the one remaining DEV error), small n, regex-v2 does not generalise to the TEST bill styles (0.600 on TEST against 0.992 on DEV), two engine rule gaps behind the two TEST false approvals (R05 keywords, R09 corroboration), one prompt version, a 25-question retrieval benchmark on which full-text search is not clearly better than a keyword baseline.
 
 ## Schema and index rationale, with query plans
 _Owned by Member 1 (`docs/data_model.md`)._
