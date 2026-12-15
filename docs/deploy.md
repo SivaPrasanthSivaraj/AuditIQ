@@ -1,13 +1,13 @@
 # Deploying to Render (free tier)
 
-`render.yaml` describes one Docker web service (`claimguard`) and one PostgreSQL database (`claimguard-db`). On first start, `scripts/render_start.sh` runs `scripts/deploy_bootstrap.py`, which applies the SQL migrations, loads the policy rules, generates and loads the 50,000-row HISTORY table (seed `20261214`, about 30 seconds in a local container capped at 512 MB) and loads the trusted context of the DEV claims. A restart detects the loaded history and skips generation. Decisions come only from the deterministic engine; the deployment runs with `LLM_PROVIDER=none` (regex extractor plus the committed LLM cache), so it needs no API key.
+`render.yaml` describes one Docker web service (`auditiq`) and one PostgreSQL database (`claimguard-db`). On first start, `scripts/render_start.sh` runs `scripts/deploy_bootstrap.py`, which applies the SQL migrations, loads the policy rules, generates and loads the 50,000-row HISTORY table (seed `20261214`, about 30 seconds in a local container capped at 512 MB) and loads the trusted context of the DEV claims. A restart detects the loaded history and skips generation. Decisions come only from the deterministic engine; the deployment runs with `LLM_PROVIDER=none` (regex extractor plus the committed LLM cache), so it needs no API key.
 
 ## Steps
 
 1. **Give Render access to the repository.** The repository is private and owned by Member 1's account. Either make it public (the hackathon allows public or shared with the reviewers), or have the owner install the Render GitHub app on it. A fork under your own account also works; deploy from the fork and keep `main` in sync.
 2. In the Render dashboard choose **New > Blueprint**, select the repository and the `main` branch, and click **Apply**. Render reads `render.yaml`, creates the free database and the web service, and starts the first build (a few minutes).
 3. Open the service **Logs**. A healthy first boot prints `+ python -m scripts.migrate_database`, `load_policy_rules`, `generate_data`, `load_database`, `load_eval_context`, `bootstrap complete` and then `Application startup complete`.
-4. Copy the service URL (`https://claimguard-xxxx.onrender.com`) and check it:
+4. Copy the service URL (`https://auditiq-xxxx.onrender.com`) and check it:
    - `GET <url>/health` returns `{"status": "ok", "database": "ok"}`.
    - `GET <url>/version` returns a `commit_sha` equal to the latest commit on `main` (Render sets `RENDER_GIT_COMMIT`).
    - `<url>/docs` is the interactive API reference.
@@ -25,7 +25,7 @@
 
 ```powershell
 docker compose up -d postgres
-docker build -t claimguard .
-docker run --rm -p 8001:8000 -e DATABASE_URL=postgresql://claimguard:change-me@host.docker.internal:5432/claimguard -e LLM_PROVIDER=none claimguard sh scripts/render_start.sh
+docker build -t auditiq .
+docker run --rm -p 8001:8000 -e DATABASE_URL=postgresql://claimguard:change-me@host.docker.internal:5432/claimguard -e LLM_PROVIDER=none auditiq sh scripts/render_start.sh
 python -m scripts.demo_claim --url http://localhost:8001
 ```

@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "claimguard"
 version = "0.1.0"
-description = "ClaimGuard: expense claim checker (extraction, deterministic policy engine, PostgreSQL audit trail)"
+description = "AuditIQ: expense claim checker (extraction, deterministic policy engine, PostgreSQL audit trail)"
 requires-python = ">=3.11"
 dependencies = [
   "Faker==40.1.2",

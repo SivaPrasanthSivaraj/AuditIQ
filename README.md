@@ -1,10 +1,10 @@
-# ClaimGuard: expense claim checker
+# AuditIQ: expense claim checker
 
 > **Deployed URL:** _not deployed yet_ (how to deploy to Render: [docs/deploy.md](docs/deploy.md))
 
-ClaimGuard reads a bill (text or PDF), extracts vendor, date, amount, category and GST number, checks the claim against a numbered reimbursement policy, and returns **APPROVE / REJECT / NEEDS_MORE_INFO** with the rule it relied on. Every decision is stored in PostgreSQL together with an audit record, in one transaction.
+AuditIQ reads a bill (text or PDF), extracts vendor, date, amount, category and GST number, checks the claim against a numbered reimbursement policy, and returns **APPROVE / REJECT / NEEDS_MORE_INFO** with the rule it relied on. Every decision is stored in PostgreSQL together with an audit record, in one transaction.
 
-_Track A (Expense Claim Checker, LLM / RAG), ValueHealth AI/ML intern hackathon. Every statement below describes what this repository contains._
+_Track A (Expense Claim Checker, LLM / RAG), ValueHealth AI/ML intern hackathon. Every statement below describes what this repository contains. The Python package and database are still named `claimguard` (renamed product, unchanged identifiers)._
 
 ## Quick start
 

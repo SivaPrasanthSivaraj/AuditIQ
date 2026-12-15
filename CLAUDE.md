@@ -1,4 +1,4 @@
-# CLAUDE.md — ClaimGuard (ValueHealth AI/ML intern hackathon, Track A)
+# CLAUDE.md — AuditIQ (ValueHealth AI/ML intern hackathon, Track A)
 
 ## What this is
 Expense claim checker: extract fields from bills → check against a numbered reimbursement policy → APPROVE / REJECT / NEEDS_MORE_INFO with the cited rule, stored with an audit record in PostgreSQL. Code freeze **2026-12-15 18:00**; the GitHub repo (`main`) is the only submission.
