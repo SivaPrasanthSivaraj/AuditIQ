@@ -14,9 +14,10 @@ COPY sql ./sql
 COPY scripts ./scripts
 COPY templates ./templates
 COPY data/llm_cache ./data/llm_cache
-RUN pip install --no-cache-dir .
+COPY data/eval_v2/dev ./data/eval_v2/dev
+RUN pip install --no-cache-dir -e .
 
-RUN useradd --create-home appuser
+RUN useradd --create-home appuser && mkdir -p /tmp/claimguard-data && chown appuser /tmp/claimguard-data
 USER appuser
 
 EXPOSE 8000
