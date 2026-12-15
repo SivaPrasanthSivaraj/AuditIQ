@@ -1,0 +1,31 @@
+claim_id,decision,rule_id,note
+CLM-7F3042D3975E,APPROVE,R00,
+CLM-097D2C1F3D4E,APPROVE,R00,
+CLM-0F149E8E7233,REJECT,R06,"Exact bill was already accepted as CLM-ACA11A8EA8D2; employee-day FOOD total would be INR 1056.29 > INR 800.00."
+CLM-76DDA97BEE42,NEEDS_MORE_INFO,R12,Receipt is in Pune while the approved trip is Pune to Bengaluru; city alignment is unexplained.
+CLM-65E475749DD0,NEEDS_MORE_INFO,R09,Bill names guest Imaran Parekh but the employee is Oeshi Mistry; traveller ownership is uncorroborated.
+CLM-9C609CF38597,NEEDS_MORE_INFO,R14,Bill arithmetic does not reconcile: INR 163.72 + INR 119.79 = INR 283.51 rather than INR 171.91.
+CLM-603F3C4AFD33,REJECT,R06,Exact bill was already accepted as CLM-511F627D4FAC.
+CLM-6F77A8F48228,NEEDS_MORE_INFO,R09,Receipt names passenger Urvashi Narayan but the employee is Upma Kara; the contradiction needs clarification.
+CLM-DBBC24996D53,NEEDS_MORE_INFO,R09,Receipt names rider Manthan Kibe but the employee is Krishna Palan; the contradiction needs clarification.
+CLM-8B163C191EC6,NEEDS_MORE_INFO,R10,Local cab receipt has no ride or receipt reference and no corroborating payment evidence or trusted exception.
+CLM-D928DE0FE77D,APPROVE,R00,
+CLM-803A4A234F19,NEEDS_MORE_INFO,R03,Ride time is missing and the route is not airport-related; cab eligibility cannot be determined.
+CLM-3E5D98763C00,REJECT,R05,Claim form states a personal medical visit for a relative despite the approved trip's client-meeting purpose.
+CLM-D15EF77F835F,APPROVE,R00,
+CLM-B5492E0658D4,REJECT,R05,Trusted trip status is DENIED.
+CLM-4CE6B32C6F84,NEEDS_MORE_INFO,R05,Trusted trip status is PENDING rather than approved.
+CLM-36588120E1E0,NEEDS_MORE_INFO,R05,Trusted trip status is PENDING rather than approved.
+CLM-25C3C68C5894,APPROVE,R00,
+CLM-C6B351AEEA0A,APPROVE,R00,
+CLM-D3CACE79B2C1,REJECT,R11,Claim lists EMP-C298D09CF9AF as a group participant but trusted authorization includes only the claimant.
+CLM-A8334AFE1BE3,NEEDS_MORE_INFO,R07,Bill omits the total amount although the displayed subtotal and GST sum to the claimed amount.
+CLM-708854FEA2BB,APPROVE,R00,
+CLM-8145B73ACDAE,REJECT,R05,Claim form states a reunion with college friends despite the approved trip's client-meeting purpose.
+CLM-00B18455B039,REJECT,R01,Employee-day FOOD total is INR 808.15 which exceeds the INR 800.00 cap.
+CLM-26C8386F47D0,APPROVE,R00,
+CLM-8F9BEA887CE7,REJECT,R01,"Claimed FOOD amount is INR 924.99 which exceeds the INR 800.00 cap; it also mismatches the INR 797.37 bill total."
+CLM-5E80DBFDB7ED,REJECT,R05,Trusted trip status is DENIED.
+CLM-D35D2FAB1C6D,APPROVE,R00,
+CLM-2CBB3DE26E50,NEEDS_MORE_INFO,R12,Receipt is in Delhi while the approved trip is Hyderabad to Kochi; city alignment is unexplained.
+CLM-70A3ED989065,NEEDS_MORE_INFO,R12,Cab service date 2026-11-23 is after the approved trip ended on 2026-11-21.
