@@ -14,8 +14,8 @@ already been tuned to. v2 differs in four ways:
 
 The generator records its *intended* label per claim. For DEV that is the label file.
 For TEST it goes to ``data/eval_v2/private/`` and is only used to report how often
-the independent human labels agree with the generator's intent; the human labels
-(``test/labels.csv``) are the ground truth.
+the independently proposed (LLM-annotated, human-reviewed) labels agree with the generator's
+intent; those labels (``test/labels.csv``) are the ground truth.
 """
 
 from __future__ import annotations

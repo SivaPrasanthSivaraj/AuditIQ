@@ -12,7 +12,7 @@ Bill writer:
                       bill falls back to the style renderer and is logged. Needs
                       LLM_PROVIDER=gemini and LLM_API_KEY, or a populated cache.
 
-Outputs (TEST human labels are NOT produced here; Member 1 writes test/labels.csv):
+Outputs (TEST labels are NOT produced here; they are proposed by an LLM annotator and reviewed by Member 1 into test/labels.csv):
     data/eval_v2/{dev,test}/claims.jsonl, bills/*.txt, bill_styles.csv,
     trusted_context.jsonl, review_context.jsonl;  dev/labels.csv, dev/extraction_gold.jsonl;
     data/eval_v2/private/test_generator_intent.csv (git-ignored until labels are sealed).
