@@ -4,8 +4,7 @@
     python -m scripts.check_placeholders --strict   # exit 1 if any remain (use at the freeze)
 
 Markers look like ``TODO-FILL:llm.acc``. Numbers are filled by ``scripts/fill_test_results.py`` from
-``reports/test_*.json``; prose markers must be written by a person. ``docs/team/`` (internal plan)
-and ``docs/archive/`` are not scanned.
+``reports/test_*.json``; prose markers must be written by a person.
 """
 
 from __future__ import annotations
@@ -17,7 +16,7 @@ import sys
 from pathlib import Path
 
 MARKER = re.compile(r"TODO-FILL(?::[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)*)?")
-SKIP = ("docs/team/", "docs/archive/", "_brief/")
+SKIP = ("_brief/",)
 PRUNE = {".venv", ".git", "node_modules", "__pycache__", ".pytest_cache", ".ruff_cache"}
 ROOT = Path(".")
 

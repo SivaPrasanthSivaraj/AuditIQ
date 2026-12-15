@@ -24,10 +24,9 @@ def test_no_placeholders_after_the_test_run_or_at_freeze():
     assert not remaining, "unfilled placeholders at freeze: " + ", ".join(f"{p}:{n} {m}" for p, n, m in remaining)
 
 
-def test_find_markers_sees_a_marker_and_skips_internal_plan(tmp_path):
-    (tmp_path / "docs" / "team").mkdir(parents=True)
-    (tmp_path / "docs" / "team" / "PLAN.md").write_text("TODO-FILL:internal", encoding="utf-8")
+def test_find_markers_reports_file_line_and_marker(tmp_path):
     (tmp_path / "README.md").write_text("a\n| x | TODO-FILL:llm.acc |\n", encoding="utf-8")
+    (tmp_path / "notes.txt").write_text("TODO-FILL:ignored_non_markdown", encoding="utf-8")
     assert find_markers(tmp_path) == [("README.md", 2, "TODO-FILL:llm.acc")]
 
 

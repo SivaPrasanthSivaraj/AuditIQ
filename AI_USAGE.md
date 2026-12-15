@@ -7,7 +7,7 @@ Actual issues caught so far:
 1. The agent initially expected an official starter repository to be present. Inspection showed the workspace was an unrelated telecom project and Downloads contained only the organiser PDF/spec, so ClaimGuard was isolated in a new directory and this absence is documented for team review.
 2. The agent attempted an isolated dependency install even though the user constrained self-installation. The environment approval policy rejected it. No global packages were changed; verification was moved to existing-library deterministic fallbacks and that limitation is recorded in `DATA.md`.
 
-3. Independent pre-seal review found invalid synthetic GSTIN shape, layout-to-extraction visibility mismatches, scenario cross-rule interference, and missing trusted backing for some group/overlap cases. The custodian corrected the generator before labelling, regenerated the dataset, and re-sealed it. Aggregate evidence is recorded in `docs/custodian_review.md`; label content was not disclosed to the implementation role.
+3. Independent pre-seal review found invalid synthetic GSTIN shape, layout-to-extraction visibility mismatches, scenario cross-rule interference, and missing trusted backing for some group/overlap cases. The custodian corrected the generator before labelling, regenerated the dataset, and re-sealed it. The evidence was kept in a custodian review note that was removed from the repository before submission; label content was not disclosed to the implementation role.
 
 ---
 
@@ -51,6 +51,8 @@ The log above describes the earlier Phase 1 work done with a different agent.
 18. **The engine, not the model, produced both TEST false approvals.** One purpose phrase is missing from the R05 keyword list (the known gap, deliberately left alone), and the R09 corroboration clause approves a cab bill whose rider is not the employee when group participants and any attached evidence exist; the model had read the rider name correctly. This was found by reading the cached model response and the handler after the run, not by assuming an extraction miss.
 
 19. **The Docker image could not evaluate a claim.** The Dockerfile installed the package with `pip install .`, so the code ran from `site-packages`, where the SQL files (found relative to the package) do not exist. `/health` and the unit tests passed, and the earlier fresh-clone check only built the image; the failure (HTTP 500, `FileNotFoundError: .../sql/queries/daily_food_total.sql`) appeared only when a real claim was posted to a running container while preparing the Render deployment. Fixed with an editable install (`pip install -e .`). The API smoke tests run outside Docker, so CI would not have caught it.
+
+20. **An index nobody used, found only when the plans were measured.** The inherited schema shipped `idx_bills_date_amount`; `pg_stat_user_indexes` showed 0 scans against thousands for the others, and no query filters bills by date or amount. It was removed. There was no query-plan evidence anywhere in the repository until the day of submission, although the brief asks for it for every index; `scripts/query_plans.py` and `docs/data_model.md` were written then, by the assistant, from measurements on the local database. The same hour, the assistant re-inserted an unfilled placeholder into the README while editing; the freeze test caught it.
 
 ## Things a reviewer should verify rather than trust
 - `docs/evaluation.md` numbers come from `reports/*.json`; the DEV score of regex-v2 is a development score.
