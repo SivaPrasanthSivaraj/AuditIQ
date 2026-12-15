@@ -48,7 +48,17 @@ Our own evaluation set, our own baselines. DEV (n = 120; labels are the generato
 | regex-v2 + engine | 0.992 (0.954–0.999) | 0.000 |
 | LLM extraction (`gemini-3.5-flash-lite`) + engine | 0.983 (0.941–0.995) | 0.000 |
 
-regex-v2 was fixed by reading DEV errors, so this DEV number is a development score. TEST (n = 60, LLM-proposed labels reviewed and audited by Member 1, run once after the freeze) is **not reported yet**; the procedure, the error analysis and the retrieval benchmark are in [docs/evaluation.md](docs/evaluation.md).
+regex-v2 was fixed by reading DEV errors, so this DEV number is a development score.
+
+**TEST** (n = TODO-FILL:n; labels proposed by an LLM annotator and reviewed and audited by Member 1; run once after the code freeze, see `reports/test_run_log.jsonl`). The baseline is the majority class; the submitted system (`predictions/test_predictions.csv`) is the LLM extractor + engine, named before the run in [docs/evaluation.md](docs/evaluation.md).
+
+| System | Decision accuracy (95% CI) | Decision + rule | Macro-F1 | False-approval rate |
+|---|---|---|---|---|
+| majority class (baseline) | TODO-FILL:majority.acc | TODO-FILL:majority.dr | TODO-FILL:majority.f1 | TODO-FILL:majority.far |
+| regex-v2 + engine | TODO-FILL:regex.acc | TODO-FILL:regex.dr | TODO-FILL:regex.f1 | TODO-FILL:regex.far |
+| LLM extraction + engine (submitted) | TODO-FILL:llm.acc | TODO-FILL:llm.dr | TODO-FILL:llm.f1 | TODO-FILL:llm.far |
+
+Agreement between a seeded human audit sample and the LLM-proposed labels: TODO-FILL:audit. TEST scores measure fidelity to the written policy as read by that annotator. The error analysis and the retrieval benchmark are in [docs/evaluation.md](docs/evaluation.md).
 
 ## Known limitations
 Summarised in [docs/limitations.md](docs/limitations.md): synthetic data and template bills, an engine keyword list that misses plain personal purposes (the one remaining DEV error), small n, the LLM extractor measured on DEV only (one prompt, no TEST yet), a 25-question retrieval benchmark on which full-text search is not clearly better than a keyword baseline.
