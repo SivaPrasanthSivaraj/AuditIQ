@@ -78,14 +78,26 @@ No field was dropped as ungrounded and no `AMBIGUOUS_TOTAL` occurred on DEV. One
 
 On DEV the LLM extractor (0.983) and regex-v2 (0.992) are within noise of each other (95% intervals overlap almost completely), and regex-v2 was written for these styles while the LLM was not. The comparison that matters is TEST, where the styles are new to both.
 
-## TEST results (n = 60)
+## TEST results (n = TODO-FILL:n)
 
-Not yet run. Procedure, fixed in advance:
+Procedure, fixed in advance:
 1. M1's labels are committed and sealed (`data/eval_v2/SEAL.md`).
-2. Code is frozen. Predictions are produced once per system (`majority`, `regex`, `llm`), then scored with `scripts/score.py`, which is the only code that reads the TEST labels.
+2. Code is frozen. `python -m scripts.run_test_once` checks the seal hash, a clean `main` equal to `origin/main` and a complete LLM cache, then predicts once per system (`majority`, `regex`, `llm`) and scores with `scripts/score.py`, the only code that reads the TEST labels. A second run is refused unless an override reason is given and logged (`reports/test_run_log.jsonl`).
 3. The results are committed under `reports/test_*` and `predictions/test_predictions.csv`, and copied here without re-tuning. Any change after this point is reported as such.
 
-Label agreement on TEST (human audit sample versus LLM-proposed labels): to be filled from `data/eval_v2/test/labels_audit.csv` once Member 1 completes the audit (not available when this was written).
+Pre-registered before the run: the baseline is the majority class (its constant is taken from DEV labels); the submitted system is `llm` (LLM extraction + grounding + engine, `extract-v1`, model `gemini-3.5-flash-lite`), because it is the approach the track asks for, not because of any TEST result. `regex` is reported next to it. The LLM responses for TEST were cached before the run with `scripts/warm_llm_cache.py`; the prompt and model were not changed after that.
+
+| System | Decision accuracy (95% CI) | Decision + rule | Macro-F1 | False-approval rate |
+|---|---|---|---|---|
+| majority (baseline) | TODO-FILL:majority.acc | TODO-FILL:majority.dr | TODO-FILL:majority.f1 | TODO-FILL:majority.far |
+| regex-v2 + engine | TODO-FILL:regex.acc | TODO-FILL:regex.dr | TODO-FILL:regex.f1 | TODO-FILL:regex.far |
+| LLM + engine (submitted) | TODO-FILL:llm.acc | TODO-FILL:llm.dr | TODO-FILL:llm.f1 | TODO-FILL:llm.far |
+
+Full tables (per class, confusion matrix, per category, per bill style): `reports/test_*.md`.
+
+Label agreement on TEST (seeded human audit sample versus the LLM-proposed labels): TODO-FILL:audit. Disagreements and how each was resolved are in `data/eval_v2/test/labels_audit.csv`.
+
+TODO-FILL:test_interpretation (written by a person after the run: where each system fails on TEST, bucketed as in the DEV analysis, and what the DEV-to-TEST gap says about generalisation; no tuning afterwards).
 
 ## Policy retrieval benchmark
 

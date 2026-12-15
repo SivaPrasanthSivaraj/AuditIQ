@@ -14,11 +14,45 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import json
 import math
+import re
+import sys
 from pathlib import Path
 
 CLASSES = ["APPROVE", "REJECT", "NEEDS_MORE_INFO"]
+
+
+HEX64 = re.compile(r"\b[0-9a-fA-F]{64}\b")
+
+
+def verify_seal(labels_path: Path, seal_path: Path) -> dict:
+    """Check the SHA-256 recorded in SEAL.md against labels.csv, and that the labels cover every claim.
+
+    The hash is accepted over the raw bytes or over the bytes with CRLF turned into LF, because
+    git stores LF while a Windows checkout may hold CRLF. Returns counts and the matching form;
+    never returns label content. Raises ``SystemExit`` on any mismatch.
+    """
+
+    if not seal_path.exists():
+        raise SystemExit(f"seal file missing: {seal_path}")
+    seal_text = seal_path.read_text(encoding="utf-8")
+    lines_with_name = [line for line in seal_text.splitlines() if labels_path.name in line and HEX64.search(line)]
+    recorded = {m.group(0).lower() for line in (lines_with_name or [seal_text]) for m in HEX64.finditer(line)}
+    if not recorded:
+        raise SystemExit(f"no SHA-256 found in {seal_path}")
+    raw = labels_path.read_bytes()
+    forms = {"raw": hashlib.sha256(raw).hexdigest(), "lf-normalised": hashlib.sha256(raw.replace(b"\r\n", b"\n")).hexdigest()}
+    matched = next((name for name, digest in forms.items() if digest in recorded), None)
+    if matched is None:
+        raise SystemExit(f"SEAL MISMATCH: {labels_path} does not hash to the value in {seal_path}")
+    labelled = set(read_csv(labels_path))
+    claims_path = labels_path.parent / "claims.jsonl"
+    claimed = {json.loads(line)["claim_form"]["claim_id"] for line in claims_path.read_text(encoding="utf-8").splitlines() if line.strip()}
+    if labelled != claimed:
+        raise SystemExit(f"labels do not cover the claims: {len(labelled & claimed)} of {len(claimed)} claims labelled, {len(labelled - claimed)} unknown ids")
+    return {"seal": str(seal_path), "hash_form": matched, "sha256": forms[matched], "labels": len(labelled)}
 
 
 def wilson(correct: int, n: int, z: float = 1.96) -> list[float]:
@@ -112,10 +146,20 @@ def markdown(name: str, report: dict) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--pred", type=Path, required=True)
+    parser.add_argument("--pred", type=Path)
     parser.add_argument("--labels", type=Path, required=True)
-    parser.add_argument("--out", type=Path, required=True, help="output stem; writes <stem>.json and <stem>.md")
+    parser.add_argument("--out", type=Path, help="output stem; writes <stem>.json and <stem>.md")
+    parser.add_argument("--seal", type=Path, help="SEAL.md; when given, the labels hash is verified before scoring")
+    parser.add_argument("--verify-only", action="store_true", help="verify --seal against --labels and exit (no scoring)")
     args = parser.parse_args()
+    if args.seal:
+        print(json.dumps(verify_seal(args.labels, args.seal)))
+    if args.verify_only:
+        if not args.seal:
+            parser.error("--verify-only needs --seal")
+        sys.exit(0)
+    if not args.pred or not args.out:
+        parser.error("--pred and --out are required unless --verify-only")
     split_dir = args.labels.parent
     categories: dict[str, str] = {}
     claims_path = split_dir / "claims.jsonl"

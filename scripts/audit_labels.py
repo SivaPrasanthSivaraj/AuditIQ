@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import json
 import random
 import re
 from pathlib import Path
@@ -83,6 +84,11 @@ def compare(llm: dict[str, dict[str, str]], human: dict[str, dict[str, str]]) ->
     return {"audited": len(human), "decision_agree": same_decision, "decision_and_rule_agree": same_rule}, diffs
 
 
+def agreement_text(stats: dict[str, int]) -> str:
+    n = stats["audited"]
+    return f"{stats['decision_agree']} of {n} on the decision, {stats['decision_and_rule_agree']} of {n} on decision and rule"
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("step", choices=("sample", "compare"))
@@ -110,6 +116,8 @@ def main() -> None:
         writer.writeheader()
         writer.writerows(diffs)
     n = stats["audited"]
+    summary = {**stats, "seed": args.seed, "text": agreement_text(stats)}
+    (directory / "audit_summary.json").write_text(json.dumps(summary, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
     print(f"audited={n} decision agreement={stats['decision_agree']}/{n} "
           f"decision+rule agreement={stats['decision_and_rule_agree']}/{n}")
     print(f"{len(diffs)} disagreement(s) written to {out}; resolve each from the written policy and fill the resolved_* columns.")
