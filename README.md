@@ -1,6 +1,6 @@
 # ClaimGuard: expense claim checker
 
-> **Deployed URL:** _not deployed yet (placeholder, filled by Member 2 if a free-tier deploy succeeds)_
+> **Deployed URL:** _not deployed yet_ (how to deploy to Render: [docs/deploy.md](docs/deploy.md))
 
 ClaimGuard reads a bill (text or PDF), extracts vendor, date, amount, category and GST number, checks the claim against a numbered reimbursement policy, and returns **APPROVE / REJECT / NEEDS_MORE_INFO** with the rule it relied on. Every decision is stored in PostgreSQL together with an audit record, in one transaction.
 
@@ -79,6 +79,6 @@ FastAPI service with `/health`, `/version`, `POST /v1/claims/evaluate`, `GET /v1
 The v1 policy engine, contracts and the Phase 1 data pipeline were written before the hackathon (see [docs/archive/](docs/archive/)).
 
 ## Documentation
-- [docs/api.md](docs/api.md), [docs/architecture.md](docs/architecture.md), [docs/evaluation.md](docs/evaluation.md), [docs/eval_set_v2.md](docs/eval_set_v2.md), [docs/limitations.md](docs/limitations.md), [docs/runbook.md](docs/runbook.md)
+- [docs/api.md](docs/api.md), [docs/architecture.md](docs/architecture.md), [docs/evaluation.md](docs/evaluation.md), [docs/eval_set_v2.md](docs/eval_set_v2.md), [docs/limitations.md](docs/limitations.md), [docs/runbook.md](docs/runbook.md), [docs/deploy.md](docs/deploy.md)
 - [docs/archive/](docs/archive/): notes from the v1 pre-hackathon state (history only)
 - AI use: [AI_USAGE.md](AI_USAGE.md)
