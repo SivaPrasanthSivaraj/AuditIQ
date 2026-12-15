@@ -72,7 +72,7 @@ FastAPI service with `/health`, `/version`, `POST /v1/claims/evaluate`, `GET /v1
 ## Who built what
 | Member | Built |
 |---|---|
-| Member 1 (SivaPrasanthSivaraj): data and database | _to be confirmed by Member 1:_ TEST label review and audit, schema and index evidence, `DATA.md`, `docs/data_model.md` |
+| Member 1 (SivaPrasanthSivaraj): data and database | Committed the Phase 1 base (`c417e59`: contracts, policy v1 and engine, PostgreSQL schema and index SQL, history generator and loader, `DATA.md`), the TEST label review (`data/eval_v2/test/labels.csv`) and `docs/labelling_protocol.md`. _Not on `main` yet (to be filled by Member 1 only if delivered):_ label audit and `SEAL.md`, query-plan evidence, `docs/data_model.md` |
 | Member 2: API, packaging, CI | Planned scope (`docs/team/PLAN.md`): API, Docker, CI. **This work was done by Member 3 (abiruth29)** and is recorded under that account; any contribution by Member 2 is listed here by Member 2 themselves. |
 | Member 3 (abiruth29): ML/LLM, evaluation, docs | evaluation set v2 generator, extraction v2 (regex-v2, LLM with grounding, cache), policy retrieval, baselines/predict/score/error analysis, API (`src/claimguard/api/`), Dockerfile, compose app service, CI workflow, `docs/api.md`, README, `docs/architecture.md`, `docs/evaluation.md`, `docs/eval_set_v2.md`, `docs/limitations.md`, `docs/runbook.md`, `AI_USAGE.md` |
 
