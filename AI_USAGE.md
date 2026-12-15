@@ -52,6 +52,8 @@ The log above describes the earlier Phase 1 work done with a different agent.
 
 19. **The Docker image could not evaluate a claim.** The Dockerfile installed the package with `pip install .`, so the code ran from `site-packages`, where the SQL files (found relative to the package) do not exist. `/health` and the unit tests passed, and the earlier fresh-clone check only built the image; the failure (HTTP 500, `FileNotFoundError: .../sql/queries/daily_food_total.sql`) appeared only when a real claim was posted to a running container while preparing the Render deployment. Fixed with an editable install (`pip install -e .`). The API smoke tests run outside Docker, so CI would not have caught it.
 
+20. **An index nobody used, found only when the plans were measured.** The inherited schema shipped `idx_bills_date_amount`; `pg_stat_user_indexes` showed 0 scans against thousands for the others, and no query filters bills by date or amount. It was removed. There was no query-plan evidence anywhere in the repository until the day of submission, although the brief asks for it for every index; `scripts/query_plans.py` and `docs/data_model.md` were written then, by the assistant, from measurements on the local database. The same hour, the assistant re-inserted an unfilled placeholder into the README while editing; the freeze test caught it.
+
 ## Things a reviewer should verify rather than trust
 - `docs/evaluation.md` numbers come from `reports/*.json`; the DEV score of regex-v2 is a development score.
 - The retrieval benchmark questions were written by the assistant and the user together, not independently.

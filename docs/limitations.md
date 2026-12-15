@@ -27,3 +27,5 @@ Written from what we observed in this repository, not from a wish list.
 
 ## System
 - Attachments and internal approvals are simulated records, not authenticated documents.
+- **Data layer.** Partitioning is a written design only (`docs/data_model.md`), not implemented or measured. `decisions.primary_rule_id` accepts only R00 to R15, so new policy rules need a migration. The 2–3 kickoff rules and the data-layer change announced for the hackathon are not implemented. Query-plan timings come from one laptop; the plan shapes and buffer counts are the evidence (`reports/query_plans.md`).
+- **Deployment.** The repository contains a Render blueprint (`render.yaml`, `docs/deploy.md`) tested locally in a container; a live URL exists only if it is listed at the top of the README.
