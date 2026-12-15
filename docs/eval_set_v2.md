@@ -8,7 +8,7 @@ Replaces the v1 evaluation set (150 claims with scenario-templated bills, two la
 |---|---|---|
 | Claims | 120 (FOOD 40, CAB 30, HOTEL 28, TRAIN 22) | 60 (FOOD 20, CAB 15, HOTEL 14, TRAIN 11) |
 | Bill styles | `tpl_a`, `tpl_b`, `dev_pos`, `dev_invoice`, `dev_narrative` | `thermal_ocr`, `email_confirmation`, `handwritten`, `regional_dmy` |
-| Labels | `data/eval_v2/dev/labels.csv`, the generator's intended label | `data/eval_v2/test/labels.csv`, proposed by an independent LLM annotator that never saw the generator, then audited by Member 1 (see `docs/labelling_protocol.md`); read only by `scripts/score.py` |
+| Labels | `data/eval_v2/dev/labels.csv`, the generator's intended label | `data/eval_v2/test/labels.csv`, proposed by an independent LLM annotator that never saw the generator, then reviewed row by row by Member 1 for claims 1–30 and spot-checked by a 15-claim non-blind audit for the rest (see `docs/labelling_protocol.md`); read only by `scripts/score.py` |
 
 `bill_styles.assert_disjoint()` checks that no style is used by both splits. The two splits also use disjoint pools of "personal purpose" phrases (a *keyword* pool the engine recognises and a *plain* pool it does not).
 
