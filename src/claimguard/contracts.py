@@ -1,4 +1,4 @@
-"""Typed interfaces frozen for ClaimGuard Phase 1.
+"""Typed interfaces frozen for AuditIQ Phase 1.
 
 These models describe runtime-visible inputs and policy configuration. Generator-only
 metadata is deliberately kept in :mod:`claimguard.generation.records`.

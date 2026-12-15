@@ -1,4 +1,4 @@
-# ClaimGuard fictional reimbursement policy v1.0
+# AuditIQ fictional reimbursement policy v1.0
 
 Effective 1 January 2026. Currency: INR. Business timezone: Asia/Kolkata.
 

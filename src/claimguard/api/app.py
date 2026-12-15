@@ -1,4 +1,4 @@
-"""ClaimGuard HTTP API.
+"""AuditIQ HTTP API.
 
 Decisions come only from the deterministic policy engine. When the database (claim history) is
 unavailable the API answers 503 and never a decision, so a failure cannot turn into an approval.
@@ -36,7 +36,7 @@ ALLOWED_SUFFIXES = {".txt", ".pdf"}
 CLAIM_ID = re.compile(r"^[A-Za-z0-9_-]{1,64}$")
 HISTORY_UNAVAILABLE = "Claim was not decided because history is unavailable."
 
-app = FastAPI(title="ClaimGuard API", version=os.getenv("APP_VERSION", "0.2.0"))
+app = FastAPI(title="AuditIQ API", version=os.getenv("APP_VERSION", "0.2.0"))
 
 
 class ApiError(Exception):

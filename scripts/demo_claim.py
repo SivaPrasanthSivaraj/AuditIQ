@@ -1,4 +1,4 @@
-"""Post one DEV evaluation claim and its bill to a running ClaimGuard API and print the decision.
+"""Post one DEV evaluation claim and its bill to a running AuditIQ API and print the decision.
 
     python -m scripts.demo_claim --url https://<your-service>.onrender.com --index 0
 
