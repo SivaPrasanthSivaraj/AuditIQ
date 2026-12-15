@@ -56,18 +56,18 @@ Summarised in [docs/limitations.md](docs/limitations.md): synthetic data and tem
 _Owned by Member 1 (`docs/data_model.md`)._
 
 ## API
-_Owned by Member 2 (`docs/api.md`)._
+FastAPI service with `/health`, `/version`, `POST /v1/claims/evaluate`, `GET /v1/claims/{id}` and `GET /v1/policy/rules`; reference in [docs/api.md](docs/api.md). `docker compose up --build` starts the app and PostgreSQL.
 
 ## Who built what
 | Member | Built |
 |---|---|
 | Member 1 (SivaPrasanthSivaraj): data and database | _to be confirmed by Member 1:_ human TEST labels, schema and index evidence, `DATA.md`, `docs/data_model.md` |
-| Member 2: API, packaging, CI | _to be confirmed by Member 2:_ `src/claimguard/api/`, Dockerfile, CI, `docs/api.md` |
-| Member 3 (abiruth29): ML/LLM, evaluation, docs | evaluation set v2 generator, extraction v2 (regex-v2, LLM with grounding, cache), policy retrieval, baselines/predict/score/error analysis, README, `docs/architecture.md`, `docs/evaluation.md`, `docs/eval_set_v2.md`, `docs/limitations.md`, `docs/runbook.md`, `AI_USAGE.md` |
+| Member 2: API, packaging, CI | Planned scope (`docs/team/PLAN.md`): API, Docker, CI. **This work was done by Member 3 (abiruth29)** and is recorded under that account; any contribution by Member 2 is listed here by Member 2 themselves. |
+| Member 3 (abiruth29): ML/LLM, evaluation, docs | evaluation set v2 generator, extraction v2 (regex-v2, LLM with grounding, cache), policy retrieval, baselines/predict/score/error analysis, API (`src/claimguard/api/`), Dockerfile, compose app service, CI workflow, `docs/api.md`, README, `docs/architecture.md`, `docs/evaluation.md`, `docs/eval_set_v2.md`, `docs/limitations.md`, `docs/runbook.md`, `AI_USAGE.md` |
 
 The v1 policy engine, contracts and the Phase 1 data pipeline were written before the hackathon (see [docs/archive/](docs/archive/)).
 
 ## Documentation
-- [docs/architecture.md](docs/architecture.md), [docs/evaluation.md](docs/evaluation.md), [docs/eval_set_v2.md](docs/eval_set_v2.md), [docs/limitations.md](docs/limitations.md), [docs/runbook.md](docs/runbook.md)
+- [docs/api.md](docs/api.md), [docs/architecture.md](docs/architecture.md), [docs/evaluation.md](docs/evaluation.md), [docs/eval_set_v2.md](docs/eval_set_v2.md), [docs/limitations.md](docs/limitations.md), [docs/runbook.md](docs/runbook.md)
 - [docs/archive/](docs/archive/): notes from the v1 pre-hackathon state (history only)
 - AI use: [AI_USAGE.md](AI_USAGE.md)
