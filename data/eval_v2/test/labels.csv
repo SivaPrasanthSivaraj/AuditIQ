@@ -29,3 +29,33 @@ CLM-5E80DBFDB7ED,REJECT,R05,Trusted trip status is DENIED.
 CLM-D35D2FAB1C6D,APPROVE,R00,
 CLM-2CBB3DE26E50,NEEDS_MORE_INFO,R12,Receipt is in Delhi while the approved trip is Hyderabad to Kochi; city alignment is unexplained.
 CLM-70A3ED989065,NEEDS_MORE_INFO,R12,Cab service date 2026-11-23 is after the approved trip ended on 2026-11-21.
+CLM-8131D4F339E1,REJECT,R05,Claim form states a holiday trip with spouse despite the approved trip's client-meeting purpose.
+CLM-9B9CEDFD2DB4,NEEDS_MORE_INFO,R02,Room-only nightly rate is INR 5277.83 and no trusted over-limit approval is provided.
+CLM-32A3BA5C248C,NEEDS_MORE_INFO,R12,Receipt is in Pune while the approved trip is Mumbai to Bengaluru; city alignment is unexplained.
+CLM-168708E87DEA,NEEDS_MORE_INFO,R10,Local cab receipt has no ride or receipt reference and no corroborating payment evidence or trusted exception.
+CLM-966F2DA05E39,REJECT,R11,Claim lists EMP-2C66E05507BD as a group participant but trusted authorization does not include that employee.
+CLM-37D64220C4B5,APPROVE,R00,
+CLM-9E72D2CC4CB3,REJECT,R02,The nightly rate exceeds INR 4000 and the trusted over-limit approval was denied.
+CLM-0886A18FA918,NEEDS_MORE_INFO,R07,Bill omits the total amount although the displayed charges and GST sum to the claimed amount.
+CLM-6111C1C160CE,NEEDS_MORE_INFO,R07,Bill omits the total room amount although the displayed basic amount and GST sum to the claim.
+CLM-97C189203256,NEEDS_MORE_INFO,R07,Bill omits the total amount although the displayed basic amount and GST sum to the claim.
+CLM-0039E5671DC7,NEEDS_MORE_INFO,R07,Displayed GSTIN is syntactically invalid and requires clarification.
+CLM-8EEA10CF8337,NEEDS_MORE_INFO,R05,Trusted trip status is PENDING rather than approved.
+CLM-45BEBA9D772F,NEEDS_MORE_INFO,R07,Hotel arrival and departure dates are missing so the stay and nightly rate cannot be verified.
+CLM-7FC405489635,NEEDS_MORE_INFO,R07,Displayed GSTIN is syntactically invalid and requires clarification.
+CLM-0C65D228CDA1,REJECT,R11,Claim lists EMP-69E343ED1FB3 as a group participant but trusted authorization includes only the claimant.
+CLM-37008258C349,APPROVE,R00,
+CLM-5573B4C6EA76,REJECT,R13,Ticket was cancelled and fully refunded but the full amount is still claimed.
+CLM-81C33BAC1CE2,REJECT,R05,Trusted trip status is DENIED.
+CLM-0B73CE4F123E,NEEDS_MORE_INFO,R12,Train route Pune to Bengaluru does not match the authorised Bengaluru to Kochi trip route.
+CLM-2600D5B65BB0,APPROVE,R00,
+CLM-19386F3061CA,REJECT,R06,Exact bill was already accepted as CLM-832A9D97CE72.
+CLM-D1C680003176,NEEDS_MORE_INFO,R07,Displayed GSTIN is syntactically invalid; the claimed amount also does not match the bill total.
+CLM-CE1D18B61FB8,NEEDS_MORE_INFO,R12,Train route Coimbatore to Mumbai does not match the authorised Coimbatore to Kochi trip route.
+CLM-81004CD4AFDE,NEEDS_MORE_INFO,R07,Bill omits the total amount although the displayed charges and GST sum to the claimed amount.
+CLM-C12BEF81FD3E,REJECT,R08,Claim includes INR 1312.50 of identified personal or extra charges.
+CLM-3D5E99B93843,NEEDS_MORE_INFO,R14,Claimed INR 3883.90 does not match the INR 3170.26 bill total and the displayed arithmetic is inconsistent.
+CLM-52928B626E44,NEEDS_MORE_INFO,R12,Journey date 2026-04-05 is before the authorised trip interval beginning 2026-04-09.
+CLM-177F95835E24,REJECT,R03,Ride began at 16:31 and the route is not airport-related.
+CLM-9E7588712617,NEEDS_MORE_INFO,R07,Hotel arrival and departure dates are missing so the stay and nightly rate cannot be verified.
+CLM-712C79EC76A8,REJECT,R11,Claim lists EMP-0E663AE43782 as a group participant but trusted authorization includes only the claimant.

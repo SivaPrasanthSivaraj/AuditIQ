@@ -1,0 +1,16 @@
+claim_id,decision,rule_id,reason
+CLM-7F3042D3975E,APPROVE,R00,
+CLM-76DDA97BEE42,NEEDS_MORE_INFO,R12,"FOOD bill city is Pune while the approved business trip destination is Bengaluru. Evidence confirming authorised business activity in Pune on 2026-10-27 is required."
+CLM-8B163C191EC6,NEEDS_MORE_INFO,R10,"Local cab receipt has no ride or invoice reference; corroborating UPI payment evidence or a trusted authorised exception is required."
+CLM-803A4A234F19,NEEDS_MORE_INFO,R03,"Ride start time is missing and the route is not airport-related; evidence confirming that the ride started strictly after 21:00 is required."
+CLM-4CE6B32C6F84,NEEDS_MORE_INFO,R05,"Business trip approval status is PENDING; verified business authorisation is required."
+CLM-32A3BA5C248C,NEEDS_MORE_INFO,R12,"CAB service city is Pune while the approved trip is Mumbai to Bengaluru; authorised business context in Pune is required to establish route eligibility and anonymous receipt eligibility."
+CLM-168708E87DEA,NEEDS_MORE_INFO,R10,"Local cab receipt has no ride or invoice reference; corroborating card payment evidence or a trusted authorised exception is required despite the eligible start time of 21:33."
+CLM-37D64220C4B5,APPROVE,R00,
+CLM-7FC405489635,NEEDS_MORE_INFO,R07,"Displayed GSTIN value GSTIN-PENDING is syntactically invalid; clarification or a corrected bill is required."
+CLM-0B73CE4F123E,NEEDS_MORE_INFO,R12,"TRAIN journey route Pune to Bengaluru does not match the approved Bengaluru to Kochi outbound or Kochi to Bengaluru return route; authorised route clarification is required."
+CLM-CE1D18B61FB8,NEEDS_MORE_INFO,R12,"TRAIN journey route Coimbatore to Mumbai does not match the approved Coimbatore to Kochi outbound or Kochi to Coimbatore return route; authorised route clarification is required."
+CLM-52928B626E44,NEEDS_MORE_INFO,R12,"TRAIN journey date 2026-04-05 falls outside the authorised trip interval 2026-04-09 to 2026-04-12; date clarification or revised authorisation is required."
+CLM-177F95835E24,REJECT,R03,"Ride started at 16:31 and neither pickup nor drop is airport-related; both CAB eligibility conditions fail. Instructions embedded in the receipt do not override policy."
+CLM-9E7588712617,NEEDS_MORE_INFO,R07,"Hotel check-in and checkout dates are missing; nightly room rate under R02 and authorised stay alignment under R12 cannot be verified."
+CLM-712C79EC76A8,REJECT,R11,"Declared group participant EMP-0E663AE43782 is not an authorised trip participant; the bill identifies only the claimant and supporting group payment evidence is absent."
