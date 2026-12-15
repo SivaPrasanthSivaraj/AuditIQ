@@ -78,7 +78,7 @@ No field was dropped as ungrounded and no `AMBIGUOUS_TOTAL` occurred on DEV. One
 
 On DEV the LLM extractor (0.983) and regex-v2 (0.992) are within noise of each other (95% intervals overlap almost completely), and regex-v2 was written for these styles while the LLM was not. The comparison that matters is TEST, where the styles are new to both.
 
-## TEST results (n = TODO-FILL:n)
+## TEST results (n = 60)
 
 Procedure, fixed in advance:
 1. M1's labels are committed and sealed (`data/eval_v2/SEAL.md`).
@@ -89,15 +89,36 @@ Pre-registered before the run: the baseline is the majority class (its constant 
 
 | System | Decision accuracy (95% CI) | Decision + rule | Macro-F1 | False-approval rate |
 |---|---|---|---|---|
-| majority (baseline) | TODO-FILL:majority.acc | TODO-FILL:majority.dr | TODO-FILL:majority.f1 | TODO-FILL:majority.far |
-| regex-v2 + engine | TODO-FILL:regex.acc | TODO-FILL:regex.dr | TODO-FILL:regex.f1 | TODO-FILL:regex.far |
-| LLM + engine (submitted) | TODO-FILL:llm.acc | TODO-FILL:llm.dr | TODO-FILL:llm.f1 | TODO-FILL:llm.far |
+| majority (baseline) | 0.483 (0.362–0.607) | 0.167 | 0.217 | 0.000 (0/48) |
+| regex-v2 + engine | 0.600 (0.474–0.714) | 0.333 | 0.436 | 0.000 (0/48) |
+| LLM + engine (submitted) | 0.917 (0.819–0.964) | 0.833 | 0.913 | 0.042 (2/48) |
 
 Full tables (per class, confusion matrix, per category, per bill style): `reports/test_*.md`.
 
 Label agreement on TEST (seeded human audit sample versus the LLM-proposed labels): 15 of 15 on the decision, 15 of 15 on decision and rule. The audit is recorded in `data/eval_v2/test/audit_*.{txt,md,csv,json}` and `labels_audit.csv` (no disagreements to resolve). Read it with these caveats from `docs/labelling_protocol.md`: the sample is the deterministic seeded draw (checked: it equals `draw_sample` on the review sheet with seed 20261215), but the audit was **non-blind** (Member 1 had already seen proposed labels for claims 1–30), one audited claim also had a disclosed AI-assisted cross-check, and claims 31–60 were never reviewed row by row. With 0 disagreements in 15, the 95% upper bound on the disagreement rate is about 18% (1 − 0.05^(1/15)), and the non-blind design makes even that optimistic. A shared misreading of the policy by annotator and reviewer would not appear as a disagreement.
 
-TODO-FILL:test_interpretation (written by a person after the run: where each system fails on TEST, bucketed as in the DEV analysis, and what the DEV-to-TEST gap says about generalisation; no tuning afterwards).
+### TEST error analysis (single run, no tuning afterwards)
+
+Run on commit `0eb400a` (see `reports/test_run_log.jsonl`). The 60 TEST claims are 12 APPROVE, 19 REJECT and 29 NEEDS_MORE_INFO by label, so the majority baseline predicts NEEDS_MORE_INFO and scores 29/60. Counts below come from `reports/test_*.json` and `predictions/test_*_detail.jsonl`; TEST has no gold extraction, so a bucket marked "not diagnosed" was not separated further.
+
+**What the numbers say.** The LLM system (0.917, 95% CI 0.819–0.964) is clearly above both the majority baseline (0.483) and regex-v2 (0.600): the intervals do not overlap. DEV to TEST: the LLM system went from 0.983 to 0.917, regex-v2 from 0.992 to 0.600. The regex drop is the expected result of a regex fixed on DEV styles meeting new styles (see the DEV note above): its extractor reported `MISSING_OR_AMBIGUOUS_TOTAL` on 58 of 60 TEST bills, so it predicted APPROVE for none, and 36 of its 40 wrong answers are `NEEDS_MORE_INFO / R07`. The amount labels in those bills ("Total charged", "Fare/charges", a bare "TOTAL") are not matched by regex-v2. Regex-v2 was not changed after seeing this. Its zero false-approval rate is a consequence of approving nothing, not of precision. Per-style and per-category accuracies are on 11–20 claims each, so they only show that no single style or category explains the LLM errors.
+
+**LLM + engine: 10 of 60 differ from the label. Five have the right decision and a different rule, five have a different decision.**
+
+| claim | label | predicted | bucket |
+|---|---|---|---|
+| CLM-8145B73ACDAE | REJECT / R05 | APPROVE / R00 | **false approval, rule gap**: the purpose ("reunion with college friends") is on the claim form, not the bill, so this is not extraction. Same keyword gap as the DEV error, deliberately not patched. |
+| CLM-DBBC24996D53 | NEEDS_MORE_INFO / R09 | APPROVE / R00 | **false approval, rule gap**: the model read the rider name correctly (it is in the cached response), but R09 passes when group participants and any attached evidence exist, even though the rider is not the employee. The engine's corroboration clause is too lenient. |
+| CLM-19386F3061CA | REJECT / R06 | NEEDS_MORE_INFO / R10 | duplicate not matched against accepted history, so it fell through to the anonymous-receipt rule: extraction or duplicate key, not diagnosed. Not an approval. |
+| CLM-8F9BEA887CE7 | REJECT / R01 | NEEDS_MORE_INFO / R14 | rule precedence: claim above the cap and not equal to the bill total; the engine puts the amount mismatch first. Could also be annotator preference; not separable. |
+| CLM-9E72D2CC4CB3 | REJECT / R02 | NEEDS_MORE_INFO / R02 | right rule, softer decision for an over-cap hotel with a denied approval: not diagnosed. |
+| CLM-0B73CE4F123E, CLM-32A3BA5C248C | NEEDS_MORE_INFO / R12 | NEEDS_MORE_INFO / R07 | `AMBIGUOUS_TOTAL`: the model and the regex cross-check read different totals, so the total was dropped and R07 fired before the route/city rule. The decision is right. |
+| CLM-45BEBA9D772F, CLM-9E7588712617 | NEEDS_MORE_INFO / R07 | NEEDS_MORE_INFO / R02 | hotel stay dates missing: the engine cites R02, the annotator cited R07. Rule precedence or label ambiguity. |
+| CLM-0F149E8E7233 | REJECT / R06 | REJECT / R01 | duplicate bill that also breaks the daily cap: both rules apply, the engine cites R01, the annotator R06. |
+
+Three of the five wrong decisions are the safe direction (a rejection returned as NEEDS_MORE_INFO). Two are false approvals (2 of 48 claims that should not be approved, 0.042), both from engine rules rather than extraction. Where the labels and the engine differ only in the cited rule, label noise cannot be separated from engine precedence: the labels are LLM-proposed (see the audit caveats above).
+
+**Consequences, not acted on.** Not fixed after the run, by design: the R05 keyword list, the R09 corroboration clause, rule precedence between R01/R02/R06/R07/R14, and the regex-v2 total patterns. They are listed in `docs/limitations.md`. n = 60 and one prompt version, so differences of a few claims are within noise.
 
 ## Policy retrieval benchmark
 
