@@ -1,4 +1,4 @@
-﻿CREATE INDEX IF NOT EXISTS idx_claims_employee_date_category
+CREATE INDEX IF NOT EXISTS idx_claims_employee_date_category
     ON claims (employee_id, expense_date, category);
 
 CREATE INDEX IF NOT EXISTS idx_status_latest
@@ -9,5 +9,3 @@ CREATE INDEX IF NOT EXISTS idx_approvals_scope
 
 CREATE INDEX IF NOT EXISTS idx_audit_claim_created
     ON audit_records (claim_id, created_at DESC);
-
-
