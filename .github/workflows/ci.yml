@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -e ".[test]"
+      - run: ruff check .
+      - run: pytest -q
+        env:
+          PYTHONPATH: src
+
+  postgres:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: claimguard
+          POSTGRES_PASSWORD: change-me
+          POSTGRES_DB: claimguard
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U claimguard -d claimguard"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgresql://claimguard:change-me@localhost:5432/claimguard
+      RUN_POSTGRES_TESTS: "1"
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -e ".[test]"
+      - run: python -m scripts.migrate_database
+      - run: python -m scripts.load_policy_rules
+      - run: pytest -q
