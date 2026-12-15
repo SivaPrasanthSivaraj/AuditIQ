@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-08-05",
+    "bill_time": null,
+    "booking_reference": "TR-585296",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": "Charan Raj",
+    "destination": "Delhi",
+    "drop": null,
+    "gstin": "23TSTAA0478X1Z8",
+    "guest_names": null,
+    "invoice_number": null,
+    "journey_date": "2026-08-05",
+    "meal_type": null,
+    "origin": "Mumbai",
+    "passenger_names": [
+      "Charan Raj"
+    ],
+    "payment_method": "CASH",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 821.74,
+    "tax_amount": 41.09,
+    "total_amount": 862.83,
+    "travel_class": "SL",
+    "vendor_name": "Nova Rail Tickets 029"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Mumbai",
+    "bill_date": "2026-07-13",
+    "bill_time": null,
+    "booking_reference": "HT-134539",
+    "booking_status": null,
+    "check_in": "2026-07-13",
+    "check_out": "2026-07-16",
+    "customer_name": "Ayushman Puri",
+    "destination": null,
+    "drop": null,
+    "gstin": "26TSTAA0419X1Z9",
+    "guest_names": [
+      "Ayushman Puri"
+    ],
+    "invoice_number": "HO419-T17151",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "UPI",
+    "personal_charges": 0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": 0,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 8119.11,
+    "subtotal": 7732.49,
+    "tax_amount": 386.62,
+    "total_amount": 8119.11,
+    "travel_class": null,
+    "vendor_name": "Urban Hotel 070"
+  }
+}

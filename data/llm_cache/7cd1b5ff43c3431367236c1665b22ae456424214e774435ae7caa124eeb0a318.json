@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Kochi",
+    "bill_date": "2026-05-02",
+    "bill_time": null,
+    "booking_reference": "HT-797301",
+    "booking_status": null,
+    "check_in": "2026-05-02",
+    "check_out": "2026-05-06",
+    "customer_name": "Chameli Sundaram",
+    "destination": null,
+    "drop": null,
+    "gstin": "22TSTAA0403X1Z3",
+    "guest_names": [
+      "Chameli Sundaram"
+    ],
+    "invoice_number": "HO403-T14764",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "UPI",
+    "personal_charges": 1312.5,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 21058.04,
+    "subtotal": 21305.28,
+    "tax_amount": 1065.26,
+    "total_amount": 22370.54,
+    "travel_class": null,
+    "vendor_name": "Delta Suites"
+  }
+}

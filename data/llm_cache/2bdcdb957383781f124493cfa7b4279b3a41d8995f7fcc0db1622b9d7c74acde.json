@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Hyderabad",
+    "bill_date": "2026-11-14",
+    "bill_time": null,
+    "booking_reference": "HT-864740",
+    "booking_status": null,
+    "check_in": null,
+    "check_out": null,
+    "customer_name": "Pratyush Jha",
+    "destination": null,
+    "drop": null,
+    "gstin": "22TSTAA0403X1Z3",
+    "guest_names": [
+      "Pratyush Jha"
+    ],
+    "invoice_number": "HO403-T44986",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "UPI",
+    "personal_charges": 0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 4144.76,
+    "subtotal": 3947.39,
+    "tax_amount": 197.37,
+    "total_amount": 4144.76,
+    "travel_class": null,
+    "vendor_name": "Delta Suites 054"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Chennai",
+    "bill_date": "2026-10-31",
+    "bill_time": null,
+    "booking_reference": "HT-304772",
+    "booking_status": null,
+    "check_in": "2026-10-31",
+    "check_out": "2026-11-04",
+    "customer_name": "Widisha Kala",
+    "destination": null,
+    "drop": null,
+    "gstin": "22TSTAA0359X1Z9",
+    "guest_names": [
+      "Widisha Kala"
+    ],
+    "invoice_number": null,
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 12390.21,
+    "tax_amount": 619.51,
+    "total_amount": null,
+    "travel_class": null,
+    "vendor_name": "Urban Residency 010"
+  }
+}

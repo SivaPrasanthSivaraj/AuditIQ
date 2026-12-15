@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Chennai",
+    "bill_date": "2026-05-07",
+    "bill_time": null,
+    "booking_reference": "TR-908417",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": "Samaksh Zacharia",
+    "destination": "Pune",
+    "drop": null,
+    "gstin": "26TSTAA0472X1Z2",
+    "guest_names": null,
+    "invoice_number": "TR472-T61122",
+    "journey_date": "2026-05-07",
+    "meal_type": null,
+    "origin": "Chennai",
+    "passenger_names": [
+      "Samaksh Zacharia"
+    ],
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 270.6,
+    "tax_amount": 13.53,
+    "total_amount": 284.13,
+    "travel_class": "2S",
+    "vendor_name": "CEDAR RAIL TICKETS 023"
+  }
+}

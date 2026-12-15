@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "DELHI",
+    "bill_date": "2026-04-05",
+    "bill_time": null,
+    "booking_reference": "TR-921385",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": "Ekani Sane",
+    "destination": "Delhi",
+    "drop": null,
+    "gstin": "26TSTAA0464X1Z4",
+    "guest_names": null,
+    "invoice_number": "TR464-T31526",
+    "journey_date": "2026-04-05",
+    "meal_type": null,
+    "origin": "Hyderabad",
+    "passenger_names": [
+      "Ekani Sane"
+    ],
+    "payment_method": "UPI",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 399.07,
+    "tax_amount": 19.95,
+    "total_amount": 419.02,
+    "travel_class": "2S",
+    "vendor_name": "ELM TRAVEL DESK 015"
+  }
+}

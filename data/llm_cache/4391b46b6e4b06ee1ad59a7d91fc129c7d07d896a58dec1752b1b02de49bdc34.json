@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "PUNE",
+    "bill_date": "2026-07-14",
+    "bill_time": null,
+    "booking_reference": "TR-856744",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": "Lavanya Bhargava",
+    "destination": "Pune",
+    "drop": null,
+    "gstin": null,
+    "guest_names": null,
+    "invoice_number": "TR469-T92926",
+    "journey_date": "2026-07-14",
+    "meal_type": null,
+    "origin": "Coimbatore",
+    "passenger_names": [
+      "Lavanya Bhargava"
+    ],
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 900.42,
+    "tax_amount": 45.02,
+    "total_amount": null,
+    "travel_class": "CC",
+    "vendor_name": "URBAN TRAVEL DESK 020"
+  }
+}

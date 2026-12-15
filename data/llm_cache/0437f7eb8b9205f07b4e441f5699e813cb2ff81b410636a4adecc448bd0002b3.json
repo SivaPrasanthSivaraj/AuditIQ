@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Mumbai",
+    "bill_date": "2026-02-01",
+    "bill_time": null,
+    "booking_reference": "TR-418714",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": "Saumya Mani",
+    "destination": "Chennai",
+    "drop": null,
+    "gstin": "21TSTAA0475X1Z5",
+    "guest_names": null,
+    "invoice_number": "TR475-T60071",
+    "journey_date": "2026-02-01",
+    "meal_type": null,
+    "origin": "Mumbai",
+    "passenger_names": [
+      "Saumya Mani"
+    ],
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 1434.43,
+    "tax_amount": 71.72,
+    "total_amount": 1506.15,
+    "travel_class": "3E",
+    "vendor_name": "KAVERI RAIL TICKETS 026"
+  }
+}

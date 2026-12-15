@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Mumbai",
+    "bill_date": "2026-02-18",
+    "bill_time": null,
+    "booking_reference": "HT-530414",
+    "booking_status": null,
+    "check_in": "2026-02-18",
+    "check_out": "2026-02-20",
+    "customer_name": "Laban Dutta",
+    "destination": null,
+    "drop": null,
+    "gstin": "27TSTAA0430X1Z0",
+    "guest_names": [
+      "Laban Dutta"
+    ],
+    "invoice_number": "HO430-T48755",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CASH",
+    "personal_charges": 0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 7919.16,
+    "subtotal": 7542.06,
+    "tax_amount": 377.1,
+    "total_amount": 7919.16,
+    "travel_class": null,
+    "vendor_name": "Aster Residency"
+  }
+}

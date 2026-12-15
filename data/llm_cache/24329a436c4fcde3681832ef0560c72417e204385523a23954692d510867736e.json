@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Coimbatore",
+    "bill_date": "2026-03-29",
+    "bill_time": null,
+    "booking_reference": "HT-991617",
+    "booking_status": null,
+    "check_in": "2026-03-29",
+    "check_out": "2026-04-02",
+    "customer_name": "Vritti Tiwari",
+    "destination": null,
+    "drop": null,
+    "gstin": "26TSTAA0423X1Z3",
+    "guest_names": [
+      "Vritti Tiwari"
+    ],
+    "invoice_number": "HO423-T48572",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CARD",
+    "personal_charges": 0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 14987.04,
+    "subtotal": 14273.37,
+    "tax_amount": 713.67,
+    "total_amount": 14987.04,
+    "travel_class": null,
+    "vendor_name": "Delta Lodge 074"
+  }
+}
