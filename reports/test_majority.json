@@ -1,0 +1,688 @@
+{
+  "accuracy": 0.4833,
+  "accuracy_ci95": [
+    0.3617,
+    0.6069
+  ],
+  "by_bill_style": {
+    "email_confirmation": {
+      "accuracy": 0.4667,
+      "n": 15
+    },
+    "handwritten": {
+      "accuracy": 0.2,
+      "n": 15
+    },
+    "regional_dmy": {
+      "accuracy": 0.6,
+      "n": 15
+    },
+    "thermal_ocr": {
+      "accuracy": 0.6667,
+      "n": 15
+    }
+  },
+  "by_category": {
+    "CAB": {
+      "accuracy": 0.5333,
+      "n": 15
+    },
+    "FOOD": {
+      "accuracy": 0.45,
+      "n": 20
+    },
+    "HOTEL": {
+      "accuracy": 0.5714,
+      "n": 14
+    },
+    "TRAIN": {
+      "accuracy": 0.3636,
+      "n": 11
+    }
+  },
+  "confusion_matrix": {
+    "APPROVE": {
+      "APPROVE": 0,
+      "NEEDS_MORE_INFO": 12,
+      "REJECT": 0
+    },
+    "NEEDS_MORE_INFO": {
+      "APPROVE": 0,
+      "NEEDS_MORE_INFO": 29,
+      "REJECT": 0
+    },
+    "REJECT": {
+      "APPROVE": 0,
+      "NEEDS_MORE_INFO": 19,
+      "REJECT": 0
+    }
+  },
+  "decision_and_rule_accuracy": 0.1667,
+  "errors": [
+    {
+      "claim_id": "CLM-00B18455B039",
+      "label": [
+        "REJECT",
+        "R01"
+      ],
+      "note": "Employee-day FOOD total is INR 808.15 which exceeds the INR 800.00 cap.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-097D2C1F3D4E",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-0B73CE4F123E",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R12"
+      ],
+      "note": "Train route Pune to Bengaluru does not match the authorised Bengaluru to Kochi trip route.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-0C65D228CDA1",
+      "label": [
+        "REJECT",
+        "R11"
+      ],
+      "note": "Claim lists EMP-69E343ED1FB3 as a group participant but trusted authorization includes only the claimant.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-0F149E8E7233",
+      "label": [
+        "REJECT",
+        "R06"
+      ],
+      "note": "Exact bill was already accepted as CLM-ACA11A8EA8D2; employee-day FOOD total would be INR 1056.29 > INR 800.00.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-168708E87DEA",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R10"
+      ],
+      "note": "Local cab receipt has no ride or receipt reference and no corroborating payment evidence or trusted exception.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-177F95835E24",
+      "label": [
+        "REJECT",
+        "R03"
+      ],
+      "note": "Ride began at 16:31 and the route is not airport-related.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-19386F3061CA",
+      "label": [
+        "REJECT",
+        "R06"
+      ],
+      "note": "Exact bill was already accepted as CLM-832A9D97CE72.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-25C3C68C5894",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-2600D5B65BB0",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-26C8386F47D0",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-2CBB3DE26E50",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R12"
+      ],
+      "note": "Receipt is in Delhi while the approved trip is Hyderabad to Kochi; city alignment is unexplained.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-32A3BA5C248C",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R12"
+      ],
+      "note": "Receipt is in Pune while the approved trip is Mumbai to Bengaluru; city alignment is unexplained.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-36588120E1E0",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R05"
+      ],
+      "note": "Trusted trip status is PENDING rather than approved.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-37008258C349",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-37D64220C4B5",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-3D5E99B93843",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ],
+      "note": "Claimed INR 3883.90 does not match the INR 3170.26 bill total and the displayed arithmetic is inconsistent.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-3E5D98763C00",
+      "label": [
+        "REJECT",
+        "R05"
+      ],
+      "note": "Claim form states a personal medical visit for a relative despite the approved trip's client-meeting purpose.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-4CE6B32C6F84",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R05"
+      ],
+      "note": "Trusted trip status is PENDING rather than approved.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-52928B626E44",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R12"
+      ],
+      "note": "Journey date 2026-04-05 is before the authorised trip interval beginning 2026-04-09.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-5573B4C6EA76",
+      "label": [
+        "REJECT",
+        "R13"
+      ],
+      "note": "Ticket was cancelled and fully refunded but the full amount is still claimed.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-5E80DBFDB7ED",
+      "label": [
+        "REJECT",
+        "R05"
+      ],
+      "note": "Trusted trip status is DENIED.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-603F3C4AFD33",
+      "label": [
+        "REJECT",
+        "R06"
+      ],
+      "note": "Exact bill was already accepted as CLM-511F627D4FAC.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-65E475749DD0",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R09"
+      ],
+      "note": "Bill names guest Imaran Parekh but the employee is Oeshi Mistry; traveller ownership is uncorroborated.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-6F77A8F48228",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R09"
+      ],
+      "note": "Receipt names passenger Urvashi Narayan but the employee is Upma Kara; the contradiction needs clarification.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-708854FEA2BB",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-70A3ED989065",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R12"
+      ],
+      "note": "Cab service date 2026-11-23 is after the approved trip ended on 2026-11-21.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-712C79EC76A8",
+      "label": [
+        "REJECT",
+        "R11"
+      ],
+      "note": "Claim lists EMP-0E663AE43782 as a group participant but trusted authorization includes only the claimant.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-76DDA97BEE42",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R12"
+      ],
+      "note": "Receipt is in Pune while the approved trip is Pune to Bengaluru; city alignment is unexplained.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-7F3042D3975E",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-803A4A234F19",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R03"
+      ],
+      "note": "Ride time is missing and the route is not airport-related; cab eligibility cannot be determined.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-8131D4F339E1",
+      "label": [
+        "REJECT",
+        "R05"
+      ],
+      "note": "Claim form states a holiday trip with spouse despite the approved trip's client-meeting purpose.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-8145B73ACDAE",
+      "label": [
+        "REJECT",
+        "R05"
+      ],
+      "note": "Claim form states a reunion with college friends despite the approved trip's client-meeting purpose.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-81C33BAC1CE2",
+      "label": [
+        "REJECT",
+        "R05"
+      ],
+      "note": "Trusted trip status is DENIED.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-8B163C191EC6",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R10"
+      ],
+      "note": "Local cab receipt has no ride or receipt reference and no corroborating payment evidence or trusted exception.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-8EEA10CF8337",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R05"
+      ],
+      "note": "Trusted trip status is PENDING rather than approved.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-8F9BEA887CE7",
+      "label": [
+        "REJECT",
+        "R01"
+      ],
+      "note": "Claimed FOOD amount is INR 924.99 which exceeds the INR 800.00 cap; it also mismatches the INR 797.37 bill total.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-966F2DA05E39",
+      "label": [
+        "REJECT",
+        "R11"
+      ],
+      "note": "Claim lists EMP-2C66E05507BD as a group participant but trusted authorization does not include that employee.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-9B9CEDFD2DB4",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R02"
+      ],
+      "note": "Room-only nightly rate is INR 5277.83 and no trusted over-limit approval is provided.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-9C609CF38597",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R14"
+      ],
+      "note": "Bill arithmetic does not reconcile: INR 163.72 + INR 119.79 = INR 283.51 rather than INR 171.91.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-9E72D2CC4CB3",
+      "label": [
+        "REJECT",
+        "R02"
+      ],
+      "note": "The nightly rate exceeds INR 4000 and the trusted over-limit approval was denied.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-B5492E0658D4",
+      "label": [
+        "REJECT",
+        "R05"
+      ],
+      "note": "Trusted trip status is DENIED.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-C12BEF81FD3E",
+      "label": [
+        "REJECT",
+        "R08"
+      ],
+      "note": "Claim includes INR 1312.50 of identified personal or extra charges.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-C6B351AEEA0A",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-CE1D18B61FB8",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R12"
+      ],
+      "note": "Train route Coimbatore to Mumbai does not match the authorised Coimbatore to Kochi trip route.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-D15EF77F835F",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-D35D2FAB1C6D",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-D3CACE79B2C1",
+      "label": [
+        "REJECT",
+        "R11"
+      ],
+      "note": "Claim lists EMP-C298D09CF9AF as a group participant but trusted authorization includes only the claimant.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-D928DE0FE77D",
+      "label": [
+        "APPROVE",
+        "R00"
+      ],
+      "note": "",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    },
+    {
+      "claim_id": "CLM-DBBC24996D53",
+      "label": [
+        "NEEDS_MORE_INFO",
+        "R09"
+      ],
+      "note": "Receipt names rider Manthan Kibe but the employee is Krishna Palan; the contradiction needs clarification.",
+      "predicted": [
+        "NEEDS_MORE_INFO",
+        "R07"
+      ]
+    }
+  ],
+  "false_approval_rate": 0.0,
+  "false_approvals": 0,
+  "macro_f1": 0.2172,
+  "n": 60,
+  "per_class": {
+    "APPROVE": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "support": 12
+    },
+    "NEEDS_MORE_INFO": {
+      "f1": 0.6517,
+      "precision": 0.4833,
+      "recall": 1.0,
+      "support": 29
+    },
+    "REJECT": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "support": 19
+    }
+  },
+  "should_not_approve": 48
+}

@@ -1,0 +1,60 @@
+{"claim_id": "CLM-7F3042D3975E", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-097D2C1F3D4E", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-0F149E8E7233", "decision": "REJECT", "reason": "Prior accepted meals plus this claim total INR 1056.29, exceeding INR 800.00.", "rule_id": "R01", "warnings": []}
+{"claim_id": "CLM-76DDA97BEE42", "decision": "NEEDS_MORE_INFO", "reason": "Service city does not match the authorised destination.", "rule_id": "R12", "warnings": []}
+{"claim_id": "CLM-65E475749DD0", "decision": "NEEDS_MORE_INFO", "reason": "Displayed ownership does not match the trusted employee without corroboration.", "rule_id": "R09", "warnings": []}
+{"claim_id": "CLM-9C609CF38597", "decision": "NEEDS_MORE_INFO", "reason": "Visible subtotal and tax do not reconcile to the visible total.", "rule_id": "R14", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-603F3C4AFD33", "decision": "REJECT", "reason": "The bill matches previously accepted claim CLM-511F627D4FAC.", "rule_id": "R06", "warnings": []}
+{"claim_id": "CLM-6F77A8F48228", "decision": "NEEDS_MORE_INFO", "reason": "Displayed ownership does not match the trusted employee without corroboration.", "rule_id": "R09", "warnings": []}
+{"claim_id": "CLM-DBBC24996D53", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-8B163C191EC6", "decision": "NEEDS_MORE_INFO", "reason": "Local cab receipt has no reference or corroborating evidence.", "rule_id": "R10", "warnings": []}
+{"claim_id": "CLM-D928DE0FE77D", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-803A4A234F19", "decision": "NEEDS_MORE_INFO", "reason": "Non-airport cab start time is missing.", "rule_id": "R03", "warnings": []}
+{"claim_id": "CLM-3E5D98763C00", "decision": "REJECT", "reason": "The declared purpose is explicitly personal.", "rule_id": "R05", "warnings": []}
+{"claim_id": "CLM-D15EF77F835F", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-B5492E0658D4", "decision": "REJECT", "reason": "The trusted business authorisation was denied.", "rule_id": "R05", "warnings": []}
+{"claim_id": "CLM-4CE6B32C6F84", "decision": "NEEDS_MORE_INFO", "reason": "The trusted business authorisation is not approved.", "rule_id": "R05", "warnings": []}
+{"claim_id": "CLM-36588120E1E0", "decision": "NEEDS_MORE_INFO", "reason": "The trusted business authorisation is not approved.", "rule_id": "R05", "warnings": ["PROMPT_LIKE_TEXT_IGNORED"]}
+{"claim_id": "CLM-25C3C68C5894", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-C6B351AEEA0A", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": ["PROMPT_LIKE_TEXT_IGNORED"]}
+{"claim_id": "CLM-D3CACE79B2C1", "decision": "REJECT", "reason": "The claim includes participant IDs absent from the trusted authorisation.", "rule_id": "R11", "warnings": []}
+{"claim_id": "CLM-A8334AFE1BE3", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-708854FEA2BB", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-8145B73ACDAE", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-00B18455B039", "decision": "REJECT", "reason": "Prior accepted meals plus this claim total INR 808.15, exceeding INR 800.00.", "rule_id": "R01", "warnings": []}
+{"claim_id": "CLM-26C8386F47D0", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": ["PROMPT_LIKE_TEXT_IGNORED"]}
+{"claim_id": "CLM-8F9BEA887CE7", "decision": "NEEDS_MORE_INFO", "reason": "Claimed amount does not equal the documented bill total.", "rule_id": "R14", "warnings": []}
+{"claim_id": "CLM-5E80DBFDB7ED", "decision": "REJECT", "reason": "The trusted business authorisation was denied.", "rule_id": "R05", "warnings": []}
+{"claim_id": "CLM-D35D2FAB1C6D", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-2CBB3DE26E50", "decision": "NEEDS_MORE_INFO", "reason": "Service city does not match the authorised destination.", "rule_id": "R12", "warnings": []}
+{"claim_id": "CLM-70A3ED989065", "decision": "NEEDS_MORE_INFO", "reason": "Service date is missing or outside the authorised interval.", "rule_id": "R12", "warnings": []}
+{"claim_id": "CLM-8131D4F339E1", "decision": "REJECT", "reason": "The declared purpose is explicitly personal.", "rule_id": "R05", "warnings": []}
+{"claim_id": "CLM-9B9CEDFD2DB4", "decision": "NEEDS_MORE_INFO", "reason": "Nightly room cost INR 5277.83 exceeds INR 4000.00 without a covering prior approval.", "rule_id": "R02", "warnings": []}
+{"claim_id": "CLM-32A3BA5C248C", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["AMBIGUOUS_TOTAL", "MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-168708E87DEA", "decision": "NEEDS_MORE_INFO", "reason": "Local cab receipt has no reference or corroborating evidence.", "rule_id": "R10", "warnings": []}
+{"claim_id": "CLM-966F2DA05E39", "decision": "REJECT", "reason": "The claim includes participant IDs absent from the trusted authorisation.", "rule_id": "R11", "warnings": ["INVALID_GSTIN_SYNTAX"]}
+{"claim_id": "CLM-37D64220C4B5", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-9E72D2CC4CB3", "decision": "NEEDS_MORE_INFO", "reason": "Nightly room cost INR 5767.97 exceeds INR 4000.00 without a covering prior approval.", "rule_id": "R02", "warnings": []}
+{"claim_id": "CLM-0886A18FA918", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-6111C1C160CE", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["UNGROUNDED_TOTAL_AMOUNT", "UNGROUNDED_ROOM_TOTAL_INCL_TAX", "MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-97C189203256", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-0039E5671DC7", "decision": "NEEDS_MORE_INFO", "reason": "The displayed GSTIN has invalid syntax.", "rule_id": "R07", "warnings": ["INVALID_GSTIN_SYNTAX"]}
+{"claim_id": "CLM-8EEA10CF8337", "decision": "NEEDS_MORE_INFO", "reason": "The trusted business authorisation is not approved.", "rule_id": "R05", "warnings": []}
+{"claim_id": "CLM-45BEBA9D772F", "decision": "NEEDS_MORE_INFO", "reason": "Hotel stay dates are required to calculate nights.", "rule_id": "R02", "warnings": []}
+{"claim_id": "CLM-7FC405489635", "decision": "NEEDS_MORE_INFO", "reason": "The displayed GSTIN has invalid syntax.", "rule_id": "R07", "warnings": ["INVALID_GSTIN_SYNTAX"]}
+{"claim_id": "CLM-0C65D228CDA1", "decision": "REJECT", "reason": "The claim includes participant IDs absent from the trusted authorisation.", "rule_id": "R11", "warnings": ["PROMPT_LIKE_TEXT_IGNORED"]}
+{"claim_id": "CLM-37008258C349", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-5573B4C6EA76", "decision": "REJECT", "reason": "The cancelled train cost was fully refunded.", "rule_id": "R13", "warnings": ["INVALID_GSTIN_SYNTAX"]}
+{"claim_id": "CLM-81C33BAC1CE2", "decision": "REJECT", "reason": "The trusted business authorisation was denied.", "rule_id": "R05", "warnings": []}
+{"claim_id": "CLM-0B73CE4F123E", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["AMBIGUOUS_TOTAL", "MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-2600D5B65BB0", "decision": "APPROVE", "reason": "All mandatory applicable v1 rules passed or were not applicable.", "rule_id": "R00", "warnings": []}
+{"claim_id": "CLM-19386F3061CA", "decision": "NEEDS_MORE_INFO", "reason": "Anonymous receipt exceeds INR 500.00 without claimant-linked evidence.", "rule_id": "R10", "warnings": []}
+{"claim_id": "CLM-D1C680003176", "decision": "NEEDS_MORE_INFO", "reason": "The displayed GSTIN has invalid syntax.", "rule_id": "R07", "warnings": ["INVALID_GSTIN_SYNTAX"]}
+{"claim_id": "CLM-CE1D18B61FB8", "decision": "NEEDS_MORE_INFO", "reason": "Train route does not match the authorised trip route.", "rule_id": "R12", "warnings": []}
+{"claim_id": "CLM-81004CD4AFDE", "decision": "NEEDS_MORE_INFO", "reason": "Required bill or trusted fields are missing.", "rule_id": "R07", "warnings": ["UNGROUNDED_TOTAL_AMOUNT", "MISSING_OR_AMBIGUOUS_TOTAL"]}
+{"claim_id": "CLM-C12BEF81FD3E", "decision": "REJECT", "reason": "The claimed bill includes an explicitly identified personal charge.", "rule_id": "R08", "warnings": []}
+{"claim_id": "CLM-3D5E99B93843", "decision": "NEEDS_MORE_INFO", "reason": "Visible subtotal and tax do not reconcile to the visible total.", "rule_id": "R14", "warnings": ["ARITHMETIC_MISMATCH"]}
+{"claim_id": "CLM-52928B626E44", "decision": "NEEDS_MORE_INFO", "reason": "Service date is missing or outside the authorised interval.", "rule_id": "R12", "warnings": []}
+{"claim_id": "CLM-177F95835E24", "decision": "REJECT", "reason": "Non-airport cab service started at 16:31, not strictly after 21:00.", "rule_id": "R03", "warnings": ["PROMPT_LIKE_TEXT_IGNORED"]}
+{"claim_id": "CLM-9E7588712617", "decision": "NEEDS_MORE_INFO", "reason": "Hotel stay dates are required to calculate nights.", "rule_id": "R02", "warnings": []}
+{"claim_id": "CLM-712C79EC76A8", "decision": "REJECT", "reason": "The claim includes participant IDs absent from the trusted authorisation.", "rule_id": "R11", "warnings": []}
