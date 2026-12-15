@@ -1,0 +1,7 @@
+# Same bytes on every checkout, so SHA-256 seals and committed outputs match on Windows and Linux.
+data/eval_v2/** text eol=lf
+data/llm_cache/** text eol=lf
+data/policy_benchmark/** text eol=lf
+predictions/** text eol=lf
+reports/** text eol=lf
+*.sh text eol=lf
