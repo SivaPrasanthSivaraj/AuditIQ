@@ -1,6 +1,6 @@
 # AuditIQ: expense claim checker
 
-> **Deployed URL:** _not deployed yet_ (how to deploy to Render: [docs/deploy.md](docs/deploy.md))
+> **Deployed URL:** https://auditiq-0e13.onrender.com/
 
 AuditIQ reads a bill (text or PDF), extracts vendor, date, amount, category and GST number, checks the claim against a numbered reimbursement policy, and returns **APPROVE / REJECT / NEEDS_MORE_INFO** with the rule it relied on. Every decision is stored in PostgreSQL together with an audit record, in one transaction.
 
