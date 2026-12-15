@@ -109,12 +109,11 @@ FastAPI service with `/health`, `/version`, `POST /v1/claims/evaluate`, `GET /v1
 | Member | Built |
 |---|---|
 | Member 1 (SivaPrasanthSivaraj): data and database | Committed the Phase 1 base (`c417e59`: contracts, policy v1 and engine, PostgreSQL schema and index SQL, history generator and loader, `DATA.md`); the TEST labels file, with claims 1–30 reviewed row by row, the 15-claim label audit, `data/eval_v2/SEAL.md` and `docs/labelling_protocol.md`. _Not on `main` (to be filled by Member 1 only if delivered):_ query-plan evidence, `docs/data_model.md` |
-| Member 2: API, packaging, CI | Planned scope (`docs/team/PLAN.md`): API, Docker, CI. **This work was done by Member 3 (abiruth29)** and is recorded under that account; any contribution by Member 2 is listed here by Member 2 themselves. |
+| Member 2: API, packaging, CI | No commits from Member 2 are on `main`. The API, Dockerfile, compose app service, CI workflow and Render files were written by Member 3 (abiruth29) with AI assistance and are recorded under that account. |
 | Member 3 (abiruth29): ML/LLM, evaluation, docs | evaluation set v2 generator, extraction v2 (regex-v2, LLM with grounding, cache), policy retrieval, baselines/predict/score/error analysis, API (`src/claimguard/api/`), Dockerfile, compose app service, CI workflow, `docs/api.md`, README, `docs/architecture.md`, `docs/evaluation.md`, `docs/eval_set_v2.md`, `docs/limitations.md`, `docs/runbook.md`, `AI_USAGE.md` |
 
-The v1 policy engine, contracts and the Phase 1 data pipeline were written before the hackathon (see [docs/archive/](docs/archive/)).
+The v1 policy engine, contracts and the Phase 1 data pipeline were written before the hackathon with an earlier agent (see [AI_USAGE.md](AI_USAGE.md)).
 
 ## Documentation
 - [docs/api.md](docs/api.md), [docs/architecture.md](docs/architecture.md), [docs/data_model.md](docs/data_model.md), [docs/evaluation.md](docs/evaluation.md), [docs/eval_set_v2.md](docs/eval_set_v2.md), [docs/limitations.md](docs/limitations.md), [docs/runbook.md](docs/runbook.md), [docs/deploy.md](docs/deploy.md)
-- [docs/archive/](docs/archive/): notes from the v1 pre-hackathon state (history only)
 - AI use: [AI_USAGE.md](AI_USAGE.md)

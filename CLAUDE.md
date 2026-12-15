@@ -4,7 +4,7 @@
 Expense claim checker: extract fields from bills → check against a numbered reimbursement policy → APPROVE / REJECT / NEEDS_MORE_INFO with the cited rule, stored with an audit record in PostgreSQL. Code freeze **2026-12-15 18:00**; the GitHub repo (`main`) is the only submission.
 
 - Brief and scoring: `_brief/track_a.txt`, `_brief/hackathon_rules.txt` (local only, git-ignored). Read them before planning a gate.
-- **Team plan: `docs/team/PLAN.md`.** It lists the audit findings P1–P9, the gates and who owns what. The person running this session is **Member 3 (ML/LLM, evaluation, docs lead)**: implement only M3 gates (0, 1, 2, 3, 4, 5-rules, 8-docs) unless told otherwise. M1 owns DB evidence and TEST labels (`docs/team/MEMBER1_TASKS.md`); M2 owns API/Docker/CI (`docs/team/MEMBER2_PROMPT.md`). Do not write their files.
+- **Team roles.** The person running this session is **Member 3 (ML/LLM, evaluation, docs lead)**: implement only M3 work unless told otherwise. M1 owns DB evidence and TEST labels; M2 owns API/Docker/CI. Do not write their files unless told to. (The planning documents that used to be in `docs/team/` were removed before submission.)
 
 ## Scoring (what to optimise)
 35% results on our own sealed test set **vs our own baseline** and split soundness (sealed before tuning, seed + split script committed). 25% approach and data reasoning (realistic data, justified schema/index choices). 20% evaluation and error analysis (honest, query-plan evidence). 20% code quality, docs, reproducibility (fresh clone runs from README; tests; health/version; docs match code).

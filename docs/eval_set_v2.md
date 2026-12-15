@@ -1,6 +1,6 @@
 # Evaluation set v2
 
-Replaces the v1 evaluation set (150 claims with scenario-templated bills, two layouts per category, DEV and TEST differing only by layout). v1 was too easy to fit and its labels came from the scenario name. Notes on v1 are in `docs/archive/`; its generator is still in the repository because the 50,000-row HISTORY table is built from it.
+Replaces the v1 evaluation set (150 claims with scenario-templated bills, two layouts per category, DEV and TEST differing only by layout). v1 was too easy to fit and its labels came from the scenario name. Its generator is still in the repository because the 50,000-row HISTORY table is built from it.
 
 ## What is in it
 
