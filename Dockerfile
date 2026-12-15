@@ -3,7 +3,8 @@ FROM python:3.11-slim
 ARG GIT_SHA=unknown
 ENV GIT_SHA=$GIT_SHA \
     PYTHONUNBUFFERED=1 \
-    PYTHONDONTWRITEBYTECODE=1
+    PYTHONDONTWRITEBYTECODE=1 \
+    LLM_CACHE_DIR=/app/data/llm_cache
 
 WORKDIR /app
 COPY pyproject.toml README.md ./
@@ -12,6 +13,7 @@ COPY policies ./policies
 COPY sql ./sql
 COPY scripts ./scripts
 COPY templates ./templates
+COPY data/llm_cache ./data/llm_cache
 RUN pip install --no-cache-dir .
 
 RUN useradd --create-home appuser
