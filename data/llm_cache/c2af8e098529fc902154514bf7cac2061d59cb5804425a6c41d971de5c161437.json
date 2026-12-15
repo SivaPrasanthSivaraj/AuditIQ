@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": null,
+    "bill_time": null,
+    "booking_reference": "TR-176812",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": null,
+    "destination": "Pune",
+    "drop": null,
+    "gstin": null,
+    "guest_names": null,
+    "invoice_number": null,
+    "journey_date": "2026-01-11",
+    "meal_type": null,
+    "origin": "Mumbai",
+    "passenger_names": [
+      "Tamanna Sami"
+    ],
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": 0,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 3522.93,
+    "tax_amount": 176.15,
+    "total_amount": 3699.08,
+    "travel_class": "1A",
+    "vendor_name": "Lotus Rail Tickets"
+  }
+}

@@ -30,6 +30,9 @@ Tool: Claude Code (Sonnet), driven from the repository with `CLAUDE.md` as stand
 6. **Overwrote the baseline.** Re-running `predict --system regex` replaced the saved v1 baseline with v2 output. The baseline was rebuilt by running the committed v1 extractor from git (`git show 95ea483:src/claimguard/extraction/text.py`) and is stored as `predictions/dev_regex_v1.csv`.
 7. **Test-code mistakes:** a title-tolerance bug in `contains_name`; tests sharing one LLM cache entry (which hid the fact that the regex cross-check, not the model, caught an injected total); a wrong constant name in `tests/test_policy.py`.
 8. **Style drift from the linter.** `ruff --fix` rewrote files owned by other members; only the one-line unused-import removals were kept.
+9. **Hard-coded a Gemini model that no longer existed for new keys.** The default `gemini-2.5-flash` was chosen from memory and never called until the first live DEV run, which returned 404 for all 120 claims; the run was repeated with `gemini-3.5-flash-lite` (named in the API's error message) and the default was changed. The unit tests only used a fake client, so they could not catch this.
+10. **Grounding accepted a placeholder.** The model copied "NOT DISPLAYED" into the GSTIN field; grounding kept it because that string is in the bill, so a bill with no GSTIN was flagged as having an invalid one. Found by reading the DEV error table; fixed with a placeholder filter and a test.
+11. **Error-analysis script mislabelled a case.** Its fallback bucket called any error with no visible field difference a "rule gap"; the real cause was the GSTIN above. A separate "unexplained" bucket was added and `gstin` was added to the compared fields.
 
 ## Things a reviewer should verify rather than trust
 - `docs/evaluation.md` numbers come from `reports/*.json`; the DEV score of regex-v2 is a development score.

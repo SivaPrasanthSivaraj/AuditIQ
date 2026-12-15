@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-06-27",
+    "bill_time": null,
+    "booking_reference": "TR-00049086",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": null,
+    "destination": "Chennai",
+    "drop": null,
+    "gstin": null,
+    "guest_names": null,
+    "invoice_number": "TR462-00049086",
+    "journey_date": "2026-06-27",
+    "meal_type": null,
+    "origin": "Mumbai",
+    "passenger_names": [
+      "Anthony Oza"
+    ],
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": 0.0,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 257.19,
+    "tax_amount": 12.86,
+    "total_amount": 270.05,
+    "travel_class": "2S",
+    "vendor_name": "Cedar Travel Desk 013"
+  }
+}

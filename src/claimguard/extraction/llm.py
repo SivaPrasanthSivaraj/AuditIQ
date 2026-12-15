@@ -24,7 +24,7 @@ import time
 from pathlib import Path
 from typing import Protocol
 
-DEFAULT_MODEL = "gemini-2.5-flash"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 REPO_ROOT = Path(__file__).resolve().parents[3]
 
 

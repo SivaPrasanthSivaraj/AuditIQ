@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-08-31",
+    "bill_time": null,
+    "booking_reference": "TR-729801",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": "Charles Gaba",
+    "destination": "Delhi",
+    "drop": null,
+    "gstin": "29TSTAA00O1X1Z1",
+    "guest_names": null,
+    "invoice_number": "TR478-D79784",
+    "journey_date": "2026-08-31",
+    "meal_type": null,
+    "origin": "Kochi",
+    "passenger_names": [
+      "Charles Gaba"
+    ],
+    "payment_method": "CASH",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": 0.0,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 375.97,
+    "tax_amount": 18.8,
+    "total_amount": 394.77,
+    "travel_class": "2S",
+    "vendor_name": "Nova Rail Tickets"
+  }
+}

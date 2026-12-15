@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Delhi",
+    "bill_date": "2026-09-22",
+    "bill_time": null,
+    "booking_reference": "HT-842533",
+    "booking_status": null,
+    "check_in": "2026-09-22",
+    "check_out": "2026-09-25",
+    "customer_name": "Warinder Jani",
+    "destination": null,
+    "drop": null,
+    "gstin": "28TSTAA0433X1Z3",
+    "guest_names": [
+      "Warinder Jani"
+    ],
+    "invoice_number": "HO433-D29982",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CASH",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 7677.99,
+    "subtotal": 7312.37,
+    "tax_amount": 365.62,
+    "total_amount": 7677.99,
+    "travel_class": null,
+    "vendor_name": "Delta Residency"
+  }
+}

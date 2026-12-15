@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-08-26",
+    "bill_time": null,
+    "booking_reference": "TR-376722",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": null,
+    "destination": "Hyderabad",
+    "drop": null,
+    "gstin": "26TSTAA0472X1Z2",
+    "guest_names": null,
+    "invoice_number": "TR472-D61609",
+    "journey_date": "2026-08-26",
+    "meal_type": null,
+    "origin": "Pune",
+    "passenger_names": [
+      "Chakrika Bora"
+    ],
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": 0.0,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 389.08,
+    "tax_amount": 19.45,
+    "total_amount": 408.53,
+    "travel_class": "2S",
+    "vendor_name": "Cedar Rail Tickets"
+  }
+}

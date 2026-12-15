@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Pune",
+    "bill_date": "2026-08-14",
+    "bill_time": null,
+    "booking_reference": "TR-935507",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": "Vivaan Butala",
+    "destination": "Pune",
+    "drop": null,
+    "gstin": "28TSTAA0467X1Z7",
+    "guest_names": null,
+    "invoice_number": "TR467-D80835",
+    "journey_date": "2026-08-14",
+    "meal_type": null,
+    "origin": "Kochi",
+    "passenger_names": [
+      "Vivaan Butala"
+    ],
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 2525.75,
+    "tax_amount": 126.29,
+    "total_amount": 2652.04,
+    "travel_class": "2A",
+    "vendor_name": "METRO TRAVEL DESK 018"
+  }
+}

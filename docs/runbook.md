@@ -36,7 +36,7 @@ Environment variables (never commit them; `.env` is ignored):
 |---|---|
 | `LLM_PROVIDER` | `none` (default, offline) or `gemini` |
 | `LLM_API_KEY` | provider key |
-| `LLM_MODEL` | default `gemini-2.5-flash` |
+| `LLM_MODEL` | default `gemini-3.5-flash-lite` |
 
 ```powershell
 $env:LLM_PROVIDER = "gemini"; $env:LLM_API_KEY = "<key>"

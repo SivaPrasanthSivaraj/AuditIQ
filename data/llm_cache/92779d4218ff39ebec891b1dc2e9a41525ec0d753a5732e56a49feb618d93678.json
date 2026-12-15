@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Chennai",
+    "bill_date": "2026-10-08",
+    "bill_time": null,
+    "booking_reference": "HT-830335",
+    "booking_status": null,
+    "check_in": "2026-10-08",
+    "check_out": "2026-10-09",
+    "customer_name": "Oscar Mukhopadhyay",
+    "destination": null,
+    "drop": null,
+    "gstin": "27TSTAA0383X1Z3",
+    "guest_names": [
+      "Oscar Mukhopadhyay"
+    ],
+    "invoice_number": "HO383-D11935",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CARD",
+    "personal_charges": 0.0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 4459.12,
+    "subtotal": 4246.78,
+    "tax_amount": 212.34,
+    "total_amount": 4459.12,
+    "travel_class": null,
+    "vendor_name": "Delta Lodge 034"
+  }
+}

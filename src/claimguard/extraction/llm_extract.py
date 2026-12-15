@@ -122,11 +122,16 @@ def _quote(text: str, needle: str) -> FieldEvidence | None:
     return None
 
 
+PLACEHOLDER = re.compile(r"(?i)^(?:not\s+(?:shown|displayed|available)|n/?a|none|null|unknown|-+)$")
+
+
 def ground_fields(raw: dict, text: str) -> tuple[dict, list[str]]:
     """Return the fields of ``raw`` that are present in ``text`` and the warnings for the rest."""
 
     kept: dict = {}
     warnings: list[str] = []
+    # a model may copy a placeholder such as "NOT DISPLAYED" into a field: that means "absent", not a value
+    raw = {key: (None if isinstance(value, str) and PLACEHOLDER.match(value.strip()) else value) for key, value in raw.items()}
 
     def keep(key: str, ok: bool, value: object) -> None:
         if value in (None, "", []):

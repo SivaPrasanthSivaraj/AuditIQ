@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Pune",
+    "bill_date": "2026-01-18",
+    "bill_time": null,
+    "booking_reference": "TR-00047414",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": "Gopal Atwal",
+    "destination": "Pune",
+    "drop": null,
+    "gstin": "07TSTAA9999X1Z99",
+    "guest_names": null,
+    "invoice_number": "TR490-00047414",
+    "journey_date": "2026-01-18",
+    "meal_type": null,
+    "origin": "Coimbatore",
+    "passenger_names": [
+      "Gopal Atwal"
+    ],
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": 0,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 841.35,
+    "tax_amount": 42.07,
+    "total_amount": 883.42,
+    "travel_class": "CC",
+    "vendor_name": "Aster Rail Desk"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-05-22",
+    "bill_time": null,
+    "booking_reference": "TR-651219",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": null,
+    "destination": "Mumbai",
+    "drop": null,
+    "gstin": "28TSTAA0473X1Z3",
+    "guest_names": null,
+    "invoice_number": "TR473-D61270",
+    "journey_date": "2026-05-22",
+    "meal_type": null,
+    "origin": "Bengaluru",
+    "passenger_names": [
+      "Champak Wali",
+      "Ucchal Datta",
+      "Jagrati Hans",
+      "Wishi De"
+    ],
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": 0.0,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 903.68,
+    "tax_amount": 120.21,
+    "total_amount": 948.86,
+    "travel_class": "CC",
+    "vendor_name": "Delta Rail Tickets"
+  }
+}

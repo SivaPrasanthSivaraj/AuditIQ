@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Bengaluru",
+    "bill_date": "2026-06-16",
+    "bill_time": null,
+    "booking_reference": "HT-624065",
+    "booking_status": null,
+    "check_in": "2026-06-16",
+    "check_out": "2026-06-17",
+    "customer_name": "Alka Ram",
+    "destination": null,
+    "drop": null,
+    "gstin": "22TSTAA0445X1Z5",
+    "guest_names": [
+      "Alka Ram"
+    ],
+    "invoice_number": "HO445-D66342",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CASH",
+    "personal_charges": 0.0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 2011.95,
+    "subtotal": 1916.14,
+    "tax_amount": 95.81,
+    "total_amount": 2011.95,
+    "travel_class": null,
+    "vendor_name": "Kaveri Suites 096"
+  }
+}

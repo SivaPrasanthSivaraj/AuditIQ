@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-02-21",
+    "bill_time": null,
+    "booking_reference": "HT-391549",
+    "booking_status": null,
+    "check_in": "2026-02-21",
+    "check_out": "2026-02-22",
+    "customer_name": "Ekta Lal",
+    "destination": null,
+    "drop": null,
+    "gstin": "28TSTAA0433X1Z3",
+    "guest_names": [
+      "Ekta Lal"
+    ],
+    "invoice_number": "HO433-D44658",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CARD",
+    "personal_charges": 0.0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 2039.3,
+    "subtotal": 1942.19,
+    "tax_amount": 97.11,
+    "total_amount": 2039.3,
+    "travel_class": null,
+    "vendor_name": "Delta Residency 084"
+  }
+}

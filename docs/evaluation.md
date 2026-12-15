@@ -25,9 +25,11 @@ python -m scripts.error_analysis --pred predictions/dev_regex.csv --out reports/
 | regex-v1 (original extractor) | 0.575 (0.486–0.660) | 0.325 | 0.543 | 0.062 (5/80) |
 | regex-v2 | 0.992 (0.954–0.999) | 0.992 | 0.992 | 0.000 (0/80) |
 | gold extraction + engine (ceiling for this engine) | 0.992 (0.954–0.999) | 0.992 | 0.992 | 0.000 (0/80) |
-| LLM extraction + engine | not run (no API key in the repository environment) | | | |
+| LLM extraction + engine (`gemini-3.5-flash-lite`, grounded, cached) | 0.983 (0.941–0.995) | 0.975 | 0.983 | 0.000 (0/80) |
 
 Full reports: `reports/dev_*.md`.
+
+The LLM run used `LLM_MODEL=gemini-3.5-flash-lite` (the earlier default `gemini-2.5-flash` returned 404 "no longer available to new users"; the default in `extraction/llm.py` was changed). All 120 responses are committed in `data/llm_cache/`, so `predict --system llm` reproduces this without a key. The prompt was run once (`extract-v1`); it was not tuned on DEV.
 
 **Read this honestly.** regex-v2 was fixed by reading DEV errors (below), so its DEV score is a development score, not a generalisation estimate. It reached the ceiling of the engine on DEV styles; that is expected after fixing the regexes for those very styles. The TEST styles are different (thermal OCR noise, e-mail confirmation, handwritten transcription, DD/MM/YYYY regional), and the TEST score is the number that says how well extraction generalises. The 0.575 → 0.992 jump is mostly the extractor catching up to bills it was never written for (v1 was written against the two v1 templates).
 
@@ -62,6 +64,19 @@ Each was fixed generically (not by special-casing a bill) and has a regression t
 Buckets used: extraction miss, ungrounded LLM field (`UNGROUNDED_*`/`AMBIGUOUS_TOTAL`), rule gap (engine wrong on gold extraction), label ambiguity. DEV labels come from the oracle, so label ambiguity is not separable on DEV; for TEST it is measured as human-versus-generator agreement (below).
 
 We deliberately did not add "relatives" to the keyword list: TEST has a disjoint pool of plain personal phrases, and fitting the list to the DEV phrases would be tuning on the examples. This gap is listed in `docs/limitations.md`.
+
+### LLM extractor on DEV: 3 of 120 differ from the label
+`reports/dev_llm_errors.md`:
+
+| claim | label | predicted | bucket and cause |
+|---|---|---|---|
+| CLM-841602495C0B (TRAIN) | REJECT / R05 | NEEDS_MORE_INFO / R14 | rule gap: the same R05 keyword gap as regex-v2 |
+| CLM-D0EF021EC532 (TRAIN, prose) | NEEDS_MORE_INFO / R12 | NEEDS_MORE_INFO / R07 | extraction: the model returned no bill date or invoice number for a prose ticket, so R07 fired before the route check. Right decision, wrong rule. |
+| CLM-625CBE7E47CC (TRAIN, duplicate with injection text) | REJECT / R06 | NEEDS_MORE_INFO / R07 | extraction: the model wrote the vendor as "Aster Rail Desk" and dropped the number "041", so the duplicate key did not match accepted history; the invalid GSTIN then gave R07. A safe failure (not an approval), but a missed rejection. |
+
+No field was dropped as ungrounded and no `AMBIGUOUS_TOTAL` occurred on DEV. One bug found along the way (and fixed after the first scoring, decision 0.983 / decision+rule 0.967 → 0.975): the model copied the placeholder "NOT DISPLAYED" into `gstin`, which grounding accepted because the text contains it; it is now treated as absent (`PLACEHOLDER` in `llm_extract.py`, test in `tests/test_llm_extraction.py`). That fix was made after seeing DEV output, so the 0.975 is also a development score.
+
+On DEV the LLM extractor (0.983) and regex-v2 (0.992) are within noise of each other (95% intervals overlap almost completely), and regex-v2 was written for these styles while the LLM was not. The comparison that matters is TEST, where the styles are new to both.
 
 ## TEST results (n = 60)
 

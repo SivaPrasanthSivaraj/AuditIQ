@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Bengaluru",
+    "bill_date": "2026-07-17",
+    "bill_time": null,
+    "booking_reference": "HT-192834",
+    "booking_status": null,
+    "check_in": "2026-07-17",
+    "check_out": "2026-07-19",
+    "customer_name": "Mugdha Varughese",
+    "destination": null,
+    "drop": null,
+    "gstin": "27TSTAA0384X1Z4",
+    "guest_names": [
+      "Mugdha Varughese"
+    ],
+    "invoice_number": "HO384-D14383",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 5679.24,
+    "subtotal": 5408.8,
+    "tax_amount": 270.44,
+    "total_amount": 5679.24,
+    "travel_class": null,
+    "vendor_name": "Elm Lodge 035"
+  }
+}

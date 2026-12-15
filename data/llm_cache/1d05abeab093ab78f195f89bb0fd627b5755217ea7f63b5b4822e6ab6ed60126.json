@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": null,
+    "bill_time": null,
+    "booking_reference": "TR-659736",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": null,
+    "destination": "Coimbatore",
+    "drop": null,
+    "gstin": null,
+    "guest_names": null,
+    "invoice_number": null,
+    "journey_date": "2026-11-20",
+    "meal_type": null,
+    "origin": "Chennai",
+    "passenger_names": [
+      "Reyansh Doctor"
+    ],
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 842.29,
+    "tax_amount": 42.11,
+    "total_amount": 884.4,
+    "travel_class": "CC",
+    "vendor_name": "Urban Travel Desk 020"
+  }
+}

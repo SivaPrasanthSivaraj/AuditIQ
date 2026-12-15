@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-02-26",
+    "bill_time": null,
+    "booking_reference": "TR-00048782",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": null,
+    "destination": "Delhi",
+    "drop": null,
+    "gstin": "INVALID-GSTIN",
+    "guest_names": null,
+    "invoice_number": "TR466-00048782",
+    "journey_date": "2026-02-26",
+    "meal_type": null,
+    "origin": "Coimbatore",
+    "passenger_names": [
+      "Krishna Chokshi"
+    ],
+    "payment_method": "UPI",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 499.9,
+    "tax_amount": 25.0,
+    "total_amount": 524.9,
+    "travel_class": "2S",
+    "vendor_name": "Lotus Travel Desk 017"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Chennai",
+    "bill_date": "2026-07-31",
+    "bill_time": null,
+    "booking_reference": "HT-834620",
+    "booking_status": null,
+    "check_in": "2026-07-31",
+    "check_out": "2026-08-01",
+    "customer_name": "Anamika Chandran",
+    "destination": null,
+    "drop": null,
+    "gstin": "27TSTAA0383X1Z3",
+    "guest_names": [
+      "Anamika Chandran"
+    ],
+    "invoice_number": "HO383-D81772",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "UPI",
+    "personal_charges": 0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 5071.4,
+    "subtotal": 4829.9,
+    "tax_amount": 241.5,
+    "total_amount": 5071.4,
+    "travel_class": null,
+    "vendor_name": "DELTA LODGE 034"
+  }
+}

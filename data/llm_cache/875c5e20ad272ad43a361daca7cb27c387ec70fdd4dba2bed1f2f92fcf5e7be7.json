@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Delhi",
+    "bill_date": "2026-04-18",
+    "bill_time": null,
+    "booking_reference": "HT-100667",
+    "booking_status": null,
+    "check_in": "2026-04-18",
+    "check_out": "2026-04-19",
+    "customer_name": "Vihaan Buch",
+    "destination": null,
+    "drop": null,
+    "gstin": "22TSTAA0393X1Z3",
+    "guest_names": [
+      "Vihaan Buch"
+    ],
+    "invoice_number": "HO393-D41817",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 1986.99,
+    "subtotal": 1892.37,
+    "tax_amount": 94.62,
+    "total_amount": 1986.99,
+    "travel_class": null,
+    "vendor_name": "Delta Residency 044"
+  }
+}

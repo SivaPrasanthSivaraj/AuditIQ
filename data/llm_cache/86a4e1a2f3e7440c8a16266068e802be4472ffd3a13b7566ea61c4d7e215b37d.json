@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-09-10",
+    "bill_time": null,
+    "booking_reference": "TR-640128",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": null,
+    "destination": "Pune",
+    "drop": null,
+    "gstin": "28TSTAA0460X1Z0",
+    "guest_names": null,
+    "invoice_number": "TR460-D95908",
+    "journey_date": "2026-09-10",
+    "meal_type": null,
+    "origin": "Chennai",
+    "passenger_names": [
+      "Advika Kaur"
+    ],
+    "payment_method": "CASH",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": 0.0,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 578.01,
+    "tax_amount": 28.9,
+    "total_amount": 606.91,
+    "travel_class": "SL",
+    "vendor_name": "Aster Travel Desk 011"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-06-21",
+    "bill_time": null,
+    "booking_reference": "TR-438505",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": null,
+    "destination": "Chennai",
+    "drop": null,
+    "gstin": "21TSTAA0495X1Z5",
+    "guest_names": null,
+    "invoice_number": "TR495-D98088",
+    "journey_date": "2026-06-21",
+    "meal_type": null,
+    "origin": "Delhi",
+    "passenger_names": [
+      "Lipika Padmanabhan"
+    ],
+    "payment_method": "CASH",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": 0.0,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 391.58,
+    "tax_amount": 19.58,
+    "total_amount": 411.16,
+    "travel_class": "2S",
+    "vendor_name": "Kaveri Rail Desk 046"
+  }
+}

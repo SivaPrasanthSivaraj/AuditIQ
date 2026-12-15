@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Hyderabad",
+    "bill_date": "2026-10-13",
+    "bill_time": null,
+    "booking_reference": "TR-107815",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": "Gavin Bobal",
+    "destination": "Kochi",
+    "drop": null,
+    "gstin": "25TSTAA0498X1Z8",
+    "guest_names": null,
+    "invoice_number": "TR498-D60919",
+    "journey_date": "2026-10-13",
+    "meal_type": null,
+    "origin": "Hyderabad",
+    "passenger_names": [
+      "Gavin Bobal"
+    ],
+    "payment_method": "CASH",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 1606.9,
+    "tax_amount": 80.34,
+    "total_amount": 1687.24,
+    "travel_class": null,
+    "vendor_name": "Nova Rail Desk 049"
+  }
+}

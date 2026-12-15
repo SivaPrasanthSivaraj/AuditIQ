@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-07-17",
+    "bill_time": null,
+    "booking_reference": "HT-115721",
+    "booking_status": null,
+    "check_in": "2026-07-17",
+    "check_out": "2026-07-18",
+    "customer_name": "Dalbir Mitter",
+    "destination": null,
+    "drop": null,
+    "gstin": "24TSTAA0380X1Z0",
+    "guest_names": [
+      "Dalbir Mitter"
+    ],
+    "invoice_number": "HO380-D11363",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CARD",
+    "personal_charges": 0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 4000.0,
+    "subtotal": 3809.52,
+    "tax_amount": 190.48,
+    "total_amount": 4000.0,
+    "travel_class": null,
+    "vendor_name": "Aster Lodge 031"
+  }
+}

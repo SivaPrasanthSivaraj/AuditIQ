@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": "Mumbai",
+    "bill_date": "2026-10-21",
+    "bill_time": null,
+    "booking_reference": "HT-746002",
+    "booking_status": null,
+    "check_in": "2026-10-21",
+    "check_out": "2026-10-22",
+    "customer_name": "Wahab Oak",
+    "destination": null,
+    "drop": null,
+    "gstin": "25TSTAA0447X1Z7",
+    "guest_names": [
+      "Wahab Oak"
+    ],
+    "invoice_number": "HO447-D82640",
+    "journey_date": null,
+    "meal_type": null,
+    "origin": null,
+    "passenger_names": null,
+    "payment_method": "CASH",
+    "personal_charges": 0,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": null,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": 4000.01,
+    "subtotal": 3809.53,
+    "tax_amount": 190.48,
+    "total_amount": 4000.01,
+    "travel_class": null,
+    "vendor_name": "Metro Suites 098"
+  }
+}

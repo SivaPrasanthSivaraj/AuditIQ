@@ -1,0 +1,39 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "extract-v1",
+  "response": {
+    "bill_city": null,
+    "bill_date": "2026-04-20",
+    "bill_time": null,
+    "booking_reference": "TR-214213",
+    "booking_status": "CONFIRMED",
+    "check_in": null,
+    "check_out": null,
+    "customer_name": null,
+    "destination": "Chennai",
+    "drop": null,
+    "gstin": "24TSTAA0496X1Z6",
+    "guest_names": null,
+    "invoice_number": "TR496-D57545",
+    "journey_date": "2026-04-20",
+    "meal_type": null,
+    "origin": "Mumbai",
+    "passenger_names": [
+      "Amruta Varghese"
+    ],
+    "payment_method": "CARD",
+    "personal_charges": null,
+    "pickup": null,
+    "provider_type": null,
+    "refunded_amount": 0.0,
+    "ride_id": null,
+    "ride_time": null,
+    "rider_name": null,
+    "room_total_incl_tax": null,
+    "subtotal": 853.55,
+    "tax_amount": 42.68,
+    "total_amount": 896.23,
+    "travel_class": "CC",
+    "vendor_name": "Lotus Rail Desk 047"
+  }
+}

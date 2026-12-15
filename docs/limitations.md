@@ -8,7 +8,7 @@ Written from what we observed in this repository, not from a wish list.
 - The regex extractor was fixed using DEV errors, so its DEV score is optimistic. The honest generalisation estimate is the one-shot TEST score.
 - The DEV and TEST claim mix is deliberately enriched with rule-violating cases and boundary amounts (about 20% within ±2% of a limit). It is not a natural prevalence, so accuracy here is not what a deployed system would see.
 - n = 120 DEV and n = 60 TEST claims; confidence intervals are wide (Wilson 95% intervals are reported).
-- No LLM result is claimed anywhere unless it appears in `reports/`. The Gemini client has not been exercised against the live service in this repository; it is covered by tests with a fake client and by cached responses once the cache is populated.
+- The LLM extractor has been run on DEV only (`reports/dev_llm.md`), with one prompt version. Its two DEV extraction errors were both TRAIN bills (a prose ticket with fields left null, and a vendor name missing its number, which defeated the duplicate key). Gemini model names change: `gemini-2.5-flash` stopped working for new keys during this project, so the cache is valid only for the model in `LLM_MODEL` / `DEFAULT_MODEL`.
 
 ## Policy engine (found on DEV)
 - R05 treats a purpose as personal only when it contains a keyword from a fixed list. Purposes such as "Visiting relatives" contain none, so a personal trip with a plain phrase is not rejected (the one DEV error with gold extraction, claim CLM-841602495C0B). The TEST set has a disjoint pool of such plain phrases, so TEST accuracy will show this gap. We did not add DEV phrases to the list, because that would tune on the examples.
